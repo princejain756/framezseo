@@ -1,56 +1,38 @@
 {
-  "generated_at": "2026-11-28T04:17:18.537188+00:00",
-  "waves_deployed_this_run": [],
+  "generated_at": "2026-11-28T19:32:44.335714+00:00",
+  "waves_deployed_this_run": [
+    "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide"
+  ],
   "daily_action": {
-    "event": "daily_micro_action_executed",
-    "date_sgt": "2026-11-28",
-    "action_id": "year_end_town_hall_seasonal_keywords",
-    "title": "Year-End Corporate Town Hall Seasonal Search Injections",
-    "kind": "seasonal_seo",
-    "target_file": "corporate-event-management-company.php",
-    "target_url": "https://framez.sg/corporate-event-management-company",
-    "status": "ok",
-    "message": "Injected Q4/Q1 town hall & SKO seasonal internal anchors.",
-    "timestamp": "2026-11-28T04:15:04.539386+00:00",
-    "target_urls": [
-      "https://framez.sg/corporate-event-management-company",
-      "https://framez.sg/event-planner"
-    ],
-    "sha256_receipts": [
-      {
-        "file": "corporate-event-management-company.php",
-        "changed": false,
-        "sha256_before": "9fa4fe2bc633a9c04c56b42b29551b2603904dfe296c31082755bf7fbcb312b8",
-        "sha256_after": "9fa4fe2bc633a9c04c56b42b29551b2603904dfe296c31082755bf7fbcb312b8",
-        "sha256_verified": true
-      },
-      {
-        "file": "event-planner.php",
-        "changed": false,
-        "sha256_before": "a373c901fa1a4c541aa32c1cfdbd3b4323089c6df225633462da06d25711b2e4",
-        "sha256_after": "a373c901fa1a4c541aa32c1cfdbd3b4323089c6df225633462da06d25711b2e4",
-        "sha256_verified": true
-      }
-    ]
+    "status": "wave_release_day",
+    "action": {
+      "action_id": "wave4_town_hall_kickoff_guide_release",
+      "title": "Wave 4: Corporate Town Hall & Sales Kickoff Guide Release",
+      "kind": "major_wave_release",
+      "summary": "Launches /year-end-corporate-town-hall-and-kickoff-guide targeting enterprise all-hands and SKO multi-hub production.",
+      "is_wave": true,
+      "wave_id": "wave4_2026_11_29"
+    },
+    "date": "2026-11-29"
   },
   "audit": {
-    "urls": 32,
+    "urls": 33,
     "issues": 0,
     "broken": 0,
-    "changed": 0,
+    "changed": 2,
     "issue_counts": {}
   },
   "geo_audit": {
-    "readiness_score": 76.4,
-    "audited_urls": 32,
+    "readiness_score": 76.5,
+    "audited_urls": 33,
     "schema_counts": {
-      "Organization": 32,
+      "Organization": 33,
       "ProfessionalService": 3,
-      "FAQPage": 25,
+      "FAQPage": 26,
       "Service": 12,
-      "Article": 14,
-      "SpeakableSpecification": 11,
-      "BreadcrumbList": 31
+      "Article": 15,
+      "SpeakableSpecification": 12,
+      "BreadcrumbList": 32
     },
     "llms_txt_parity_ok": true,
     "llms_full_txt_parity_ok": true,
@@ -58,9 +40,9 @@
     "duplicate_jquery_count": 0,
     "pages_with_blocking_scripts": 18,
     "total_blocking_scripts": 18,
-    "images_total": 294,
-    "images_missing_dimensions": 290,
-    "images_missing_lazy": 126,
+    "images_total": 299,
+    "images_missing_dimensions": 295,
+    "images_missing_lazy": 130,
     "page1_zero_ctr_query_alerts": 80,
     "page1_zero_ctr_page_alerts": 50,
     "page1_zero_ctr_sgp_alerts": 18,
@@ -68,35 +50,37 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-11-28T04:16:23.803320+00:00",
-    "total_urls": 32,
+    "generated_at": "2026-11-28T19:31:40.602071+00:00",
+    "total_urls": 33,
     "core_urls": 18,
-    "guide_urls": 14,
+    "guide_urls": 15,
     "updated_files": [],
     "uploaded": false,
     "sha256": {
-      "llms.txt": "4d08341283f36661a02b063950e6ede5fc33b0e630aa3ab3f4a629ecd97df28c",
-      "llms-full.txt": "24f47cd7f4629149874f9eed1a2554e6b23c8edd92863c3c3c5375e679c4d8af"
+      "llms.txt": "b126eee8aef34953628b35410bd3af5cb10403399b0b08934f55657f911cb5d4",
+      "llms-full.txt": "1492eafa40c866c4977f8b832b6b13630da5cc23d37a184a9fae51d7b6121b5e"
     }
   },
   "sitemap": {
-    "urls": 32,
-    "added": [],
+    "urls": 33,
+    "added": [
+      "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide"
+    ],
     "removed": [],
-    "uploaded": false
+    "uploaded": true
   },
   "indexnow": {
-    "submitted": 1,
+    "submitted": 2,
     "status": 200,
     "ok": true
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 12.19,
-  "deepseek_summary": "Singapore shows 4656 impressions against 2 clicks at position 50.9 while India converts 72 clicks at position 28.0, so the Singapore visibility gap is the primary revenue blocker. GEO readiness sits at 76.4 with page1 CTR hygiene scored 0.0 and 290 of 294 images missing dimensions, so today focus on Singapore page-1 title rewrites and image dimension remediation.",
+  "deepseek_latency": 20.67,
+  "deepseek_summary": "Singapore shows 4,656 impressions and 2 clicks at position 50.9, while India shows 72 clicks at position 28.0. GEO readiness is 76.5, but page 1 CTR hygiene is 0.0. Today prioritize Singapore virtual event query CTR and schema fixes on service and guide pages.",
   "leads": {
-    "verified_total": 4,
-    "spam_blocked_total": 317
+    "verified_total": 5,
+    "spam_blocked_total": 319
   }
 }

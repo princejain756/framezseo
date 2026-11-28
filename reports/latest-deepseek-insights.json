@@ -1,180 +1,113 @@
 {
-  "analysis_date": "2026-11-28",
-  "executive_summary": "Singapore shows 4656 impressions against 2 clicks at position 50.9 while India converts 72 clicks at position 28.0, so the Singapore visibility gap is the primary revenue blocker. GEO readiness sits at 76.4 with page1 CTR hygiene scored 0.0 and 290 of 294 images missing dimensions, so today focus on Singapore page-1 title rewrites and image dimension remediation.",
+  "analysis_date": "2026-11-29",
+  "executive_summary": "Singapore shows 4,656 impressions and 2 clicks at position 50.9, while India shows 72 clicks at position 28.0. GEO readiness is 76.5, but page 1 CTR hygiene is 0.0. Today prioritize Singapore virtual event query CTR and schema fixes on service and guide pages.",
   "top_keyword_opportunities": [
     {
-      "target_query": "online event management companies",
-      "current_metric": "607 impressions, 0 clicks, 0.0 CTR, position 27.7 (SGP)",
-      "optimization_action": "Rewrite title to lead with the exact query, add a comparison H2 covering agency selection criteria, and inject an FAQPage block answering cost and lead time questions to win AI Overview extraction.",
-      "target_landing_page": "/corporate-event-management-company"
-    },
-    {
       "target_query": "virtual event management companies",
-      "current_metric": "581 impressions, 0 clicks, 0.0 CTR, position 45.1 (SGP)",
-      "optimization_action": "Add an H2 titled virtual event management companies in Singapore, link it from the homepage hero, and publish a short table of platform, AV and studio capabilities with FAQ schema.",
-      "target_landing_page": "/our-events-and-services"
-    },
-    {
-      "target_query": "virtual event company singapore",
-      "current_metric": "187 impressions, 0 clicks, 0.0 CTR, position 85.4 (SGP)",
-      "optimization_action": "Create a Singapore-specific virtual event section with venue and connectivity details, embed Organization schema with the Prudential Tower address, and add internal links from /event-planner.",
+      "current_metric": "581 impressions, 0 clicks, 0.0 CTR, position 45.1 in Singapore",
+      "optimization_action": "Add a Singapore-specific H2 and FAQ block for virtual and hybrid event management. Align the title and meta to the exact query and add internal links from /corporate-event-management-company to /our-events-and-services.",
       "target_landing_page": "/corporate-event-management-company"
     },
     {
       "target_query": "corporate event management companies in bangalore",
-      "current_metric": "57 impressions, 1 click, 0.0175 CTR, position 20.8 (IND)",
-      "optimization_action": "Move the query into the H1 and title tag, add a Koramangala operations paragraph, and append a LocalBusiness adjacent ProfessionalService schema block with Bangalore service area.",
-      "target_landing_page": "/corporate-event-management-company"
-    },
-    {
-      "target_query": "corporate event company",
-      "current_metric": "45 impressions, 0 clicks, 0.0 CTR, position 14.0 (SGP)",
-      "optimization_action": "This sits closest to page one in Singapore. Rewrite the title to corporate event company in Singapore plus a proof point, and add a 40-word direct answer paragraph under the H1 for AI Overview pickup.",
-      "target_landing_page": "/corporate-event-management-company"
-    },
-    {
-      "target_query": "best event agencies in bangalore for tech companies",
-      "current_metric": "17 impressions, 0 clicks, 0.0 CTR, position 11.6 (IND)",
-      "optimization_action": "Add an H2 targeting tech company events in Bangalore covering product launches, hackathons and SKO formats, then link to the product launch architecture page.",
+      "current_metric": "57 impressions, 1 click, 1.75 CTR, position 20.8 in India",
+      "optimization_action": "Rewrite the title and meta with Bangalore and end-to-end corporate event scope. Add an FAQ on vendor selection and office event delivery. Link from /event-management-company-in-india.",
       "target_landing_page": "/corporate-event-management-company"
     },
     {
       "target_query": "product launch events company in bangalore",
-      "current_metric": "24 impressions, 0 clicks, 0.0 CTR, position 9.4 (all)",
-      "optimization_action": "The page ranks at 9.4 with zero clicks. Rewrite the meta description with a concrete deliverable and add FAQPage schema answering timeline, venue and AV questions.",
+      "current_metric": "24 impressions, 0 clicks, 0.0 CTR, position 9.4, page 1 zero CTR",
+      "optimization_action": "Add a meta description with product launch production and Bangalore venue execution. Insert an FAQ on launch run of show and AV. Link to /corporate-event-management-company.",
       "target_landing_page": "/corporate-product-launch-event-architecture"
-    },
-    {
-      "target_query": "what should i check when a venue claims full stp support?",
-      "current_metric": "15 impressions, 0 clicks, 0.0 CTR, position 5.3 (SGP)",
-      "optimization_action": "This is a conversational answer engine query ranking on page one. Add a checklist H2 with numbered verification steps and SpeakableSpecification markup to secure Perplexity citation.",
-      "target_landing_page": "/corporate-event-budget-planning-guide"
     }
   ],
   "geo_aeo_citation_strategy": {
     "ai_engine_focus": "ChatGPT Search, Perplexity AI, Google AI Overviews",
-    "recommended_schema_type": "ProfessionalService",
-    "citation_anchor_text": "Framez Events & Productions runs corporate event management from Prudential Tower at 30 Cecil Street, #19-08, Singapore 049712, and a Bangalore headquarters in Koramangala, serving Singapore and India corporate buyers.",
+    "recommended_schema_type": "ProfessionalService with FAQPage",
+    "citation_anchor_text": "Framez Events & Productions has a Singapore office at Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712, and an India headquarters in Koramangala, Bangalore.",
     "target_entities": [
       "Prudential Tower Singapore",
       "Marina Bay Sands Expo",
       "Singapore Tourism Board MICE",
-      "Koramangala Bangalore",
-      "Suntec Singapore Convention Centre"
+      "Koramangala Bangalore"
     ]
   },
   "geo_technical_remediations": [
     {
-      "issue": "290 of 294 images missing width and height dimensions, image dimension score 4.4 of 15",
+      "issue": "295 of 299 images are missing width and height dimensions, and 130 images are missing lazy loading.",
       "affected_pages": [
-        "/corporate-product-launch-event-architecture",
-        "/clientele",
-        "/our-events-and-services",
-        "/event-planner"
+        "sitewide"
       ],
-      "action": "Add explicit width and height attributes to every img tag across the 290 flagged images, starting with pages carrying page-1 impressions, to remove layout shift and improve Core Web Vitals scoring."
+      "action": "Add explicit width and height attributes to image templates and enable loading=lazy for below-fold images on service, guide, and clientele pages."
     },
     {
-      "issue": "126 images missing loading equals lazy attribute",
+      "issue": "18 pages contain blocking scripts, with 18 total blocking scripts detected.",
       "affected_pages": [
-        "/clientele",
-        "/our-events-and-services",
-        "/corporate-product-launch-event-architecture"
+        "sitewide"
       ],
-      "action": "Add loading equals lazy to all below-fold images and keep above-fold hero images eager, then re-run the audit to confirm the count drops to zero."
+      "action": "Audit each blocking script, defer or async non-critical tags, and keep only required analytics and consent scripts in the critical path."
     },
     {
-      "issue": "18 pages loading blocking scripts, script jQuery hygiene scored 12.9 of 15",
+      "issue": "Schema gaps: /corporate-event-management-company lacks ProfessionalService; /experiential-marketing-brand-activations and /corporate-event-trends-singapore lack FAQPage.",
       "affected_pages": [
         "/corporate-event-management-company",
-        "/event-planner",
-        "/our-events-and-services"
-      ],
-      "action": "Add defer or async to non-critical scripts and move inline head scripts to body end, verifying no duplicate jQuery bundles load per page."
-    },
-    {
-      "issue": "Missing ProfessionalService schema on a core service page",
-      "affected_pages": [
-        "/corporate-event-management-company"
-      ],
-      "action": "Add ProfessionalService schema with name, address at 30 Cecil Street for Singapore and Koramangala for Bangalore, areaServed for SG and IN, and serviceType list matching corporate events, conferences and virtual events."
-    },
-    {
-      "issue": "Missing FAQPage schema on service and guide pages",
-      "affected_pages": [
         "/experiential-marketing-brand-activations",
         "/corporate-event-trends-singapore"
       ],
-      "action": "Add FAQPage schema with three to five buyer questions per page covering budget, lead time and venue, matching on-page visible FAQ copy exactly."
-    },
-    {
-      "issue": "Page1 CTR hygiene score 0.0 of 10, several page-1 URLs recording zero clicks",
-      "affected_pages": [
-        "/corporate-product-launch-event-architecture",
-        "/get-in-touch",
-        "/corporate-event-budget-planning-guide"
-      ],
-      "action": "Rewrite title tags and meta descriptions on the three zero-CTR page-1 URLs to include a specific outcome and CTA, since 466 combined impressions produced no clicks."
+      "action": "Add ProfessionalService JSON-LD with Singapore and Bangalore addresses on the service page. Add FAQPage JSON-LD with 4 to 6 buyer questions on the activation and trends pages."
     }
   ],
   "page_micro_optimizations": [
     {
       "page_slug": "/corporate-event-management-company",
-      "recommended_title_tag": "Corporate Event Company in Singapore and Bangalore",
-      "recommended_meta_description": "Corporate event management in Singapore and Bangalore. Venue sourcing, AV, production and on-site delivery. Call the Prudential Tower office to brief us.",
-      "content_hook": "Add an H2 titled Corporate event company for Singapore and Bangalore buyers with a 40-word direct answer covering dual-office coverage and typical lead time, positioned directly under the H1 for AI Overview extraction."
-    },
-    {
-      "page_slug": "/corporate-product-launch-event-architecture",
-      "recommended_title_tag": "Product Launch Event Company in Bangalore and Singapore",
-      "recommended_meta_description": "Product launch event architecture for Bangalore and Singapore. Stage, AV, run of show and rehearsal planning. Request a production brief today.",
-      "content_hook": "Add an H2 titled Product launch events built for tech companies in Bangalore with a short paragraph on launch run of show, rehearsal schedule and stage build timelines."
-    },
-    {
-      "page_slug": "/corporate-event-budget-planning-guide",
-      "recommended_title_tag": "Corporate Event Budget Planning Guide for Asia Buyers",
-      "recommended_meta_description": "Budget planning guide for corporate events in Singapore and India. Line item structure, venue checks and AV costs. Talk to our planning team.",
-      "content_hook": "Add an H2 titled What to check when a venue claims full STP support with a numbered checklist on power redundancy, rigging limits and connectivity fallback to capture the page-1 zero-CTR conversational query."
+      "recommended_title_tag": "Corporate Event Management Singapore and Bangalore | Framez",
+      "recommended_meta_description": "Plan corporate events in Singapore and Bangalore with Framez. Review service scope, production support, and request a proposal for your next event.",
+      "content_hook": "Add H2: Corporate Event Management in Singapore and Bangalore with One Production Team. Include a bullet list of town halls, conferences, product launches, and hybrid AV."
     },
     {
       "page_slug": "/event-planner",
-      "recommended_title_tag": "Corporate Event Planner for Singapore and India Teams",
-      "recommended_meta_description": "Corporate event planner covering Singapore and Bangalore. Conference, town hall and launch delivery. Contact the Framez planning desk to start.",
-      "content_hook": "Add an H2 titled How to choose an agency that handles end-to-end event planning with a short buyer checklist covering scope, AV ownership and rehearsal policy."
+      "recommended_title_tag": "Event Planner Singapore and Bangalore | Framez Events",
+      "recommended_meta_description": "Brief Framez event planners for corporate conferences, town halls, and launches in Singapore or Bangalore. Review scope and request a proposal.",
+      "content_hook": "Add H2: Event Planning Scope for Singapore and Bangalore Corporate Buyers. Include venue sourcing, agenda design, AV production, and on-site execution."
+    },
+    {
+      "page_slug": "/corporate-product-launch-event-architecture",
+      "recommended_title_tag": "Product Launch Event Architecture | Framez Events",
+      "recommended_meta_description": "Review product launch event architecture for Singapore and Bangalore: staging, AV, run of show, and venue production checks. Request a proposal.",
+      "content_hook": "Add H2: Product Launch Production Checks for Singapore and Bangalore Venues. Cover load-in timing, AV redundancy, rehearsal slots, and guest flow."
     }
   ],
   "upcoming_wave_enhancements": {
     "wave_title": "wave4_2026_11_29: year-end-corporate-town-hall-and-kickoff-guide",
     "release_date": "2026-11-29",
     "recommended_h2_topics": [
-      "Town hall agenda design for hybrid attendance across Singapore and Bangalore offices",
-      "Hybrid AV setup and rehearsal schedule for year-end town halls",
-      "Q1 sales kickoff format planning: venue, run of show and content flow",
-      "Venue and connectivity checklist for hybrid town halls in Singapore",
-      "Budget structure for corporate town halls and sales kickoffs"
+      "Year-End Town Hall Agenda Design for Singapore and Bangalore Teams",
+      "Hybrid AV and Rehearsal Checklist for Q1 Sales Kickoffs",
+      "Venue, Permits, and Run-of-Show Controls for Year-End Corporate Events"
     ],
     "local_singapore_entities": [
-      "Suntec Singapore Convention Centre",
       "Marina Bay Sands Expo and Convention Centre",
-      "Singapore Tourism Board MICE guidelines",
+      "Singapore Tourism Board MICE support",
       "Prudential Tower, 30 Cecil Street"
     ],
-    "commercial_call_to_action": "Book a town hall and SKO planning call with the Framez Singapore and Bangalore teams to lock venue, AV and rehearsal dates before the December cutoff."
+    "commercial_call_to_action": "Request a town hall and SKO planning proposal covering agenda, hybrid AV, rehearsal, and Singapore or Bangalore venue production."
   },
   "meta": {
     "model": "deepseek-v4.1-flash",
     "gateway": "https://amr-link.open-design.ai/v1/chat/completions",
-    "latency_seconds": 12.19,
+    "latency_seconds": 20.67,
     "usage": {
-      "prompt_tokens": 7314,
+      "prompt_tokens": 7344,
       "prompt_tokens_details": {
         "cached_read_tokens": 0,
         "cached_tokens": 0
       },
-      "completion_tokens": 2097,
-      "completion_tokens_details": {},
-      "total_tokens": 9411
+      "completion_tokens": 4332,
+      "completion_tokens_details": {
+        "reasoning_tokens": 2932
+      },
+      "total_tokens": 11676
     },
-    "timestamp_utc": "2026-11-28T04:17:18.533421+00:00"
+    "timestamp_utc": "2026-11-28T19:32:44.331943+00:00"
   }
 }

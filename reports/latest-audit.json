@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T04:16:20.988396+00:00",
+  "generated_at": "2026-11-28T19:31:37.808772+00:00",
   "site": "https://framez.sg",
-  "sitemap_urls": 32,
-  "audited": 32,
+  "sitemap_urls": 33,
+  "audited": 33,
   "broken": [],
   "pages_with_issues": 0,
   "issue_counts": {},
@@ -10,7 +10,10 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/blog",
+    "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -289,9 +292,9 @@
     {
       "url": "https://framez.sg/blog",
       "status": 200,
-      "sha256": "f90e6bd0eb7be3b978db4c8d3d0ede5471231ef67a2f928d15e6bef858721f95",
-      "content_length": 61017,
-      "sitemap_lastmod": "2026-11-25",
+      "sha256": "8c80f6e731aaf045941850666e43b856f72336a19d05d38af4c61151f9aa4e24",
+      "content_length": 61863,
+      "sitemap_lastmod": "2026-11-28",
       "issues": [],
       "title": "Corporate Event Planning Guides & Insights | Framez",
       "title_len": 51,
@@ -300,11 +303,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 810,
-      "images": 19,
+      "word_count": 842,
+      "images": 20,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 56,
+      "internal_links": 57,
       "jsonld_types": [
         "CollectionPage",
         "BreadcrumbList",
@@ -888,6 +891,34 @@
         "WebPage",
         "BreadcrumbList",
         "Service",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "url": "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide",
+      "status": 200,
+      "sha256": "41992cf19e75177545f9ca9a9f8f8fb5032bd57f7f2ca4f7b9d3afc12cce1bd5",
+      "content_length": 47656,
+      "sitemap_lastmod": "2026-11-28",
+      "issues": [],
+      "title": "Corporate Town Hall & Sales Kickoff (SKO) Planning Guide",
+      "title_len": 56,
+      "description_len": 154,
+      "canonical": "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1_count": 1,
+      "has_ga4": true,
+      "word_count": 965,
+      "images": 4,
+      "images_missing_alt": 0,
+      "images_duplicate_alt": 0,
+      "internal_links": 46,
+      "jsonld_types": [
+        "WebPage",
+        "BreadcrumbList",
+        "Article",
         "FAQPage",
         "Organization",
         "WebSite"
