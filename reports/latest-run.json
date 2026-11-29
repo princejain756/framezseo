@@ -1,8 +1,6 @@
 {
-  "generated_at": "2026-11-28T19:32:44.335714+00:00",
-  "waves_deployed_this_run": [
-    "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide"
-  ],
+  "generated_at": "2026-11-29T04:17:33.343551+00:00",
+  "waves_deployed_this_run": [],
   "daily_action": {
     "status": "wave_release_day",
     "action": {
@@ -19,7 +17,7 @@
     "urls": 33,
     "issues": 0,
     "broken": 0,
-    "changed": 2,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -50,7 +48,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-11-28T19:31:40.602071+00:00",
+    "generated_at": "2026-11-29T04:16:24.566874+00:00",
     "total_urls": 33,
     "core_urls": 18,
     "guide_urls": 15,
@@ -63,24 +61,21 @@
   },
   "sitemap": {
     "urls": 33,
-    "added": [
-      "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide"
-    ],
+    "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
-    "submitted": 2,
-    "status": 200,
-    "ok": true
+    "submitted": 0,
+    "status": null
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 20.67,
-  "deepseek_summary": "Singapore shows 4,656 impressions and 2 clicks at position 50.9, while India shows 72 clicks at position 28.0. GEO readiness is 76.5, but page 1 CTR hygiene is 0.0. Today prioritize Singapore virtual event query CTR and schema fixes on service and guide pages.",
+  "deepseek_latency": 26.3,
+  "deepseek_summary": "Singapore generates 4,656 impressions but only 2 clicks at an average position of 50.9, while India delivers 72 clicks on 2,220 impressions. The top priority is fixing zero CTR on Singapore virtual event queries and adding missing ProfessionalService schema to the corporate event management page.",
   "leads": {
     "verified_total": 5,
-    "spam_blocked_total": 319
+    "spam_blocked_total": 325
   }
 }
