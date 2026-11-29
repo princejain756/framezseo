@@ -1,17 +1,20 @@
 {
-  "generated_at": "2026-11-29T04:17:33.343551+00:00",
+  "generated_at": "2026-11-29T19:32:30.723473+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
-    "status": "wave_release_day",
-    "action": {
-      "action_id": "wave4_town_hall_kickoff_guide_release",
-      "title": "Wave 4: Corporate Town Hall & Sales Kickoff Guide Release",
-      "kind": "major_wave_release",
-      "summary": "Launches /year-end-corporate-town-hall-and-kickoff-guide targeting enterprise all-hands and SKO multi-hub production.",
-      "is_wave": true,
-      "wave_id": "wave4_2026_11_29"
-    },
-    "date": "2026-11-29"
+    "event": "daily_micro_action_executed",
+    "date_sgt": "2026-11-30",
+    "action_id": "mid_cycle_gsc_ctr_recalibration",
+    "title": "Mid-Cycle Search Console Telemetry Audit & CTR Re-calibration",
+    "kind": "analytics_audit",
+    "target_file": "reports/mid-cycle-ctr-audit.json",
+    "target_url": null,
+    "status": "ok",
+    "message": "Mid-cycle CTR audit written (11 Page-1 low-CTR pages, 9 Page-2 pages).",
+    "timestamp": "2026-11-29T19:30:01.407313+00:00",
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/mid-cycle-ctr-audit.json",
+    "p1_low_ctr_count": 11,
+    "p2_climbing_count": 9
   },
   "audit": {
     "urls": 33,
@@ -48,7 +51,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-11-29T04:16:24.566874+00:00",
+    "generated_at": "2026-11-29T19:31:23.128732+00:00",
     "total_urls": 33,
     "core_urls": 18,
     "guide_urls": 15,
@@ -72,10 +75,10 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 26.3,
-  "deepseek_summary": "Singapore generates 4,656 impressions but only 2 clicks at an average position of 50.9, while India delivers 72 clicks on 2,220 impressions. The top priority is fixing zero CTR on Singapore virtual event queries and adding missing ProfessionalService schema to the corporate event management page.",
+  "deepseek_latency": 24.95,
+  "deepseek_summary": "Singapore produces 4,656 impressions and 2 clicks at 0.0004 CTR and average position 50.9, while India produces 2,220 impressions and 72 clicks at 0.0324 CTR and average position 28.0. GEO readiness is 76.5, with image dimensions at 4.3/15 and page-1 CTR hygiene at 0/10, so today's priority is fixing high-impression Singapore zero-CTR pages, schema gaps and image delivery issues.",
   "leads": {
     "verified_total": 5,
-    "spam_blocked_total": 325
+    "spam_blocked_total": 328
   }
 }
