@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:32:30.723473+00:00",
+  "generated_at": "2026-11-30T04:17:46.229587+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": null,
     "status": "ok",
     "message": "Mid-cycle CTR audit written (11 Page-1 low-CTR pages, 9 Page-2 pages).",
-    "timestamp": "2026-11-29T19:30:01.407313+00:00",
+    "timestamp": "2026-11-30T04:15:02.415500+00:00",
     "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/mid-cycle-ctr-audit.json",
     "p1_low_ctr_count": 11,
     "p2_climbing_count": 9
@@ -51,7 +51,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-11-29T19:31:23.128732+00:00",
+    "generated_at": "2026-11-30T04:16:25.372809+00:00",
     "total_urls": 33,
     "core_urls": 18,
     "guide_urls": 15,
@@ -74,11 +74,11 @@
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
-  "deepseek": "ok",
-  "deepseek_latency": 24.95,
-  "deepseek_summary": "Singapore produces 4,656 impressions and 2 clicks at 0.0004 CTR and average position 50.9, while India produces 2,220 impressions and 72 clicks at 0.0324 CTR and average position 28.0. GEO readiness is 76.5, with image dimensions at 4.3/15 and page-1 CTR hygiene at 0/10, so today's priority is fixing high-impression Singapore zero-CTR pages, schema gaps and image delivery issues.",
+  "deepseek": "error",
+  "deepseek_latency": null,
+  "deepseek_summary": null,
   "leads": {
     "verified_total": 5,
-    "spam_blocked_total": 328
+    "spam_blocked_total": 330
   }
 }
