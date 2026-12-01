@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:16:28.110192+00:00",
+  "generated_at": "2026-12-01T19:31:30.543778+00:00",
   "site": "https://framez.sg",
   "sitemap_urls": 34,
   "audited": 34,
@@ -10,7 +10,10 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/event-management-company-in-bangalore",
+    "https://framez.sg/event-management-company-in-india"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -122,9 +125,9 @@
     {
       "url": "https://framez.sg/event-management-company-in-bangalore",
       "status": 200,
-      "sha256": "4556fffcef335e2f7f532a1b3f352102e99df29ebbcf951e9c6e4491da9aaa60",
-      "content_length": 57208,
-      "sitemap_lastmod": "2026-11-22",
+      "sha256": "968f8e2a4f8f85e547db127ac64d42874ca1b2c8ee97f6d85f204726489a1e04",
+      "content_length": 58334,
+      "sitemap_lastmod": "2026-12-01",
       "issues": [],
       "title": "Corporate Event Management Company in Bangalore | Framez",
       "title_len": 56,
@@ -133,11 +136,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 980,
+      "word_count": 1042,
       "images": 4,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 44,
+      "internal_links": 46,
       "jsonld_types": [
         "WebPage",
         "Service",
@@ -151,9 +154,9 @@
     {
       "url": "https://framez.sg/event-management-company-in-india",
       "status": 200,
-      "sha256": "9670997dbf7c9868bc9091c991b3da7a682870e5d8b5bf9d862056e412f50e69",
-      "content_length": 48636,
-      "sitemap_lastmod": "2026-11-18",
+      "sha256": "041226b7132ade94df81cd17c62ac1d28ce211d2a51fa515491f750464092e99",
+      "content_length": 49428,
+      "sitemap_lastmod": "2026-12-01",
       "issues": [],
       "title": "Corporate Event Management Company in India | Framez",
       "title_len": 52,
@@ -162,11 +165,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 1008,
+      "word_count": 1059,
       "images": 5,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 46,
+      "internal_links": 49,
       "jsonld_types": [
         "WebPage",
         "BreadcrumbList",
