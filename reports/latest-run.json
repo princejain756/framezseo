@@ -1,8 +1,6 @@
 {
-  "generated_at": "2026-11-30T19:33:02.390026+00:00",
-  "waves_deployed_this_run": [
-    "https://framez.sg/corporate-annual-day-and-awards-night-management"
-  ],
+  "generated_at": "2026-12-01T04:17:38.636136+00:00",
+  "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
     "date_sgt": "2026-12-01",
@@ -12,8 +10,8 @@
     "target_file": "llms.txt",
     "target_url": "https://framez.sg/llms.txt",
     "status": "ok",
-    "message": "Synced llms.txt & llms-full.txt against 33 sitemap URLs and pinged IndexNow.",
-    "timestamp": "2026-11-30T19:30:24.805899+00:00",
+    "message": "Synced llms.txt & llms-full.txt against 34 sitemap URLs and pinged IndexNow.",
+    "timestamp": "2026-12-01T04:15:06.500117+00:00",
     "target_urls": [
       "https://framez.sg/llms.txt",
       "https://framez.sg/llms-full.txt"
@@ -49,7 +47,7 @@
     "urls": 34,
     "issues": 0,
     "broken": 0,
-    "changed": 2,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -80,7 +78,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-11-30T19:31:48.358267+00:00",
+    "generated_at": "2026-12-01T04:16:30.917811+00:00",
     "total_urls": 34,
     "core_urls": 19,
     "guide_urls": 15,
@@ -93,24 +91,22 @@
   },
   "sitemap": {
     "urls": 34,
-    "added": [
-      "https://framez.sg/corporate-annual-day-and-awards-night-management"
-    ],
+    "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
-    "submitted": 3,
+    "submitted": 1,
     "status": 200,
     "ok": true
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 29.41,
-  "deepseek_summary": "Singapore shows 4,656 impressions and 2 clicks at position 50.9, while India shows 2,220 impressions and 72 clicks at position 28.0. GEO readiness is 76.5 with Page-1 CTR hygiene at 0.0 and image dimension gaps on 300 of 305 images; today focus on Singapore virtual event query capture and Page-1 CTR repairs.",
+  "deepseek_latency": 23.11,
+  "deepseek_summary": "Singapore shows 4,656 impressions and 2 clicks at position 50.9, while India shows 2,220 impressions and 72 clicks at position 28.0; Singapore zero-click virtual and conference queries are the main CTR gap. GEO readiness is 76.5 with page1 CTR hygiene at 0.0, so today prioritize Singapore zero-click service pages, page1 CTR fixes, and image and script remediation.",
   "leads": {
     "verified_total": 5,
-    "spam_blocked_total": 332
+    "spam_blocked_total": 333
   }
 }
