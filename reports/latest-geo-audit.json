@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-02T04:17:13.034292+00:00",
+  "generated_at": "2026-12-02T19:32:31.863225+00:00",
   "site": "https://framez.sg",
-  "sitemap_urls": 34,
-  "audited_urls": 34,
-  "readiness_score": 76.5,
+  "sitemap_urls": 35,
+  "audited_urls": 35,
+  "readiness_score": 76.6,
   "readiness_breakdown": {
     "schema_completeness_max25": 24.2,
     "llms_parity_proof_max20": 20.0,
     "mixed_content_hygiene_max15": 15.0,
-    "script_jquery_hygiene_max15": 13.0,
+    "script_jquery_hygiene_max15": 13.1,
     "image_dims_lazy_max15": 4.3,
     "page1_ctr_hygiene_max10": 0.0
   },
   "schema_summary": {
     "counts": {
-      "Organization": 34,
+      "Organization": 35,
       "ProfessionalService": 3,
-      "FAQPage": 27,
+      "FAQPage": 28,
       "Service": 13,
-      "Article": 15,
-      "SpeakableSpecification": 13,
-      "BreadcrumbList": 33
+      "Article": 16,
+      "SpeakableSpecification": 14,
+      "BreadcrumbList": 34
     },
-    "checks_passed": 90,
-    "checks_total": 93,
+    "checks_passed": 93,
+    "checks_total": 96,
     "missing_schema_pages": [
       {
         "url": "https://framez.sg/corporate-event-management-company",
@@ -49,9 +49,9 @@
     ]
   },
   "llms_parity": {
-    "sitemap_url_count": 34,
-    "llms_txt_urls": 34,
-    "llms_full_txt_urls": 34,
+    "sitemap_url_count": 35,
+    "llms_txt_urls": 35,
+    "llms_full_txt_urls": 35,
     "missing_in_llms_txt": [],
     "missing_in_llms_full_txt": [],
     "extra_in_llms_txt": [],
@@ -206,9 +206,9 @@
         ]
       }
     ],
-    "images_total": 305,
-    "images_missing_dimensions": 300,
-    "images_missing_lazy": 134,
+    "images_total": 310,
+    "images_missing_dimensions": 305,
+    "images_missing_lazy": 138,
     "pages_missing_image_dimensions": [
       {
         "url": "https://framez.sg/",
@@ -262,8 +262,8 @@
       },
       {
         "url": "https://framez.sg/blog",
-        "missing": 21,
-        "total": 21
+        "missing": 22,
+        "total": 22
       },
       {
         "url": "https://framez.sg/get-in-touch",
@@ -379,6 +379,11 @@
         "url": "https://framez.sg/corporate-annual-day-and-awards-night-management",
         "missing": 4,
         "total": 5
+      },
+      {
+        "url": "https://framez.sg/bangalore-corporate-event-venue-and-logistics-checklist",
+        "missing": 4,
+        "total": 4
       }
     ],
     "pages_missing_image_lazy": [
@@ -435,7 +440,7 @@
       {
         "url": "https://framez.sg/blog",
         "missing": 4,
-        "total": 21
+        "total": 22
       },
       {
         "url": "https://framez.sg/get-in-touch",
@@ -551,6 +556,11 @@
         "url": "https://framez.sg/corporate-annual-day-and-awards-night-management",
         "missing": 4,
         "total": 5
+      },
+      {
+        "url": "https://framez.sg/bangalore-corporate-event-venue-and-logistics-checklist",
+        "missing": 4,
+        "total": 4
       }
     ]
   },
@@ -2474,8 +2484,8 @@
       "blocking_scripts": [
         "https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"
       ],
-      "images_total": 21,
-      "images_missing_dimensions": 21,
+      "images_total": 22,
+      "images_missing_dimensions": 22,
       "images_missing_lazy": 4,
       "page1_zero_ctr": null
     },
@@ -3297,6 +3307,37 @@
       "blocking_script_count": 0,
       "blocking_scripts": [],
       "images_total": 5,
+      "images_missing_dimensions": 4,
+      "images_missing_lazy": 4,
+      "page1_zero_ctr": null
+    },
+    {
+      "url": "https://framez.sg/bangalore-corporate-event-venue-and-logistics-checklist",
+      "status": 200,
+      "role": "guide",
+      "jsonld_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "jsonld_invalid": 0,
+      "has_organization": true,
+      "has_professional_service": false,
+      "has_faq_page": true,
+      "has_service": false,
+      "has_article": true,
+      "has_speakable": true,
+      "missing_expected_schema": [],
+      "mixed_content_maps_google": [],
+      "mixed_content_assets": [],
+      "jquery_scripts": [],
+      "duplicate_jquery": false,
+      "blocking_script_count": 0,
+      "blocking_scripts": [],
+      "images_total": 4,
       "images_missing_dimensions": 4,
       "images_missing_lazy": 4,
       "page1_zero_ctr": null
