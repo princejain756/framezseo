@@ -1,8 +1,6 @@
 {
-  "generated_at": "2026-12-02T19:32:44.788407+00:00",
-  "waves_deployed_this_run": [
-    "https://framez.sg/bangalore-corporate-event-venue-and-logistics-checklist"
-  ],
+  "generated_at": "2026-12-03T04:17:39.350171+00:00",
+  "waves_deployed_this_run": [],
   "daily_action": {
     "status": "wave_release_day",
     "action": {
@@ -19,7 +17,7 @@
     "urls": 35,
     "issues": 0,
     "broken": 0,
-    "changed": 2,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -50,7 +48,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-02T19:31:46.582818+00:00",
+    "generated_at": "2026-12-03T04:16:28.828521+00:00",
     "total_urls": 35,
     "core_urls": 19,
     "guide_urls": 16,
@@ -63,24 +61,21 @@
   },
   "sitemap": {
     "urls": 35,
-    "added": [
-      "https://framez.sg/bangalore-corporate-event-venue-and-logistics-checklist"
-    ],
+    "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
-    "submitted": 2,
-    "status": 200,
-    "ok": true
+    "submitted": 0,
+    "status": null
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 12.89,
-  "deepseek_summary": "Singapore drives 4,656 impressions but only 2 clicks at position 50.9, while India delivers 72 clicks at position 28.0 on 2,220 impressions, so the immediate priority is converting existing Singapore impressions on virtual and online event queries that sit at position 27.6 with zero clicks. GEO readiness is 76.6 with image dimensions missing on 305 of 310 images and page-1 CTR hygiene at 0 of 10, both of which limit AI citation pickup from Perplexity, ChatGPT Search and Google AI Overviews.",
+  "deepseek_latency": 25.84,
+  "deepseek_summary": "Singapore generates 4656 impressions and 2 clicks at position 50.9 while India generates 72 clicks at position 28.0, so Singapore virtual event queries are the largest visible demand pool with near-zero capture. GEO readiness is 76.6 with page-1 CTR hygiene at 0.0 and image dimension gaps on 305 of 310 images, making CTR and technical remediation the top priority today.",
   "leads": {
     "verified_total": 6,
-    "spam_blocked_total": 339
+    "spam_blocked_total": 345
   }
 }
