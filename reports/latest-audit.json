@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:16:26.042436+00:00",
+  "generated_at": "2026-12-03T19:31:34.955968+00:00",
   "site": "https://framez.sg",
   "sitemap_urls": 35,
   "audited": 35,
@@ -10,7 +10,10 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/event-management-company-in-bangalore",
+    "https://framez.sg/executive-offsite-retreat-blueprint"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -122,9 +125,9 @@
     {
       "url": "https://framez.sg/event-management-company-in-bangalore",
       "status": 200,
-      "sha256": "968f8e2a4f8f85e547db127ac64d42874ca1b2c8ee97f6d85f204726489a1e04",
-      "content_length": 58334,
-      "sitemap_lastmod": "2026-12-01",
+      "sha256": "e3c0a8266241e87a28a18b4510754bb81e606eca85959f356296ee21ea133251",
+      "content_length": 59100,
+      "sitemap_lastmod": "2026-12-03",
       "issues": [],
       "title": "Corporate Event Management Company in Bangalore | Framez",
       "title_len": 56,
@@ -133,11 +136,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 1042,
+      "word_count": 1075,
       "images": 4,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 46,
+      "internal_links": 48,
       "jsonld_types": [
         "WebPage",
         "Service",
@@ -534,9 +537,9 @@
     {
       "url": "https://framez.sg/executive-offsite-retreat-blueprint",
       "status": 200,
-      "sha256": "98c2df30da5bd2bab4d9fe9abcf07faf57a86941ae3a84a890fcd509a24ab6bd",
-      "content_length": 57958,
-      "sitemap_lastmod": "2026-11-17",
+      "sha256": "43d82ecf75f783363441599c4189167b64dc49fa15b1a7b1900c37b6bdd9913e",
+      "content_length": 59062,
+      "sitemap_lastmod": "2026-12-03",
       "issues": [],
       "title": "Executive Offsite Blueprint | Luxury Corporate Retreats",
       "title_len": 55,
@@ -545,11 +548,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 1508,
+      "word_count": 1556,
       "images": 4,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 33,
+      "internal_links": 36,
       "jsonld_types": [
         "TechArticle",
         "FAQPage",
