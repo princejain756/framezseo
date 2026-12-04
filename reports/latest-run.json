@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T19:32:57.062682+00:00",
+  "generated_at": "2026-12-04T04:17:45.714346+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": "https://framez.sg/executive-offsite-retreat-blueprint",
     "status": "ok",
     "message": "Cross-linked executive offsite blueprint with Bangalore checklist and Singapore page.",
-    "timestamp": "2026-12-03T19:30:11.104265+00:00",
+    "timestamp": "2026-12-04T04:15:05.467115+00:00",
     "target_urls": [
       "https://framez.sg/executive-offsite-retreat-blueprint",
       "https://framez.sg/event-management-company-in-bangalore"
@@ -19,22 +19,16 @@
     "sha256_receipts": [
       {
         "file": "executive-offsite-retreat-blueprint.php",
-        "changed": true,
-        "bytes_before": 25002,
-        "bytes_after": 26106,
-        "sha256_before": "fc6e64569361ec5827d832a30b3f8a6eeb82ff4a6fab06fcfe286b0fa2d8e382",
+        "changed": false,
+        "sha256_before": "4510f16137ab957d599735cd2509fea122c24d9ab8633179907ad489365c49af",
         "sha256_after": "4510f16137ab957d599735cd2509fea122c24d9ab8633179907ad489365c49af",
-        "readback_sha256": "4510f16137ab957d599735cd2509fea122c24d9ab8633179907ad489365c49af",
         "sha256_verified": true
       },
       {
         "file": "event-management-company-in-bangalore.php",
-        "changed": true,
-        "bytes_before": 25376,
-        "bytes_after": 26142,
-        "sha256_before": "4f4c4b88e319045d5c7b9ff5459d80a20bd0f3bfa0053e27789772c22d7acaa3",
+        "changed": false,
+        "sha256_before": "9baa67d8ed99ebe176f51cf619f521c05574a92131733be09820a206a3e9766e",
         "sha256_after": "9baa67d8ed99ebe176f51cf619f521c05574a92131733be09820a206a3e9766e",
-        "readback_sha256": "9baa67d8ed99ebe176f51cf619f521c05574a92131733be09820a206a3e9766e",
         "sha256_verified": true
       }
     ]
@@ -43,7 +37,7 @@
     "urls": 35,
     "issues": 0,
     "broken": 0,
-    "changed": 2,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -74,7 +68,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-03T19:31:37.749329+00:00",
+    "generated_at": "2026-12-04T04:16:31.934922+00:00",
     "total_urls": 35,
     "core_urls": 19,
     "guide_urls": 16,
@@ -89,20 +83,20 @@
     "urls": 35,
     "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
-    "submitted": 2,
+    "submitted": 1,
     "status": 200,
     "ok": true
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 33.8,
-  "deepseek_summary": "Singapore shows 4,656 impressions and 2 clicks at 0.0004 CTR and position 50.9, while India produces 72 clicks from 2,220 impressions at 0.0324 CTR and position 28.0. GEO readiness is 76.6 with page 1 CTR hygiene at 0.0, so today priority is fixing zero CTR commercial pages and adding ProfessionalService schema to the corporate event management page.",
+  "deepseek_latency": 28.36,
+  "deepseek_summary": "Singapore shows 4656 impressions and 2 clicks at position 50.9, while India shows 2220 impressions and 72 clicks at position 28.0. GEO/AEO readiness is 76.6, with the top priority being Singapore page 1 zero CTR remediation plus image dimension and schema gaps.",
   "leads": {
     "verified_total": 6,
-    "spam_blocked_total": 348
+    "spam_blocked_total": 350
   }
 }
