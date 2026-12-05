@@ -1,7 +1,7 @@
 # Framez Events & Productions: Comprehensive Monthly SEO, AEO & GEO Progress Report
 ## Service Cycle: 15 November to 15 December 2026
 
-**Report Generated:** 2026-12-05 12:17:51 SGT (2026-12-05 04:17:51 UTC)  
+**Report Generated:** 2026-12-06 03:33:16 SGT (2026-12-05 19:33:16 UTC)  
 **Client:** Framez Events & Productions (`https://framez.sg`)  
 **Agency Partner:** ADELEV8 Growth OS (`https://portal.adelev8.com`)  
 **Service Cycle Window:** 15 November 2026 to 15 December 2026  
@@ -50,7 +50,7 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 | **03 Dec** | **Wave 5: Bangalore Corporate Venue & Logistics Checklist Release** | Launches /bangalore-corporate-event-venue-and-logistics-checklist pushing Bangalore commercial terms from Page 2 to Page 1. | **LIVE** (2026-12-02) |
 | **04 Dec** | **Executive Offsite & CXO Retreats Cross-Linking Sprint** | Cross-links /executive-offsite-retreat-blueprint with Bangalore venue checklist and Singapore corporate event page. | **COMPLETED** (2026-12-04) |
 | **05 Dec** | **Singapore Green Plan 2030 & Green MICE Keyword Prep** | Injects Singapore Green Plan 2030 / STB MICE sustainability & BCA Green Mark entity block onto Singapore service page. | **COMPLETED** (2026-12-05) |
-| **06 Dec** | **Sustainable Corporate Event RFP Materials & llms-full.txt Prep** | Adds modular aluminium/LED staging entity block and refreshes llms-full.txt ahead of Wave 6 ESG release. | Scheduled (2026-12-06) via Automated Cron |
+| **06 Dec** | **Sustainable Corporate Event RFP Materials & llms-full.txt Prep** | Adds modular aluminium/LED staging entity block and refreshes llms-full.txt ahead of Wave 6 ESG release. | **COMPLETED** (2026-12-05) |
 | **07 Dec** | **Wave 6: Sustainable Corporate Events & ESG Guide Release** | Launches /sustainable-corporate-events-esg-guide-singapore-india addressing enterprise MNC and Singapore Green MICE requirements. | Scheduled (2026-12-07) via Automated Cron |
 | **08 Dec** | **ESG & Sustainability Cross-Linking across Service Pages** | Cross-links ESG guide from Singapore corporate event management and B2B RFP evaluation guide. | Scheduled (2026-12-08) via Automated Cron |
 | **09 Dec** | **Sitewide Core Web Vitals & Asset Bloat Verification Audit** | Audits HTML payload sizes, lazy-loading, explicit image dimensions, blocking scripts, and legacy bloat across sitemap URLs. | Scheduled (2026-12-09) via Automated Cron |
@@ -223,7 +223,7 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 
 ### 5.2 Lead Pipeline & 7-Layer Bot Defense Status
 - **Cumulative Verified Form Leads (`leads_log.json`):** `6` (since Nov 15: `3`)
-- **Cumulative Automated Bot Submissions Blocked (`leads_spam_log.json`):** `350` (since Nov 15: `103`)
+- **Cumulative Automated Bot Submissions Blocked (`leads_spam_log.json`):** `351` (since Nov 15: `104`)
 
 ---
 
@@ -232,7 +232,7 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 - **Audited Sitemap URLs:** `36` (Broken URLs: `0`)
 - **GA4 (`G-XDPHV6MX44`) Coverage Across Sitemap:** `36/36` pages
 - **Remaining Audit Flags:** `{}`
-- **Immutable Ledger Entries Recorded This Cycle:** `111` (`reports/cycle-2026-11-15-to-2026-12-15-ledger.jsonl`)
+- **Immutable Ledger Entries Recorded This Cycle:** `114` (`reports/cycle-2026-11-15-to-2026-12-15-ledger.jsonl`)
 
 *Reporting Integrity Note:* All figures above are pulled directly from verified production crawls, Google Search Console (`sc-domain:framez.sg`), Google Analytics 4 (`547082278`), and cPanel server logs. No traffic, rankings, reviews, or leads are estimated or backdated.
 
@@ -240,7 +240,7 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 
 ## 7. GEO / AEO Readiness Scorecard
 
-- **Audit Timestamp:** `2026-12-05T04:17:17.218191+00:00`
+- **Audit Timestamp:** `2026-12-05T19:32:31.323229+00:00`
 - **Audited Live Sitemap Inventory:** `36` URLs
 - **Overall GEO / AEO Readiness Score:** **76.6 / 100**
 

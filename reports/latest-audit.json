@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:16:28.021364+00:00",
+  "generated_at": "2026-12-05T19:31:38.864839+00:00",
   "site": "https://framez.sg",
   "sitemap_urls": 36,
   "audited": 36,
@@ -10,7 +10,10 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/conference-and-mice-event-management",
+    "https://framez.sg/exhibition-and-trade-show-management"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -783,9 +786,9 @@
     {
       "url": "https://framez.sg/conference-and-mice-event-management",
       "status": 200,
-      "sha256": "06f94fea6ed85fbc660cddd7def436d43480678a7c9195b65e7ffa583af22863",
-      "content_length": 48551,
-      "sitemap_lastmod": "2026-11-23",
+      "sha256": "aed3df07aa79cfb9b0bdc81e526ea752e68536e30ba3fc54d5f96f32189bb9a8",
+      "content_length": 49181,
+      "sitemap_lastmod": "2026-12-05",
       "issues": [],
       "title": "Conference & MICE Event Management Company | Framez",
       "title_len": 51,
@@ -794,11 +797,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 966,
+      "word_count": 1014,
       "images": 5,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 49,
+      "internal_links": 50,
       "jsonld_types": [
         "WebPage",
         "BreadcrumbList",
@@ -840,9 +843,9 @@
     {
       "url": "https://framez.sg/exhibition-and-trade-show-management",
       "status": 200,
-      "sha256": "eb90a6d10b4d2b8c1e2a79519568df1cee52dc6bcdf7d927f14283d70c0ee224",
-      "content_length": 47632,
-      "sitemap_lastmod": "2026-11-24",
+      "sha256": "c5340f0bbca8596317cdad91984de8c355216a7e3336f48f6e203e7b5dee9d61",
+      "content_length": 48305,
+      "sitemap_lastmod": "2026-12-05",
       "issues": [],
       "title": "Exhibition & Trade Show Management Company | Framez",
       "title_len": 51,
@@ -851,11 +854,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 885,
+      "word_count": 925,
       "images": 5,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 46,
+      "internal_links": 49,
       "jsonld_types": [
         "WebPage",
         "BreadcrumbList",
