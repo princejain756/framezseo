@@ -1,8 +1,6 @@
 {
-  "generated_at": "2026-12-04T19:33:26.370014+00:00",
-  "waves_deployed_this_run": [
-    "https://framez.sg/corporate-event-case-studies"
-  ],
+  "generated_at": "2026-12-05T04:17:51.679469+00:00",
+  "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
     "date_sgt": "2026-12-05",
@@ -13,19 +11,16 @@
     "target_url": "https://framez.sg/event-management-company-in-singapore",
     "status": "ok",
     "message": "Added Singapore Green Plan 2030 & STB MICE sustainability pre-flight block.",
-    "timestamp": "2026-12-04T19:30:23.691043+00:00",
+    "timestamp": "2026-12-05T04:15:03.695817+00:00",
     "target_urls": [
       "https://framez.sg/event-management-company-in-singapore"
     ],
     "sha256_receipts": [
       {
         "file": "event-management-company-in-singapore.php",
-        "changed": true,
-        "bytes_before": 26049,
-        "bytes_after": 26821,
-        "sha256_before": "11f97b90c9dad5b9485b3e43d20909229b27f8a3fb6286f467e96b4580c7d602",
+        "changed": false,
+        "sha256_before": "a16ce3dc66f92d6bcd5e9ffd363e1fb102d2e2287834fc40ca85d54fc532d372",
         "sha256_after": "a16ce3dc66f92d6bcd5e9ffd363e1fb102d2e2287834fc40ca85d54fc532d372",
-        "readback_sha256": "a16ce3dc66f92d6bcd5e9ffd363e1fb102d2e2287834fc40ca85d54fc532d372",
         "sha256_verified": true
       }
     ],
@@ -35,7 +30,7 @@
     "urls": 36,
     "issues": 0,
     "broken": 0,
-    "changed": 3,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -66,7 +61,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-04T19:31:50.832976+00:00",
+    "generated_at": "2026-12-05T04:16:30.831484+00:00",
     "total_urls": 36,
     "core_urls": 20,
     "guide_urls": 16,
@@ -79,22 +74,20 @@
   },
   "sitemap": {
     "urls": 36,
-    "added": [
-      "https://framez.sg/corporate-event-case-studies"
-    ],
+    "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
-    "submitted": 3,
+    "submitted": 1,
     "status": 200,
     "ok": true
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
-  "deepseek": "error",
-  "deepseek_latency": null,
-  "deepseek_summary": null,
+  "deepseek": "ok",
+  "deepseek_latency": 34.43,
+  "deepseek_summary": "Singapore generates 4,656 impressions but only 2 clicks at position 50.9, while India delivers 72 clicks at position 28.0. GEO/AEO readiness is 76.6, with missing schema and zero-click page-1 pages requiring immediate title and meta rewrites.",
   "leads": {
     "verified_total": 6,
     "spam_blocked_total": 350
