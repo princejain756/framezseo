@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T04:16:31.932529+00:00",
+  "generated_at": "2026-12-06T19:31:47.541488+00:00",
   "site": "https://framez.sg",
-  "sitemap_urls": 36,
-  "audited": 36,
+  "sitemap_urls": 37,
+  "audited": 37,
   "broken": [],
   "pages_with_issues": 0,
   "issue_counts": {},
@@ -10,7 +10,10 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/blog",
+    "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -289,9 +292,9 @@
     {
       "url": "https://framez.sg/blog",
       "status": 200,
-      "sha256": "050792203b649d82210decf8c017861e14a28faf0fa1d65bb132c043e17808b8",
-      "content_length": 64496,
-      "sitemap_lastmod": "2026-12-04",
+      "sha256": "3f347f3b15c9a8aa0c37f3a7acc80f2eabd24a7b8ed94eb592cf9187e36c13bf",
+      "content_length": 65347,
+      "sitemap_lastmod": "2026-12-06",
       "issues": [],
       "title": "Corporate Event Planning Guides & Insights | Framez",
       "title_len": 51,
@@ -300,11 +303,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 926,
-      "images": 23,
+      "word_count": 954,
+      "images": 24,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 60,
+      "internal_links": 61,
       "jsonld_types": [
         "CollectionPage",
         "BreadcrumbList",
@@ -996,6 +999,34 @@
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
       "internal_links": 46,
+      "jsonld_types": [
+        "WebPage",
+        "BreadcrumbList",
+        "Article",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "url": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+      "status": 200,
+      "sha256": "20d6e8bcc31cb641e31a88a37c9aa2d4977472597261d6375e7e1ba9dfff4f0e",
+      "content_length": 46663,
+      "sitemap_lastmod": "2026-12-06",
+      "issues": [],
+      "title": "Sustainable Corporate Events & Green MICE Guide | Framez",
+      "title_len": 56,
+      "description_len": 153,
+      "canonical": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1_count": 1,
+      "has_ga4": true,
+      "word_count": 832,
+      "images": 4,
+      "images_missing_alt": 0,
+      "images_duplicate_alt": 0,
+      "internal_links": 44,
       "jsonld_types": [
         "WebPage",
         "BreadcrumbList",

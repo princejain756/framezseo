@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-06T04:17:23.399486+00:00",
+  "generated_at": "2026-12-06T19:32:38.149499+00:00",
   "site": "https://framez.sg",
-  "sitemap_urls": 36,
-  "audited_urls": 36,
-  "readiness_score": 76.6,
+  "sitemap_urls": 37,
+  "audited_urls": 37,
+  "readiness_score": 76.7,
   "readiness_breakdown": {
-    "schema_completeness_max25": 24.2,
+    "schema_completeness_max25": 24.3,
     "llms_parity_proof_max20": 20.0,
     "mixed_content_hygiene_max15": 15.0,
-    "script_jquery_hygiene_max15": 13.1,
-    "image_dims_lazy_max15": 4.3,
+    "script_jquery_hygiene_max15": 13.2,
+    "image_dims_lazy_max15": 4.2,
     "page1_ctr_hygiene_max10": 0.0
   },
   "schema_summary": {
     "counts": {
-      "Organization": 36,
+      "Organization": 37,
       "ProfessionalService": 3,
-      "FAQPage": 29,
+      "FAQPage": 30,
       "Service": 13,
-      "Article": 17,
-      "SpeakableSpecification": 15,
-      "BreadcrumbList": 35
+      "Article": 18,
+      "SpeakableSpecification": 16,
+      "BreadcrumbList": 36
     },
-    "checks_passed": 96,
-    "checks_total": 99,
+    "checks_passed": 99,
+    "checks_total": 102,
     "missing_schema_pages": [
       {
         "url": "https://framez.sg/corporate-event-management-company",
@@ -49,9 +49,9 @@
     ]
   },
   "llms_parity": {
-    "sitemap_url_count": 36,
-    "llms_txt_urls": 36,
-    "llms_full_txt_urls": 36,
+    "sitemap_url_count": 37,
+    "llms_txt_urls": 37,
+    "llms_full_txt_urls": 37,
     "missing_in_llms_txt": [],
     "missing_in_llms_full_txt": [],
     "extra_in_llms_txt": [],
@@ -206,9 +206,9 @@
         ]
       }
     ],
-    "images_total": 316,
-    "images_missing_dimensions": 310,
-    "images_missing_lazy": 142,
+    "images_total": 321,
+    "images_missing_dimensions": 315,
+    "images_missing_lazy": 146,
     "pages_missing_image_dimensions": [
       {
         "url": "https://framez.sg/",
@@ -262,8 +262,8 @@
       },
       {
         "url": "https://framez.sg/blog",
-        "missing": 23,
-        "total": 23
+        "missing": 24,
+        "total": 24
       },
       {
         "url": "https://framez.sg/get-in-touch",
@@ -389,6 +389,11 @@
         "url": "https://framez.sg/corporate-event-case-studies",
         "missing": 4,
         "total": 5
+      },
+      {
+        "url": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+        "missing": 4,
+        "total": 4
       }
     ],
     "pages_missing_image_lazy": [
@@ -445,7 +450,7 @@
       {
         "url": "https://framez.sg/blog",
         "missing": 4,
-        "total": 23
+        "total": 24
       },
       {
         "url": "https://framez.sg/get-in-touch",
@@ -571,6 +576,11 @@
         "url": "https://framez.sg/corporate-event-case-studies",
         "missing": 4,
         "total": 5
+      },
+      {
+        "url": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+        "missing": 4,
+        "total": 4
       }
     ]
   },
@@ -2494,8 +2504,8 @@
       "blocking_scripts": [
         "https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"
       ],
-      "images_total": 23,
-      "images_missing_dimensions": 23,
+      "images_total": 24,
+      "images_missing_dimensions": 24,
       "images_missing_lazy": 4,
       "page1_zero_ctr": null
     },
@@ -3379,6 +3389,37 @@
       "blocking_script_count": 0,
       "blocking_scripts": [],
       "images_total": 5,
+      "images_missing_dimensions": 4,
+      "images_missing_lazy": 4,
+      "page1_zero_ctr": null
+    },
+    {
+      "url": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+      "status": 200,
+      "role": "guide",
+      "jsonld_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "jsonld_invalid": 0,
+      "has_organization": true,
+      "has_professional_service": false,
+      "has_faq_page": true,
+      "has_service": false,
+      "has_article": true,
+      "has_speakable": true,
+      "missing_expected_schema": [],
+      "mixed_content_maps_google": [],
+      "mixed_content_assets": [],
+      "jquery_scripts": [],
+      "duplicate_jquery": false,
+      "blocking_script_count": 0,
+      "blocking_scripts": [],
+      "images_total": 4,
       "images_missing_dimensions": 4,
       "images_missing_lazy": 4,
       "page1_zero_ctr": null
