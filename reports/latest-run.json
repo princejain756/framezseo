@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:33:16.568053+00:00",
+  "generated_at": "2026-12-06T04:17:36.859825+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": "https://framez.sg/llms-full.txt",
     "status": "ok",
     "message": "Prepared modular staging block and refreshed llms-full.txt ahead of Wave 6.",
-    "timestamp": "2026-12-05T19:30:13.518432+00:00",
+    "timestamp": "2026-12-06T04:15:08.253638+00:00",
     "target_urls": [
       "https://framez.sg/conference-and-mice-event-management",
       "https://framez.sg/llms-full.txt"
@@ -19,22 +19,16 @@
     "sha256_receipts": [
       {
         "file": "conference-and-mice-event-management.php",
-        "changed": true,
-        "bytes_before": 15593,
-        "bytes_after": 16223,
-        "sha256_before": "26e8bbbffe1e0dc8f28420e32edab822ed8823172c7d351478fcf4d8698589af",
+        "changed": false,
+        "sha256_before": "2b2a07d87ca854fef0b02f43d7f9ca6787a6f93f8f0b9b978d6d2fde5e28f677",
         "sha256_after": "2b2a07d87ca854fef0b02f43d7f9ca6787a6f93f8f0b9b978d6d2fde5e28f677",
-        "readback_sha256": "2b2a07d87ca854fef0b02f43d7f9ca6787a6f93f8f0b9b978d6d2fde5e28f677",
         "sha256_verified": true
       },
       {
         "file": "exhibition-and-trade-show-management.php",
-        "changed": true,
-        "bytes_before": 14674,
-        "bytes_after": 15347,
-        "sha256_before": "d2b5ed9bd6e9ffa99b4024b28220261c721ba5968e1fa219fc60836addef7b44",
+        "changed": false,
+        "sha256_before": "805ad6c904e549b33e5b6a21c33433da6c21ef4519474cb3c164f1c6a9377f42",
         "sha256_after": "805ad6c904e549b33e5b6a21c33433da6c21ef4519474cb3c164f1c6a9377f42",
-        "readback_sha256": "805ad6c904e549b33e5b6a21c33433da6c21ef4519474cb3c164f1c6a9377f42",
         "sha256_verified": true
       },
       {
@@ -53,7 +47,7 @@
     "urls": 36,
     "issues": 0,
     "broken": 0,
-    "changed": 2,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -84,7 +78,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-05T19:31:43.678314+00:00",
+    "generated_at": "2026-12-06T04:16:36.743045+00:00",
     "total_urls": 36,
     "core_urls": 20,
     "guide_urls": 16,
@@ -101,18 +95,18 @@
     "urls": 36,
     "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
-    "submitted": 3,
+    "submitted": 1,
     "status": 200,
     "ok": true
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
-  "deepseek": "error",
-  "deepseek_latency": null,
-  "deepseek_summary": null,
+  "deepseek": "ok",
+  "deepseek_latency": 13.43,
+  "deepseek_summary": "Singapore carries almost all impressions (4656) but only 2 clicks at position 50.9, while India converts at 3.24 percent CTR from 2220 impressions at position 28.0. GEO readiness is 76.6, dragged to zero by page-1 CTR hygiene and 310 of 316 images missing dimensions, so today prioritizes Singapore page-1 zero-CTR fixes and image dimension remediation.",
   "leads": {
     "verified_total": 6,
     "spam_blocked_total": 351
