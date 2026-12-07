@@ -1,8 +1,6 @@
 {
-  "generated_at": "2026-12-06T19:33:06.445151+00:00",
-  "waves_deployed_this_run": [
-    "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india"
-  ],
+  "generated_at": "2026-12-07T04:17:48.958771+00:00",
+  "waves_deployed_this_run": [],
   "daily_action": {
     "status": "wave_release_day",
     "action": {
@@ -19,7 +17,7 @@
     "urls": 37,
     "issues": 0,
     "broken": 0,
-    "changed": 2,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -50,7 +48,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-06T19:31:50.285514+00:00",
+    "generated_at": "2026-12-07T04:16:33.651326+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -63,22 +61,19 @@
   },
   "sitemap": {
     "urls": 37,
-    "added": [
-      "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india"
-    ],
+    "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
-    "submitted": 2,
-    "status": 200,
-    "ok": true
+    "submitted": 0,
+    "status": null
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
-  "deepseek": "ok",
-  "deepseek_latency": 28.27,
-  "deepseek_summary": "Singapore carries 4656 impressions and 2 clicks at 0.0004 CTR and position 50.9, while India carries 72 clicks from 2220 impressions at 0.0324 CTR and position 28.0. Priority today is fixing page 1 zero CTR on high impression production and budget pages plus adding missing ProfessionalService and FAQPage schema to support AI citation.",
+  "deepseek": "error",
+  "deepseek_latency": null,
+  "deepseek_summary": null,
   "leads": {
     "verified_total": 7,
     "spam_blocked_total": 351
