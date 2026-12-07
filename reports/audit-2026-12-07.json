@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T04:16:30.946196+00:00",
+  "generated_at": "2026-12-07T19:31:37.870446+00:00",
   "site": "https://framez.sg",
   "sitemap_urls": 37,
   "audited": 37,
@@ -10,7 +10,10 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/b2b-event-agency-rfp-evaluation-guide",
+    "https://framez.sg/event-management-company-in-singapore"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -561,9 +564,9 @@
     {
       "url": "https://framez.sg/b2b-event-agency-rfp-evaluation-guide",
       "status": 200,
-      "sha256": "ca7c9b326667702388189c7ed1c311ae2334717730dba6a29b180e6273a5678b",
-      "content_length": 57152,
-      "sitemap_lastmod": "2026-11-17",
+      "sha256": "b7b5653855ccdb0115f18eeae856d06b1426d71ebacd4e751e164649f8e82ed5",
+      "content_length": 58229,
+      "sitemap_lastmod": "2026-12-07",
       "issues": [],
       "title": "B2B Event Agency RFP & Evaluation Guide | Framez",
       "title_len": 48,
@@ -572,11 +575,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 1540,
+      "word_count": 1588,
       "images": 4,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 33,
+      "internal_links": 36,
       "jsonld_types": [
         "TechArticle",
         "FAQPage",
@@ -754,9 +757,9 @@
     {
       "url": "https://framez.sg/event-management-company-in-singapore",
       "status": 200,
-      "sha256": "9237341ccccc5b3aaa5b5e7e3fe5ddf462fc1221de33764703c7f1c73dc8ab80",
-      "content_length": 59779,
-      "sitemap_lastmod": "2026-12-04",
+      "sha256": "e8eff7719b6a4aa3bf05d4da7b7042d87f4c9c58baaf9ae8313ef0cb89cf1ec6",
+      "content_length": 60338,
+      "sitemap_lastmod": "2026-12-07",
       "issues": [],
       "title": "Corporate Event Management Company Singapore | Framez",
       "title_len": 53,
@@ -765,11 +768,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 1922,
+      "word_count": 1958,
       "images": 5,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 56,
+      "internal_links": 57,
       "jsonld_types": [
         "WebPage",
         "BreadcrumbList",

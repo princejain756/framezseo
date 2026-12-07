@@ -1,23 +1,49 @@
 {
-  "generated_at": "2026-12-07T04:17:48.958771+00:00",
+  "generated_at": "2026-12-07T19:32:40.870248+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
-    "status": "wave_release_day",
-    "action": {
-      "action_id": "wave6_sustainable_events_esg_guide_release",
-      "title": "Wave 6: Sustainable Corporate Events & ESG Guide Release",
-      "kind": "major_wave_release",
-      "summary": "Launches /sustainable-corporate-events-esg-guide-singapore-india addressing enterprise MNC and Singapore Green MICE requirements.",
-      "is_wave": true,
-      "wave_id": "wave6_2026_12_07"
-    },
-    "date": "2026-12-07"
+    "event": "daily_micro_action_executed",
+    "date_sgt": "2026-12-08",
+    "action_id": "esg_cross_linking_sprint",
+    "title": "ESG & Sustainability Cross-Linking across Service Pages",
+    "kind": "internal_linking",
+    "target_file": "b2b-event-agency-rfp-evaluation-guide.php",
+    "target_url": "https://framez.sg/b2b-event-agency-rfp-evaluation-guide",
+    "status": "ok",
+    "message": "Cross-linked Sustainable Corporate Events ESG guide from Singapore and RFP evaluation pages.",
+    "timestamp": "2026-12-07T19:30:10.365127+00:00",
+    "target_urls": [
+      "https://framez.sg/event-management-company-in-singapore",
+      "https://framez.sg/b2b-event-agency-rfp-evaluation-guide"
+    ],
+    "sha256_receipts": [
+      {
+        "file": "event-management-company-in-singapore.php",
+        "changed": true,
+        "bytes_before": 26821,
+        "bytes_after": 27380,
+        "sha256_before": "a16ce3dc66f92d6bcd5e9ffd363e1fb102d2e2287834fc40ca85d54fc532d372",
+        "sha256_after": "a074cb483376820d60234651df73eff28f32258df553812d6d5dd6801af2eb0c",
+        "readback_sha256": "a074cb483376820d60234651df73eff28f32258df553812d6d5dd6801af2eb0c",
+        "sha256_verified": true
+      },
+      {
+        "file": "b2b-event-agency-rfp-evaluation-guide.php",
+        "changed": true,
+        "bytes_before": 24196,
+        "bytes_after": 25273,
+        "sha256_before": "d58706bd256fb059c49e10752448bbdbafe49dc74cc61fcda1b73f0419799849",
+        "sha256_after": "e1e4fa318f5d296555ddd0791fe6f3c590fe471b8b5a86d916fc13bf390a6942",
+        "readback_sha256": "e1e4fa318f5d296555ddd0791fe6f3c590fe471b8b5a86d916fc13bf390a6942",
+        "sha256_verified": true
+      }
+    ]
   },
   "audit": {
     "urls": 37,
     "issues": 0,
     "broken": 0,
-    "changed": 0,
+    "changed": 2,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -48,7 +74,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-07T04:16:33.651326+00:00",
+    "generated_at": "2026-12-07T19:31:40.669550+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -63,19 +89,20 @@
     "urls": 37,
     "added": [],
     "removed": [],
-    "uploaded": false
+    "uploaded": true
   },
   "indexnow": {
-    "submitted": 0,
-    "status": null
+    "submitted": 2,
+    "status": 200,
+    "ok": true
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
-  "deepseek": "error",
-  "deepseek_latency": null,
-  "deepseek_summary": null,
+  "deepseek": "ok",
+  "deepseek_latency": 12.36,
+  "deepseek_summary": "Singapore generates 4656 impressions at 0.0004 CTR and avg position 50.9 while India drives 72 of 83 clicks, so Singapore visibility is the primary gap. GEO readiness sits at 76.7 with page1_ctr_hygiene at 0.0 and 315 of 321 images missing dimensions; fix page-1 zero-CTR pages first.",
   "leads": {
     "verified_total": 7,
-    "spam_blocked_total": 351
+    "spam_blocked_total": 352
   }
 }
