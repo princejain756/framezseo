@@ -1,48 +1,54 @@
 {
-  "analysis_date": "2026-12-08",
-  "executive_summary": "Singapore shows 4,656 impressions, 2 clicks, 0.0004 CTR and position 50.9, while India shows 2,220 impressions, 72 clicks, 0.0324 CTR and position 28.0. GEO readiness is 76.7 with page1 CTR hygiene at 0.0 and 315 of 321 images missing dimensions, so today priority is converting Singapore virtual event queries and fixing page1 CTR and image schema gaps.",
+  "analysis_date": "2026-12-09",
+  "executive_summary": "Singapore has 4,656 impressions and 2 clicks at average position 50.9 while India has 2,220 impressions and 72 clicks at position 28.0. GEO readiness is 76.7 with page 1 CTR hygiene at 0 and image dimensions incomplete, so today priority is fixing zero CTR page 1 assets and adding citation ready schema on the corporate event management page.",
   "top_keyword_opportunities": [
     {
       "target_query": "online event management companies",
-      "current_metric": "607 impressions, 0 clicks, 0.0 CTR, position 27.7",
-      "optimization_action": "Rewrite title to 'Online Event Management Companies Singapore | Framez' and meta to state Singapore corporate event delivery; add FAQ block on selecting an online event management company and link from /event-planner.",
+      "current_metric": "impressions: 607, clicks: 0, ctr: 0.0, position: 27.7",
+      "optimization_action": "Add a Singapore focused H2 and FAQ block covering vendor selection, AV scope, and virtual platform support; rewrite title and meta to mention Singapore corporate event management and link from /event-planner.",
       "target_landing_page": "/corporate-event-management-company"
     },
     {
       "target_query": "virtual event management companies",
-      "current_metric": "581 impressions, 0 clicks, 0.0 CTR, position 45.1",
-      "optimization_action": "Add H2 'Virtual Event Management Companies for Singapore Teams' with FAQ on hybrid platforms, AV and run of show; link to /corporate-event-management-company from /event-planner.",
-      "target_landing_page": "/corporate-event-management-company"
-    },
-    {
-      "target_query": "virtual event company singapore",
-      "current_metric": "187 impressions, 0 clicks, 0.0 CTR, position 85.4",
-      "optimization_action": "Create a local proof section with the Singapore office address, virtual event delivery scope and FAQ; set title 'Virtual Event Company Singapore | Framez'.",
+      "current_metric": "impressions: 581, clicks: 0, ctr: 0.0, position: 45.1",
+      "optimization_action": "Create a comparison style section for virtual event management companies in Singapore and Bangalore; add FAQPage answers on hybrid production, platform selection, and on site staffing; add internal links from /our-events-and-services.",
       "target_landing_page": "/corporate-event-management-company"
     },
     {
       "target_query": "corporate event management companies in bangalore",
-      "current_metric": "57 impressions, 1 click, 0.0175 CTR, position 20.8",
-      "optimization_action": "Rewrite title and meta around Bangalore corporate event management; add FAQ on Bangalore conference, launch and office event delivery; add internal links from /event-management-company-in-india and /event-planner.",
+      "current_metric": "impressions: 57, clicks: 1, ctr: 0.0175, position: 20.8",
+      "optimization_action": "Add a Bangalore specific H2 and direct answer paragraph with Koramangala office context, service scope, and RFP steps; update title and meta to include Bangalore and corporate event management companies.",
+      "target_landing_page": "/corporate-event-management-company"
+    },
+    {
+      "target_query": "list event management companies in india experienced working with singapore-based apac regional hqs.",
+      "current_metric": "impressions: 26, clicks: 0, ctr: 0.0, position: 7.7",
+      "optimization_action": "Insert an answer first paragraph naming Framez dual office setup and Singapore to India event delivery model; add a FAQ item for Singapore based regional HQ buyers and link to /event-management-company-in-india.",
       "target_landing_page": "/corporate-event-management-company"
     },
     {
       "target_query": "product launch events company in bangalore",
-      "current_metric": "24 impressions, 0 clicks, 0.0 CTR, position 9.4",
-      "optimization_action": "Add FAQPage schema and H2 'Product Launch Events Company in Bangalore'; rewrite meta with Bangalore launch scope and proposal CTA.",
+      "current_metric": "impressions: 24, clicks: 0, ctr: 0.0, position: 9.4",
+      "optimization_action": "Rewrite title and meta with product launch events and Bangalore; add an H2 checklist for stage, AV, run of show, and venue production; link from /corporate-product-launch-event-architecture to /corporate-event-management-company.",
       "target_landing_page": "/corporate-product-launch-event-architecture"
     },
     {
-      "target_query": "list event management companies in india experienced working with singapore-based apac regional hqs.",
-      "current_metric": "26 impressions, 0 clicks, 0.0 CTR, position 7.7",
-      "optimization_action": "Add a cross-border FAQ for Singapore-based APAC regional HQs using India event teams; include the exact query phrase in an H2 and link to /event-management-company-in-india.",
-      "target_landing_page": "/corporate-event-management-company"
+      "target_query": "how do i choose a professional agency that can handle end-to-end event planning and execution?",
+      "current_metric": "impressions: 10, clicks: 0, ctr: 0.0, position: 2.0",
+      "optimization_action": "Add a direct FAQ answer with evaluation criteria for end to end event planning; include budget, production, venue, and reporting checks; link from /get-in-touch to /b2b-event-agency-rfp-evaluation-guide.",
+      "target_landing_page": "/b2b-event-agency-rfp-evaluation-guide"
+    },
+    {
+      "target_query": "we run south and southeast asia out of singapore, including india, which indian event company should manage our india office events?",
+      "current_metric": "impressions: 10, clicks: 0, ctr: 0.0, position: 6.8",
+      "optimization_action": "Add a Singapore HQ to India event delivery answer block with Bangalore office facts and cross border scope; add FAQ schema and internal link from /corporate-event-management-company.",
+      "target_landing_page": "/event-management-company-in-india"
     }
   ],
   "geo_aeo_citation_strategy": {
     "ai_engine_focus": "ChatGPT Search, Perplexity AI, Google AI Overviews",
-    "recommended_schema_type": "ProfessionalService, FAQPage",
-    "citation_anchor_text": "Framez Events & Productions operates from Prudential Tower at 30 Cecil Street, #19-08, Singapore 049712, and maintains its India headquarters in Koramangala, Bangalore, serving corporate event buyers in Singapore and India.",
+    "recommended_schema_type": "ProfessionalService and FAQPage",
+    "citation_anchor_text": "Framez Events & Productions operates a Singapore office at Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712, and an India headquarters in Koramangala, Bangalore.",
     "target_entities": [
       "Prudential Tower Singapore",
       "Marina Bay Sands Expo",
@@ -52,97 +58,94 @@
   },
   "geo_technical_remediations": [
     {
-      "issue": "Page1 CTR hygiene score is 0.0; /corporate-product-launch-event-architecture has 175 impressions and 0 clicks at position 6.8, /get-in-touch has 170 impressions and 0 clicks at position 9.4, and /corporate-event-budget-planning-guide has 121 impressions and 0 clicks at position 9.3.",
+      "issue": "Missing ProfessionalService schema on the corporate event management service page.",
       "affected_pages": [
-        "/corporate-product-launch-event-architecture",
-        "/get-in-touch",
-        "/corporate-event-budget-planning-guide"
+        "/corporate-event-management-company"
       ],
-      "action": "Rewrite title and meta for query intent, add FAQPage where absent, and add one contextual internal link from each page to /corporate-event-management-company."
+      "action": "Add ProfessionalService JSON-LD with address, areaServed for Singapore and Bangalore, serviceType corporate event management, and sameAs links to verified profiles."
+    },
+    {
+      "issue": "Missing FAQPage schema on service and guide pages.",
+      "affected_pages": [
+        "/experiential-marketing-brand-activations",
+        "/corporate-event-trends-singapore"
+      ],
+      "action": "Add FAQPage JSON-LD with 4 to 6 buyer questions on scope, venues, production, lead times, and Singapore or India delivery."
     },
     {
       "issue": "315 of 321 images are missing dimensions and 146 images are missing lazy loading.",
       "affected_pages": [
         "sitewide"
       ],
-      "action": "Add width and height attributes to all image tags and set loading='lazy' on non-hero images."
+      "action": "Add width and height attributes to all image tags and add loading equals lazy to below fold images while keeping above fold hero images eager."
     },
     {
-      "issue": "18 pages carry blocking scripts with 18 total blocking scripts.",
+      "issue": "18 pages have blocking scripts and total blocking scripts is 18.",
       "affected_pages": [
-        "sitewide: 18 pages"
+        "sitewide"
       ],
-      "action": "Defer or async load noncritical scripts and remove render-blocking third-party tags from the critical path."
+      "action": "Defer or async noncritical JavaScript and remove duplicate libraries; keep only required event tracking and schema scripts in the critical path."
     },
     {
-      "issue": "Missing ProfessionalService schema on /corporate-event-management-company; missing FAQPage schema on /experiential-marketing-brand-activations and /corporate-event-trends-singapore.",
+      "issue": "Page 1 CTR hygiene score is 0.0 with zero clicks on high impression landing pages.",
       "affected_pages": [
-        "/corporate-event-management-company",
-        "/experiential-marketing-brand-activations",
-        "/corporate-event-trends-singapore"
+        "/corporate-product-launch-event-architecture",
+        "/get-in-touch",
+        "/corporate-event-budget-planning-guide"
       ],
-      "action": "Add the missing JSON-LD schema types with visible matching page copy, service area, address and FAQ answers."
+      "action": "Rewrite title tags and meta descriptions around buyer intent, add answer first paragraphs, and place a direct proposal CTA above the fold."
     }
   ],
   "page_micro_optimizations": [
     {
-      "page_slug": "/corporate-event-management-company",
-      "recommended_title_tag": "Corporate Event Management Singapore & Bangalore | Framez",
-      "recommended_meta_description": "Framez plans and produces corporate events in Singapore and Bangalore. Request an RFP response for conferences, launches and virtual events.",
-      "content_hook": "Add H2 'How Framez Supports Singapore Regional HQs and Bangalore India Operations' with cross-border delivery proof and a visible FAQ block."
-    },
-    {
       "page_slug": "/corporate-product-launch-event-architecture",
-      "recommended_title_tag": "Bangalore Product Launch Event Architecture | Framez",
-      "recommended_meta_description": "Plan a product launch in Bangalore with stage, AV, content and run of show support from Framez. Request a launch event proposal.",
-      "content_hook": "Add H2 'Product Launch Event Checklist for Bangalore Corporate Buyers' with venue, AV, rehearsal and run of show items."
-    },
-    {
-      "page_slug": "/get-in-touch",
-      "recommended_title_tag": "Contact Framez Events Singapore and Bangalore",
-      "recommended_meta_description": "Contact Framez for corporate event production in Singapore and Bangalore. Share your brief and request a proposal from our event team.",
-      "content_hook": "Add H2 'What to Include in Your Corporate Event Brief' with fields for venue, attendee count, production scope and budget range."
+      "recommended_title_tag": "Corporate Product Launch Event Architecture | Framez",
+      "recommended_meta_description": "Plan product launch events in Singapore and Bangalore with stage, AV, and run of show architecture. Request a Framez proposal.",
+      "content_hook": "Add an H2 called Product Launch Event Architecture Checklist for Singapore and Bangalore Buyers with venue, stage, AV, and rehearsal checkpoints."
     },
     {
       "page_slug": "/corporate-event-budget-planning-guide",
       "recommended_title_tag": "Corporate Event Budget Planning Guide | Framez",
-      "recommended_meta_description": "Use this corporate event budget planning guide for Singapore and India events. Request a Framez proposal for venue, AV and production scope.",
-      "content_hook": "Add H2 'Budget Lines Singapore and Bangalore Event Buyers Should Compare' with venue, AV, manpower, permits and contingency rows."
+      "recommended_meta_description": "Build a corporate event budget for Singapore or Bangalore. Review venue, AV, F&B, and contingency lines. Request a planning review.",
+      "content_hook": "Add an H2 called Budget Line Items for Singapore and Bangalore Corporate Events with a table for venue, production, F&B, manpower, and contingency."
+    },
+    {
+      "page_slug": "/event-planner",
+      "recommended_title_tag": "Corporate Event Planner for Singapore and Bangalore | Framez",
+      "recommended_meta_description": "Framez plans conferences, launches, and B2B events in Singapore and Bangalore. Review scope, venue, and production needs. Request a proposal.",
+      "content_hook": "Add an H2 called Conference and Event Planning Scope for Corporate Buyers with a direct answer on end to end planning, vendor management, and on site execution."
     }
   ],
   "upcoming_wave_enhancements": {
     "wave_title": "wave6_2026_12_07: sustainable-corporate-events-esg-guide-singapore-india",
     "release_date": "2026-12-07",
     "recommended_h2_topics": [
-      "Modular Stage Design for Low-Waste Corporate Events",
-      "Low-Waste F&B and LED Energy Choices in Singapore and India",
-      "Honest ESG Reporting for Corporate Event Buyers",
-      "Venue Sustainability Checklists for Singapore and Bangalore"
+      "Modular Stage Design and Low Waste F&B for Corporate Events",
+      "LED Energy Choices and Practical Measurement for Event Production",
+      "ESG Reporting Checks for Singapore and India Corporate Event Buyers"
     ],
     "local_singapore_entities": [
       "Marina Bay Sands Expo",
-      "Suntec Singapore Convention & Exhibition Centre",
-      "Singapore Tourism Board MICE",
-      "Singapore Green Plan 2030"
+      "Singapore Tourism Board MICE"
     ],
-    "commercial_call_to_action": "Request a sustainable event production proposal for Singapore or Bangalore with defined waste, energy and reporting scope."
+    "commercial_call_to_action": "Request an ESG event brief for Singapore or Bangalore with venue, waste, energy, and reporting checklists."
   },
   "meta": {
     "model": "deepseek-v4.1-flash",
     "gateway": "https://amr-link.open-design.ai/v1/chat/completions",
-    "latency_seconds": 28.33,
+    "latency_seconds": 32.6,
     "usage": {
       "prompt_tokens": 7311,
       "prompt_tokens_details": {
         "cached_read_tokens": 0,
         "cached_tokens": 0
       },
-      "completion_tokens": 5130,
+      "completion_tokens": 5516,
       "completion_tokens_details": {
-        "reasoning_tokens": 3426
+        "reasoning_tokens": 3740
       },
-      "total_tokens": 12441
+      "total_tokens": 12827
     },
-    "timestamp_utc": "2026-12-08T04:17:52.034231+00:00"
+    "timestamp_utc": "2026-12-08T19:33:33.953289+00:00"
   }
 }

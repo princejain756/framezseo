@@ -1,37 +1,20 @@
 {
-  "generated_at": "2026-12-08T04:17:52.038311+00:00",
+  "generated_at": "2026-12-08T19:33:33.958995+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
-    "date_sgt": "2026-12-08",
-    "action_id": "esg_cross_linking_sprint",
-    "title": "ESG & Sustainability Cross-Linking across Service Pages",
-    "kind": "internal_linking",
-    "target_file": "b2b-event-agency-rfp-evaluation-guide.php",
-    "target_url": "https://framez.sg/b2b-event-agency-rfp-evaluation-guide",
+    "date_sgt": "2026-12-09",
+    "action_id": "mobile_core_web_vitals_sprint",
+    "title": "Sitewide Core Web Vitals & Asset Bloat Verification Audit",
+    "kind": "technical_performance",
+    "target_file": "reports/cwv-asset-audit.json",
+    "target_url": null,
     "status": "ok",
-    "message": "Cross-linked Sustainable Corporate Events ESG guide from Singapore and RFP evaluation pages.",
-    "timestamp": "2026-12-08T04:15:04.550205+00:00",
-    "target_urls": [
-      "https://framez.sg/event-management-company-in-singapore",
-      "https://framez.sg/b2b-event-agency-rfp-evaluation-guide"
-    ],
-    "sha256_receipts": [
-      {
-        "file": "event-management-company-in-singapore.php",
-        "changed": false,
-        "sha256_before": "a074cb483376820d60234651df73eff28f32258df553812d6d5dd6801af2eb0c",
-        "sha256_after": "a074cb483376820d60234651df73eff28f32258df553812d6d5dd6801af2eb0c",
-        "sha256_verified": true
-      },
-      {
-        "file": "b2b-event-agency-rfp-evaluation-guide.php",
-        "changed": false,
-        "sha256_before": "e1e4fa318f5d296555ddd0791fe6f3c590fe471b8b5a86d916fc13bf390a6942",
-        "sha256_after": "e1e4fa318f5d296555ddd0791fe6f3c590fe471b8b5a86d916fc13bf390a6942",
-        "sha256_verified": true
-      }
-    ]
+    "message": "CWV & asset bloat audit saved for 37 URLs (0 legacy bloat hits).",
+    "timestamp": "2026-12-08T19:30:46.129969+00:00",
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/cwv-asset-audit.json",
+    "urls_audited": 37,
+    "legacy_bloat_hits_total": 0
   },
   "audit": {
     "urls": 37,
@@ -68,7 +51,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-08T04:16:35.601243+00:00",
+    "generated_at": "2026-12-08T19:32:14.781632+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -86,17 +69,16 @@
     "uploaded": false
   },
   "indexnow": {
-    "submitted": 1,
-    "status": 200,
-    "ok": true
+    "submitted": 0,
+    "status": null
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 28.33,
-  "deepseek_summary": "Singapore shows 4,656 impressions, 2 clicks, 0.0004 CTR and position 50.9, while India shows 2,220 impressions, 72 clicks, 0.0324 CTR and position 28.0. GEO readiness is 76.7 with page1 CTR hygiene at 0.0 and 315 of 321 images missing dimensions, so today priority is converting Singapore virtual event queries and fixing page1 CTR and image schema gaps.",
+  "deepseek_latency": 32.6,
+  "deepseek_summary": "Singapore has 4,656 impressions and 2 clicks at average position 50.9 while India has 2,220 impressions and 72 clicks at position 28.0. GEO readiness is 76.7 with page 1 CTR hygiene at 0 and image dimensions incomplete, so today priority is fixing zero CTR page 1 assets and adding citation ready schema on the corporate event management page.",
   "leads": {
     "verified_total": 7,
-    "spam_blocked_total": 352
+    "spam_blocked_total": 354
   }
 }
