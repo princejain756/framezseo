@@ -1,20 +1,19 @@
 {
-  "generated_at": "2026-12-09T04:18:45.667552+00:00",
+  "generated_at": "2026-12-09T19:34:01.850192+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
-    "date_sgt": "2026-12-09",
-    "action_id": "mobile_core_web_vitals_sprint",
-    "title": "Sitewide Core Web Vitals & Asset Bloat Verification Audit",
-    "kind": "technical_performance",
-    "target_file": "reports/cwv-asset-audit.json",
+    "date_sgt": "2026-12-10",
+    "action_id": "redirect_canonical_hygiene_audit",
+    "title": "301 Redirect Hygiene & Canonical Header Verification",
+    "kind": "technical_seo",
+    "target_file": "reports/redirect-canonical-audit.json",
     "target_url": null,
     "status": "ok",
-    "message": "CWV & asset bloat audit saved for 37 URLs (0 legacy bloat hits).",
-    "timestamp": "2026-12-09T04:15:47.305457+00:00",
-    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/cwv-asset-audit.json",
-    "urls_audited": 37,
-    "legacy_bloat_hits_total": 0
+    "message": "Redirect & canonical hygiene crawl finished (37 canonicals, 0 issues).",
+    "timestamp": "2026-12-09T19:30:58.716346+00:00",
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/redirect-canonical-audit.json",
+    "canonical_issues_count": 0
   },
   "audit": {
     "urls": 37,
@@ -51,7 +50,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-09T04:17:16.332170+00:00",
+    "generated_at": "2026-12-09T19:32:27.833682+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,

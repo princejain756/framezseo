@@ -1,0 +1,428 @@
+{
+  "generated_at": "2026-12-09T19:30:58.713141+00:00",
+  "date_sgt": "2026-12-10",
+  "canonical_checked": 37,
+  "canonical_issues_count": 0,
+  "canonical_issues": [],
+  "legacy_redirect_checks": [
+    {
+      "initial_url": "https://framez.sg/get-to-know-us",
+      "final_url": "https://framez.sg/about-us",
+      "final_status": 200,
+      "hops": [
+        {
+          "from": "https://framez.sg/get-to-know-us",
+          "status": 301,
+          "to": "https://framez.sg/about-us"
+        }
+      ],
+      "hop_count": 1,
+      "canonical": "https://framez.sg/about-us"
+    },
+    {
+      "initial_url": "https://framez.sg/our-team",
+      "final_url": "https://framez.sg/about-us",
+      "final_status": 200,
+      "hops": [
+        {
+          "from": "https://framez.sg/our-team",
+          "status": 301,
+          "to": "https://framez.sg/about-us"
+        }
+      ],
+      "hop_count": 1,
+      "canonical": "https://framez.sg/about-us"
+    },
+    {
+      "initial_url": "https://framez.sg/social-event",
+      "final_url": "https://framez.sg/our-events-and-services",
+      "final_status": 200,
+      "hops": [
+        {
+          "from": "https://framez.sg/social-event",
+          "status": 301,
+          "to": "https://framez.sg/our-events-and-services"
+        }
+      ],
+      "hop_count": 1,
+      "canonical": "https://framez.sg/our-events-and-services"
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-event-management-company.php",
+      "final_url": "https://framez.sg/corporate-event-management-company",
+      "final_status": 200,
+      "hops": [
+        {
+          "from": "https://framez.sg/corporate-event-management-company.php",
+          "status": 301,
+          "to": "https://framez.sg/corporate-event-management-company"
+        }
+      ],
+      "hop_count": 1,
+      "canonical": "https://framez.sg/corporate-event-management-company"
+    },
+    {
+      "initial_url": "https://framez.sg/event-management-company-in-singapore.php",
+      "final_url": "https://framez.sg/event-management-company-in-singapore",
+      "final_status": 200,
+      "hops": [
+        {
+          "from": "https://framez.sg/event-management-company-in-singapore.php",
+          "status": 301,
+          "to": "https://framez.sg/event-management-company-in-singapore"
+        }
+      ],
+      "hop_count": 1,
+      "canonical": "https://framez.sg/event-management-company-in-singapore"
+    },
+    {
+      "initial_url": "https://www.framez.sg/",
+      "final_url": "https://framez.sg/",
+      "final_status": 200,
+      "hops": [
+        {
+          "from": "https://www.framez.sg/",
+          "status": 301,
+          "to": "https://framez.sg/"
+        }
+      ],
+      "hop_count": 1,
+      "canonical": "https://framez.sg/"
+    }
+  ],
+  "canonical_results": [
+    {
+      "initial_url": "https://framez.sg/",
+      "final_url": "https://framez.sg/",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/about-us",
+      "final_url": "https://framez.sg/about-us",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/about-us",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/our-events-and-services",
+      "final_url": "https://framez.sg/our-events-and-services",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/our-events-and-services",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-event-management-company",
+      "final_url": "https://framez.sg/corporate-event-management-company",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/corporate-event-management-company",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/event-management-company-in-bangalore",
+      "final_url": "https://framez.sg/event-management-company-in-bangalore",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/event-management-company-in-bangalore",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/event-management-company-in-india",
+      "final_url": "https://framez.sg/event-management-company-in-india",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/event-management-company-in-india",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/event-planner",
+      "final_url": "https://framez.sg/event-planner",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/event-planner",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/event-marketing-services",
+      "final_url": "https://framez.sg/event-marketing-services",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/event-marketing-services",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/experiential-marketing-brand-activations",
+      "final_url": "https://framez.sg/experiential-marketing-brand-activations",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/experiential-marketing-brand-activations",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/clientele",
+      "final_url": "https://framez.sg/clientele",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/clientele",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/blog",
+      "final_url": "https://framez.sg/blog",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/blog",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/get-in-touch",
+      "final_url": "https://framez.sg/get-in-touch",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/get-in-touch",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/book-a-demo",
+      "final_url": "https://framez.sg/book-a-demo",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/book-a-demo",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-event-budget-planning-guide",
+      "final_url": "https://framez.sg/corporate-event-budget-planning-guide",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/corporate-event-budget-planning-guide",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/annual-day-and-awards-night-planning-guide",
+      "final_url": "https://framez.sg/annual-day-and-awards-night-planning-guide",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/annual-day-and-awards-night-planning-guide",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-event-roi-measurement-guide",
+      "final_url": "https://framez.sg/corporate-event-roi-measurement-guide",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/corporate-event-roi-measurement-guide",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/singapore-corporate-event-planning-checklist",
+      "final_url": "https://framez.sg/singapore-corporate-event-planning-checklist",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/singapore-corporate-event-planning-checklist",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-event-planning-handbook-2027",
+      "final_url": "https://framez.sg/corporate-event-planning-handbook-2027",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/corporate-event-planning-handbook-2027",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/experiential-brand-activations-framework",
+      "final_url": "https://framez.sg/experiential-brand-activations-framework",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/experiential-brand-activations-framework",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/executive-offsite-retreat-blueprint",
+      "final_url": "https://framez.sg/executive-offsite-retreat-blueprint",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/executive-offsite-retreat-blueprint",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/b2b-event-agency-rfp-evaluation-guide",
+      "final_url": "https://framez.sg/b2b-event-agency-rfp-evaluation-guide",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/b2b-event-agency-rfp-evaluation-guide",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-product-launch-event-architecture",
+      "final_url": "https://framez.sg/corporate-product-launch-event-architecture",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/corporate-product-launch-event-architecture",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/high-security-cxo-board-summit-protocol",
+      "final_url": "https://framez.sg/high-security-cxo-board-summit-protocol",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/high-security-cxo-board-summit-protocol",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/festive-corporate-gala-diwali-celebrations",
+      "final_url": "https://framez.sg/festive-corporate-gala-diwali-celebrations",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/festive-corporate-gala-diwali-celebrations",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-family-day-carnival-safety-logistics",
+      "final_url": "https://framez.sg/corporate-family-day-carnival-safety-logistics",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/corporate-family-day-carnival-safety-logistics",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-event-trends-singapore",
+      "final_url": "https://framez.sg/corporate-event-trends-singapore",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/corporate-event-trends-singapore",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/Framez-Public-Statement-on-Health-and-Safety-Commitment",
+      "final_url": "https://framez.sg/Framez-Public-Statement-on-Health-and-Safety-Commitment",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/Framez-Public-Statement-on-Health-and-Safety-Commitment",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/event-management-company-in-singapore",
+      "final_url": "https://framez.sg/event-management-company-in-singapore",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/event-management-company-in-singapore",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/conference-and-mice-event-management",
+      "final_url": "https://framez.sg/conference-and-mice-event-management",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/conference-and-mice-event-management",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/dinner-and-dance-event-management-singapore",
+      "final_url": "https://framez.sg/dinner-and-dance-event-management-singapore",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/dinner-and-dance-event-management-singapore",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/exhibition-and-trade-show-management",
+      "final_url": "https://framez.sg/exhibition-and-trade-show-management",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/exhibition-and-trade-show-management",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/product-launch-event-management",
+      "final_url": "https://framez.sg/product-launch-event-management",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/product-launch-event-management",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide",
+      "final_url": "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-annual-day-and-awards-night-management",
+      "final_url": "https://framez.sg/corporate-annual-day-and-awards-night-management",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/corporate-annual-day-and-awards-night-management",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/bangalore-corporate-event-venue-and-logistics-checklist",
+      "final_url": "https://framez.sg/bangalore-corporate-event-venue-and-logistics-checklist",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/bangalore-corporate-event-venue-and-logistics-checklist",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/corporate-event-case-studies",
+      "final_url": "https://framez.sg/corporate-event-case-studies",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/corporate-event-case-studies",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+      "final_url": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+      "hygiene_ok": true
+    }
+  ]
+}
