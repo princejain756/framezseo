@@ -1,7 +1,7 @@
 # Framez Live Cycle Status (Auto-Updated by Cron)
 
 * **Active Monthly Cycle:** `2026-11-15` to `2026-12-15`
-* **Last Automated Run:** `2026-12-08T19:33:33.958995+00:00`
+* **Last Automated Run:** `2026-12-09T04:18:45.667552+00:00`
 * **Today's Daily Action (2026-12-09):** `ok` (Sitewide Core Web Vitals & Asset Bloat Verification Audit)
 * **Sitemap URLs Live:** `37` (Broken: `0`)
 * **GEO/AEO Readiness Score:** `76.7/100` (llms.txt=True, llms-full.txt=True)
@@ -9,7 +9,7 @@
 * **Page-1 Zero-CTR Alerts:** `80` queries (`sgp=18`, `ind=33`), `50` pages
 * **GSC API Sync (`sc-domain:framez.sg`):** `reauth_required`
 * **GA4 API Sync (`547082278`):** `reauth_required`
-* **DeepSeek v4.1 Flash Daily Engine (OpenDesign):** `ok` (Latency: `32.6s`)
+* **DeepSeek v4.1 Flash Daily Engine (OpenDesign):** `error` (Latency: `Nones`)
 * **Verified Form Leads (`leads_log.json`):** `7`
 * **Blocked Spam Bots (`leads_spam_log.json`):** `354`
 * **GitHub Repository:** https://github.com/princejain756/framezseo
