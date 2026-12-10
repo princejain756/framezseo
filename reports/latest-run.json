@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:34:01.850192+00:00",
+  "generated_at": "2026-12-10T04:18:50.591731+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": null,
     "status": "ok",
     "message": "Redirect & canonical hygiene crawl finished (37 canonicals, 0 issues).",
-    "timestamp": "2026-12-09T19:30:58.716346+00:00",
+    "timestamp": "2026-12-10T04:16:00.763725+00:00",
     "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/redirect-canonical-audit.json",
     "canonical_issues_count": 0
   },
@@ -50,7 +50,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-09T19:32:27.833682+00:00",
+    "generated_at": "2026-12-10T04:17:30.315062+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -73,9 +73,9 @@
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
-  "deepseek": "error",
-  "deepseek_latency": null,
-  "deepseek_summary": null,
+  "deepseek": "ok",
+  "deepseek_latency": 32.87,
+  "deepseek_summary": "Singapore carries 4,656 impressions but only 2 clicks at position 50.9, while India drives 72 clicks from 2,220 impressions at position 28.0. GEO readiness is 76.7 with page 1 CTR hygiene at 0.0 and 315 of 321 images missing dimensions, so today's priority is Singapore page 1 CTR and image schema fixes.",
   "leads": {
     "verified_total": 7,
     "spam_blocked_total": 354
