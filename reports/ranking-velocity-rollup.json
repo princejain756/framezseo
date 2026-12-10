@@ -1,0 +1,291 @@
+{
+  "generated_at": "2026-12-10T19:30:01.981626+00:00",
+  "date_sgt": "2026-12-11",
+  "gsc_generated_at": "2026-11-25T04:16:20.558464+00:00",
+  "window_28d": {
+    "start": "2026-10-27",
+    "end": "2026-11-23",
+    "totals": {
+      "clicks": 83,
+      "impressions": 8245,
+      "ctr": 0.010066707095209218,
+      "position": 40.70855063674954
+    }
+  },
+  "window_7d": {
+    "start": "2026-11-17",
+    "end": "2026-11-23",
+    "totals": {
+      "clicks": 14,
+      "impressions": 2046,
+      "ctr": 0.006842619745845552,
+      "position": 43.84115347018573
+    }
+  },
+  "singapore_28d": {
+    "keys": [
+      "sgp"
+    ],
+    "clicks": 2,
+    "impressions": 4656,
+    "ctr": 0.000429553264604811,
+    "position": 50.875
+  },
+  "india_28d": {
+    "keys": [
+      "ind"
+    ],
+    "clicks": 72,
+    "impressions": 2220,
+    "ctr": 0.032432432432432434,
+    "position": 27.978378378378377
+  },
+  "delta_vs_nov18_baseline": {
+    "sgp_clicks_delta": 1,
+    "sgp_impressions_delta": 185,
+    "ind_clicks_delta": -1,
+    "ind_impressions_delta": 299
+  },
+  "top_queries": [
+    {
+      "query": "frame events and productions",
+      "bucket": "top_queries",
+      "clicks": 29,
+      "impressions": 132,
+      "ctr": 0.2197,
+      "position": 6.92
+    },
+    {
+      "query": "framez events",
+      "bucket": "top_queries",
+      "clicks": 4,
+      "impressions": 13,
+      "ctr": 0.3077,
+      "position": 1.15
+    },
+    {
+      "query": "virtual event management india",
+      "bucket": "india_queries",
+      "clicks": 4,
+      "impressions": 6,
+      "ctr": 0.6667,
+      "position": 54.33
+    },
+    {
+      "query": "frames event management",
+      "bucket": "top_queries",
+      "clicks": 3,
+      "impressions": 22,
+      "ctr": 0.1364,
+      "position": 4.09
+    },
+    {
+      "query": "virtual event services india",
+      "bucket": "india_queries",
+      "clicks": 2,
+      "impressions": 4,
+      "ctr": 0.5,
+      "position": 61.0
+    },
+    {
+      "query": "corporate event management companies in bangalore",
+      "bucket": "top_queries",
+      "clicks": 1,
+      "impressions": 59,
+      "ctr": 0.0169,
+      "position": 20.61
+    },
+    {
+      "query": "event management companies in bangalore",
+      "bucket": "top_queries",
+      "clicks": 1,
+      "impressions": 35,
+      "ctr": 0.0286,
+      "position": 25.74
+    },
+    {
+      "query": "frame events",
+      "bucket": "top_queries",
+      "clicks": 1,
+      "impressions": 31,
+      "ctr": 0.0323,
+      "position": 3.55
+    },
+    {
+      "query": "digital event solutions india",
+      "bucket": "india_queries",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 0.5,
+      "position": 26.5
+    },
+    {
+      "query": "corporate virtual events india",
+      "bucket": "india_queries",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1.0,
+      "position": 84.0
+    },
+    {
+      "query": "event companies near me",
+      "bucket": "india_queries",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1.0,
+      "position": 51.0
+    },
+    {
+      "query": "online event hosting india",
+      "bucket": "india_queries",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1.0,
+      "position": 24.0
+    },
+    {
+      "query": "online event management companies",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 611,
+      "ctr": 0.0,
+      "position": 27.64
+    },
+    {
+      "query": "virtual event management companies",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 602,
+      "ctr": 0.0,
+      "position": 45.19
+    },
+    {
+      "query": "virtual event management services",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 545,
+      "ctr": 0.0,
+      "position": 69.02
+    },
+    {
+      "query": "virtual event companies",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 513,
+      "ctr": 0.0,
+      "position": 69.32
+    },
+    {
+      "query": "virtual event company",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 422,
+      "ctr": 0.0,
+      "position": 82.8
+    },
+    {
+      "query": "virtual event company singapore",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 242,
+      "ctr": 0.0,
+      "position": 81.79
+    },
+    {
+      "query": "conference management company",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 99,
+      "ctr": 0.0,
+      "position": 26.66
+    },
+    {
+      "query": "virtual event planners",
+      "bucket": "singapore_queries",
+      "clicks": 0,
+      "impressions": 99,
+      "ctr": 0.0,
+      "position": 76.26
+    },
+    {
+      "query": "conference event planning companies",
+      "bucket": "singapore_queries",
+      "clicks": 0,
+      "impressions": 96,
+      "ctr": 0.0,
+      "position": 38.99
+    },
+    {
+      "query": "conference event planner",
+      "bucket": "singapore_queries",
+      "clicks": 0,
+      "impressions": 83,
+      "ctr": 0.0,
+      "position": 58.13
+    },
+    {
+      "query": "corporate events agency",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 73,
+      "ctr": 0.0,
+      "position": 39.6
+    },
+    {
+      "query": "startup cup",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 49,
+      "ctr": 0.0,
+      "position": 44.61
+    },
+    {
+      "query": "how can businesses measure roi in event planning?",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 48,
+      "ctr": 0.0,
+      "position": 83.29
+    },
+    {
+      "query": "corporate event company",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 46,
+      "ctr": 0.0,
+      "position": 14.02
+    },
+    {
+      "query": "digital event company",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 46,
+      "ctr": 0.0,
+      "position": 51.76
+    },
+    {
+      "query": "exhibition management company",
+      "bucket": "singapore_queries",
+      "clicks": 0,
+      "impressions": 41,
+      "ctr": 0.0,
+      "position": 29.1
+    },
+    {
+      "query": "conference management companies",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 40,
+      "ctr": 0.0,
+      "position": 28.0
+    },
+    {
+      "query": "online event management company",
+      "bucket": "top_queries",
+      "clicks": 0,
+      "impressions": 35,
+      "ctr": 0.0,
+      "position": 49.8
+    }
+  ]
+}
