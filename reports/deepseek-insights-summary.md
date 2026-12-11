@@ -1,75 +1,79 @@
 # DeepSeek v4.1 Flash Daily SEO & GEO Intelligence Summary
 **Date:** 2026-12-11 (Singapore Time)  
 **Model:** `deepseek-v4.1-flash` via OpenDesign Gateway (Normal)  
-**Generated:** 2026-12-10T19:32:50.157803+00:00  
+**Generated:** 2026-12-11T04:17:51.506419+00:00  
 
 ## Executive Summary
-Singapore has 4,656 impressions and 2 clicks at avg position 50.9, while India has 2,220 impressions and 72 clicks at avg position 28.0; GEO readiness is 76.7. Today prioritize Singapore virtual and conference query CTR plus page-1 zero-CTR title and meta remediation.
+Singapore carries 4,656 impressions and 2 clicks at average position 50.9 while India carries 72 clicks at average position 28.0. Today's priority is Singapore zero CTR remediation on page 1 and virtual event query capture, with GEO readiness at 76.7 and page1 CTR hygiene at 0.0.
 
 ## Top Search Opportunities & CTR Enhancements
 1. **Query:** `online event management companies`
-   * **Current Metric:** 607 impressions, 0 clicks, 0.0 CTR, avg position 27.7
+   * **Current Metric:** 607 impressions, 0 clicks, 0.0 CTR, position 27.7
    * **Target Page:** `/corporate-event-management-company`
-   * **Optimization:** Rewrite the Singapore section title and meta for online event management companies, add an FAQ on online event platforms, and link from /event-planner to this page.
+   * **Optimization:** Rewrite title and meta to lead with Singapore corporate event management, add an FAQ block answering online event management scope, and link from /event-planner to /corporate-event-management-company.
 2. **Query:** `virtual event management companies`
-   * **Current Metric:** 581 impressions, 0 clicks, 0.0 CTR, avg position 45.1
+   * **Current Metric:** 581 impressions, 0 clicks, 0.0 CTR, position 45.1
    * **Target Page:** `/corporate-event-management-company`
-   * **Optimization:** Add an H2 and FAQ block on virtual event management companies in Singapore, covering studio, platform and onsite production, with internal links from /our-events-and-services.
+   * **Optimization:** Add a virtual event management H2 with delivery stack, hybrid studio setup, and Singapore venue support; insert an internal link to the contact page.
 3. **Query:** `virtual event management services`
-   * **Current Metric:** 533 impressions, 0 clicks, 0.0 CTR, avg position 68.6
+   * **Current Metric:** 533 impressions, 0 clicks, 0.0 CTR, position 68.6
    * **Target Page:** `/corporate-event-management-company`
-   * **Optimization:** Add a services comparison section with title and meta focused on virtual event management services, plus internal links from /event-planner and /our-events-and-services.
-4. **Query:** `corporate event management companies in bangalore`
-   * **Current Metric:** 57 impressions, 1 click, 0.0175 CTR, avg position 20.8
+   * **Optimization:** Create a service FAQ and widen the title to include virtual event management services Singapore; replace generic virtual event copy with production workflow detail.
+4. **Query:** `virtual event company singapore`
+   * **Current Metric:** 187 impressions, 0 clicks, 0.0 CTR, position 85.4
    * **Target Page:** `/corporate-event-management-company`
-   * **Optimization:** Add a Bangalore-specific H2 and FAQ, update title and meta to include corporate event management companies in Bangalore, and link from /event-management-company-in-india.
-5. **Query:** `product launch events company in bangalore`
-   * **Current Metric:** 24 impressions, 0 clicks, 0.0 CTR, avg position 9.4
+   * **Optimization:** Add a Singapore-specific virtual event company section with Prudential Tower address and local production workflow; align meta description with Singapore search intent.
+5. **Query:** `corporate event management companies in bangalore`
+   * **Current Metric:** 57 impressions, 1 click, 0.0175 CTR, position 20.8
+   * **Target Page:** `/corporate-event-management-company`
+   * **Optimization:** Add a Bangalore H2 with Koramangala HQ, local vendor network, and an FAQ on corporate event management companies in Bangalore.
+6. **Query:** `product launch events company in bangalore`
+   * **Current Metric:** 24 impressions, 0 clicks, 0.0 CTR, position 9.4
    * **Target Page:** `/corporate-product-launch-event-architecture`
-   * **Optimization:** Rewrite title and meta for product launch events in Bangalore, add FAQ on stage, production and attendee flow, and link from /corporate-event-management-company.
-6. **Query:** `list event management companies in india experienced working with singapore-based apac regional hqs.`
-   * **Current Metric:** 26 impressions, 0 clicks, 0.0 CTR, avg position 7.7
-   * **Target Page:** `/corporate-event-management-company`
-   * **Optimization:** Add an H2 and FAQ on India event delivery for Singapore-based APAC regional HQs, with internal links to Singapore and Bangalore service pages.
+   * **Optimization:** Rewrite the title to product launch events company in Bangalore and add a launch proof block with venue, AV, and production checklist details.
+7. **Query:** `list event management companies in india experienced working with singapore-based apac regional hqs.`
+   * **Current Metric:** 26 impressions, 0 clicks, 0.0 CTR, position 7.7
+   * **Target Page:** `/event-management-company-in-india`
+   * **Optimization:** Add an FAQ answer for Singapore-based APAC regional HQ buyers needing India event partners; mention the Singapore office and Bangalore HQ in the answer.
+8. **Query:** `framez`
+   * **Current Metric:** 25 impressions, 0 clicks, 0.0 CTR, position 4.5
+   * **Target Page:** `/`
+   * **Optimization:** Fix brand SERP title and meta to state Framez Events & Productions with Singapore and Bangalore coverage, and add sameAs links to the Organization schema.
 
 ## Generative Engine & AEO Citation Strategy
 * **Focus Engines:** ChatGPT Search, Perplexity AI, Google AI Overviews
-* **Recommended Schema:** `ProfessionalService`
-* **Citation Hook:** "Framez Events & Productions has a Singapore office at Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712, and an India headquarters in Koramangala, Bangalore."
+* **Recommended Schema:** `ProfessionalService and FAQPage`
+* **Citation Hook:** "Framez Events & Productions operates from Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712, and maintains an India headquarters in Koramangala, Bangalore."
 * **Target Entities:** Prudential Tower Singapore, Marina Bay Sands Expo, Singapore Tourism Board MICE, Koramangala Bangalore
 
 ## GEO Technical Remediations
-* **Missing ProfessionalService schema on service page** (/corporate-event-management-company): Add ProfessionalService schema with name, address, areaServed Singapore and Bangalore, and serviceType corporate event management.
-* **Missing FAQPage schema on service and guide pages** (/experiential-marketing-brand-activations, /corporate-event-trends-singapore): Add FAQPage schema with 4 to 6 visible Q&A blocks on brand activation planning and Singapore corporate event trends.
-* **315 of 321 images missing width and height dimensions** (sitewide): Add explicit width and height attributes to all image tags to stabilize layout and improve crawl rendering.
-* **146 images missing lazy loading** (sitewide): Add loading lazy to below-fold images and keep above-fold hero images eager.
-* **18 pages with blocking scripts and 18 total blocking scripts** (sitewide): Defer non-critical scripts and audit the 18 flagged blocking scripts so only consent and critical rendering scripts load in head.
-* **Page-1 CTR hygiene score is 0.0 with page-1 zero-CTR pages** (/corporate-product-launch-event-architecture, /get-in-touch, /corporate-event-budget-planning-guide): Rewrite titles and meta for click intent, add FAQ and internal CTA blocks, and test richer snippets.
+* **images_missing_dimensions: 315 of 321 images lack explicit dimensions** (/corporate-product-launch-event-architecture, /get-in-touch, /corporate-event-budget-planning-guide): Add explicit width and height attributes to all image tags and verify the 315 flagged images first on high impression templates.
+* **images_missing_lazy: 146 images do not use lazy loading** (/corporate-product-launch-event-architecture, /corporate-event-budget-planning-guide, /event-planner): Add loading=lazy to below-fold images and keep hero images eager to protect LCP.
+* **pages_with_blocking_scripts: 18 pages with 18 blocking scripts** (/, /corporate-event-management-company, /event-planner): Defer or async non critical scripts and remove duplicate jQuery loads before the next crawl cycle.
+* **schema gap: /corporate-event-management-company missing ProfessionalService** (/corporate-event-management-company): Add ProfessionalService schema with address, areaServed Singapore and India, serviceType, and Organization sameAs links.
+* **schema gap: FAQPage missing on service and guide pages** (/experiential-marketing-brand-activations, /corporate-event-trends-singapore): Add FAQPage schema with buyer questions on corporate event scope, venue selection, and production timelines.
+* **page1_ctr_hygiene score is 0.0 in the GEO audit** (/corporate-product-launch-event-architecture, /get-in-touch, /corporate-event-budget-planning-guide): Rewrite titles and meta descriptions to match page 1 intent, add FAQ snippets, and test click earning copy for Singapore and Bangalore buyers.
 
 ## Page Micro-Optimizations
-### Target: `/corporate-event-management-company`
-* **Title:** `Corporate Event Management Company | Framez`
-* **Meta:** `Corporate event management in Singapore and Bangalore. Plan conferences, launches and virtual events. Contact Framez for a scoped proposal.`
-* **Content Hook:** Add H2: Corporate event management across Singapore and Bangalore. Add a paragraph with office addresses and a short FAQ on regional handoff between Singapore and India teams.
-### Target: `/event-planner`
-* **Title:** `Corporate Event Planner Singapore Bangalore | Framez`
-* **Meta:** `Plan conferences, corporate events and brand activations in Singapore and Bangalore. Contact Framez for venue, production and event planning.`
-* **Content Hook:** Add H2: Event planner scope for conferences, launches and brand activations. Add internal links to the budget guide and product launch architecture page.
 ### Target: `/corporate-product-launch-event-architecture`
-* **Title:** `Product Launch Event Architecture | Framez`
-* **Meta:** `Plan a product launch event with stage, production and attendee flow for Singapore or Bangalore. Contact Framez with your brief.`
-* **Content Hook:** Add H2: Product launch event architecture checklist. Add FAQ on venue load-in, stage design and attendee flow for Singapore and Bangalore.
+* **Title:** `Corporate Product Launch Event Architecture | Framez`
+* **Meta:** `Plan product launch events in Singapore and Bangalore with stage, AV, and production runbooks. Request a Framez event brief.`
+* **Content Hook:** Add H2: Product launch production checklist for Singapore and Bangalore venues.
 ### Target: `/get-in-touch`
-* **Title:** `Contact Framez Events and Productions`
-* **Meta:** `Contact Framez in Singapore or Bangalore for corporate event scoping, production and venue planning. Send your brief through the contact form.`
-* **Content Hook:** Add H2: What to include in your event brief. Add short form guidance for budget range, venue city and event date.
+* **Title:** `Contact Framez Events & Productions | Singapore and India`
+* **Meta:** `Send your corporate event brief for Singapore or Bangalore. Framez replies with scope, venue checks, and production plan.`
+* **Content Hook:** Add H2: What to include in your corporate event brief.
 ### Target: `/corporate-event-budget-planning-guide`
 * **Title:** `Corporate Event Budget Planning Guide | Framez`
-* **Meta:** `Use this guide to structure corporate event budgets for Singapore and Bangalore, covering venue, production, staffing and contingency lines.`
-* **Content Hook:** Add H2: Budget lines for venue, production, staffing and contingency. Add internal links to the RFP evaluation guide and corporate event management page.
+* **Meta:** `Use this guide to structure event budgets for Singapore and Bangalore corporate programs, AV, venue, and production lines.`
+* **Content Hook:** Add H2: Budget lines for Singapore and Bangalore corporate events.
+### Target: `/corporate-event-management-company`
+* **Title:** `Corporate Event Management Company | Singapore and India`
+* **Meta:** `Framez manages corporate events in Singapore and Bangalore: conferences, launches, and virtual events. Request a scope review.`
+* **Content Hook:** Add H2: Corporate event management in Singapore and Bangalore.
 
 ## Pre-Flight Guidance for Upcoming Wave
 **Target:** wave6_2026_12_07: sustainable-corporate-events-esg-guide-singapore-india (Release Date: 2026-12-07)  
-* **Recommended H2 Topics:** Modular stage design for low-waste corporate events, Low-waste F&B planning for Singapore and Bangalore venues, LED energy choices and honest ESG reporting for MICE events
-* **Local Entities:** Marina Bay Sands Expo, Singapore Tourism Board MICE
-* **Commercial CTA:** Request a scoped sustainable event proposal for your Singapore or Bangalore office.
+* **Recommended H2 Topics:** Low-waste F&B planning for Singapore and Bangalore venues, Modular stage design and LED energy choices for corporate events, ESG reporting inputs for corporate event buyers
+* **Local Entities:** Marina Bay Sands Expo, Singapore Tourism Board MICE, Prudential Tower Singapore
+* **Commercial CTA:** Request an ESG event brief with venue, waste, and reporting requirements for Singapore or Bangalore.
