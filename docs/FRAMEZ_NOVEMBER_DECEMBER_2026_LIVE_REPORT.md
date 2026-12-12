@@ -1,7 +1,7 @@
 # Framez Events & Productions: Comprehensive Monthly SEO, AEO & GEO Progress Report
 ## Service Cycle: 15 November to 15 December 2026
 
-**Report Generated:** 2026-12-12 03:33:04 SGT (2026-12-11 19:33:04 UTC)  
+**Report Generated:** 2026-12-12 12:17:51 SGT (2026-12-12 04:17:51 UTC)  
 **Client:** Framez Events & Productions (`https://framez.sg`)  
 **Agency Partner:** ADELEV8 Growth OS (`https://portal.adelev8.com`)  
 **Service Cycle Window:** 15 November 2026 to 15 December 2026  
@@ -56,7 +56,7 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 | **09 Dec** | **Sitewide Core Web Vitals & Asset Bloat Verification Audit** | Audits HTML payload sizes, lazy-loading, explicit image dimensions, blocking scripts, and legacy bloat across sitemap URLs. | **COMPLETED** (2026-12-09) |
 | **10 Dec** | **301 Redirect Hygiene & Canonical Header Verification** | Crawls canonical and legacy URLs to verify single-hop 301 redirects, zero 404s, and self-canonical consistency. | **COMPLETED** (2026-12-10) |
 | **11 Dec** | **End-of-Cycle Search Velocity & Ranking Movement Analysis** | Computes Singapore and India click, impression, CTR and query movement rollup from latest-gsc.json. | **COMPLETED** (2026-12-11) |
-| **12 Dec** | **Lead Defense & Form Security Verification** | Audits aggregate verified leads vs blocked bot counts (zero PII) and verifies Turnstile protection on live forms. | **COMPLETED** (2026-12-11) |
+| **12 Dec** | **Lead Defense & Form Security Verification** | Audits aggregate verified leads vs blocked bot counts (zero PII) and verifies Turnstile protection on live forms. | **COMPLETED** (2026-12-12) |
 | **13 Dec** | **Full 33+ URL Search Console & IndexNow Reconciliation** | Pushes all canonical sitemap URLs to IndexNow and writes reconciliation receipt. | Scheduled (2026-12-13) via Automated Cron |
 | **14 Dec** | **Cycle 4 Data Freeze & Monthly Telemetry Verification** | Verifies cycle-boundary monthly snapshot freeze and telemetry parity ahead of client presentation. | Scheduled (2026-12-14) via Automated Cron |
 | **15 Dec** | **Final Monthly Cycle Report Verification & Client Delivery** | Audits FRAMEZ_NOVEMBER_DECEMBER_2026_SEO_AEO_GEO_REPORT.md for zero dashes/buzzwords/revenue disclosures and ledger completeness. | Scheduled (2026-12-15) via Automated Cron |
@@ -223,7 +223,7 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 
 ### 5.2 Lead Pipeline & 7-Layer Bot Defense Status
 - **Cumulative Verified Form Leads (`leads_log.json`):** `8` (since Nov 15: `5`)
-- **Cumulative Automated Bot Submissions Blocked (`leads_spam_log.json`):** `356` (since Nov 15: `109`)
+- **Cumulative Automated Bot Submissions Blocked (`leads_spam_log.json`):** `357` (since Nov 15: `110`)
 
 ---
 
@@ -232,7 +232,7 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 - **Audited Sitemap URLs:** `37` (Broken URLs: `0`)
 - **GA4 (`G-XDPHV6MX44`) Coverage Across Sitemap:** `37/37` pages
 - **Remaining Audit Flags:** `{}`
-- **Immutable Ledger Entries Recorded This Cycle:** `148` (`reports/cycle-2026-11-15-to-2026-12-15-ledger.jsonl`)
+- **Immutable Ledger Entries Recorded This Cycle:** `151` (`reports/cycle-2026-11-15-to-2026-12-15-ledger.jsonl`)
 
 *Reporting Integrity Note:* All figures above are pulled directly from verified production crawls, Google Search Console (`sc-domain:framez.sg`), Google Analytics 4 (`547082278`), and cPanel server logs. No traffic, rankings, reviews, or leads are estimated or backdated.
 
@@ -240,7 +240,7 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 
 ## 7. GEO / AEO Readiness Scorecard
 
-- **Audit Timestamp:** `2026-12-11T19:32:23.299930+00:00`
+- **Audit Timestamp:** `2026-12-12T04:17:22.445314+00:00`
 - **Audited Live Sitemap Inventory:** `37` URLs
 - **Overall GEO / AEO Readiness Score:** **76.7 / 100**
 
@@ -282,56 +282,62 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 ## 8. DeepSeek v4.1 Flash Daily SEO & GEO Intelligence Ledger
 
 - **Daily AI Engine:** `deepseek-v4.1-flash` via OpenDesign Gateway
-- **Cumulative Daily AI Audits Recorded:** `39`
-- **Latest AI Audit Date:** `2026-12-12` (Latency: `40.86s`)
-- **Daily Executive Intelligence:** Singapore shows 4656 impressions but only 2 clicks, while India carries 72 of 83 global clicks. GEO/AEO readiness is 76.7, with the main gaps in image dimensions, lazy loading, and zero CTR on page 1 URLs, so today prioritize page 1 CTR fixes and Singapore virtual event titles.
+- **Cumulative Daily AI Audits Recorded:** `40`
+- **Latest AI Audit Date:** `2026-12-12` (Latency: `28.77s`)
+- **Daily Executive Intelligence:** Singapore has 4656 impressions and 2 clicks at position 50.9 while India has 2220 impressions and 72 clicks at position 28.0; GEO readiness is 76.7 and page 1 CTR hygiene is 0.0, so today focus on Singapore zero-CTR service pages and missing ProfessionalService schema.
 
 ### 8.1 Priority Search Opportunities Identified by DeepSeek v4.1 Flash
 | Target Query | Current Telemetry Metric | Recommended Action | Target Page |
 | --- | --- | --- | --- |
-| `online event management companies` | 607 impressions, 0 clicks, 0.0 CTR, position 27.7 (SGP) | Rewrite title and meta around online event management Singapore, add an H2 with Singapore delivery scope, add FAQ schema, and link from the home page. | `/corporate-event-management-company` |
-| `virtual event management companies` | 581 impressions, 0 clicks, 0.0 CTR, position 45.1 (SGP) | Add a virtual event management section with Singapore and India delivery details, plus an FAQ answering how Framez runs virtual corporate events. | `/corporate-event-management-company` |
-| `corporate event management companies in bangalore` | 57 impressions, 1 click, 0.0175 CTR, position 20.8 (IND) | Add a Bangalore H2 with the Koramangala headquarters, add FAQ schema on local vendor coordination, and rewrite title and meta for Bangalore corporate buyers. | `/corporate-event-management-company` |
-| `product launch events company in bangalore` | 24 impressions, 0 clicks, 0.0 CTR, position 9.4 (all) | Add the exact phrase product launch events company in bangalore to the title, H1, and an FAQ block, then link to the Bangalore contact path. | `/corporate-product-launch-event-architecture` |
-| `list event management companies in india experienced working with singapore-based apac regional hqs.` | 26 impressions, 0 clicks, 0.0 CTR, position 7.7 (all) | Add a direct answer paragraph explaining Framez dual Singapore and India operations for APAC regional HQ work, with FAQPage schema and a link to the India page. | `/event-management-company-in-india` |
-| `conference management company` | 91 impressions, 0 clicks, 0.0 CTR, position 25.3 (SGP) | Add a conference management H2 with Singapore venue and production scope, plus FAQ schema on conference planning timelines and AV. | `/corporate-event-management-company` |
+| `online event management companies` | impressions: 607, clicks: 0, ctr: 0.0, position: 27.7 (SGP) | Rewrite the title and meta to include online event management companies Singapore, add a 4 question FAQ block comparing online and virtual event delivery, and inject internal links from /event-planner and /get-in-touch. | `/corporate-event-management-company` |
+| `virtual event management companies` | impressions: 581, clicks: 0, ctr: 0.0, position: 45.1 (SGP) | Add a Singapore specific H2 on virtual event management companies, rewrite the meta with a clear RFP call to action, and add FAQPage markup for platform, studio and production questions. | `/corporate-event-management-company` |
+| `virtual event company singapore` | impressions: 187, clicks: 0, ctr: 0.0, position: 85.4 (SGP) | Create a dedicated H2 and FAQ section using the exact phrase virtual event company Singapore, and link to the Singapore office address and corporate event RFP page. | `/corporate-event-management-company` |
+| `conference management company` | impressions: 91, clicks: 0, ctr: 0.0, position: 25.3 (SGP) | Rewrite the title tag to lead with conference management company Singapore, add a conference scope FAQ, and link from /event-planner and /conference-and-mice-event-management. | `/corporate-event-management-company` |
+| `corporate event management companies in bangalore` | impressions: 57, clicks: 1, ctr: 0.0175, position: 20.8 (IND) | Add a Bangalore proof block with Koramangala headquarters, local delivery scope and RFP checklist, then rewrite the title and meta to include corporate event management companies in Bangalore. | `/corporate-event-management-company` |
+| `product launch events company in bangalore` | impressions: 24, clicks: 0, ctr: 0.0, position: 9.4 | Add an FAQ on Bangalore product launch events, rewrite the meta with a launch planning CTA, and link from /corporate-event-management-company and /our-events-and-services. | `/corporate-product-launch-event-architecture` |
+| `list event management companies in india experienced working with singapore-based apac regional hqs.` | impressions: 26, clicks: 0, ctr: 0.0, position: 7.7 | Add an exact match FAQ answer on Singapore based APAC regional HQ event delivery in India, include the Singapore and Bangalore office locations, and link to /get-in-touch. | `/corporate-event-management-company` |
 
 ### 8.2 Generative Engine (GEO) & Answer Engine (AEO) Citation Directives
 - **Target AI Engines:** ChatGPT Search, Perplexity AI, Google AI Overviews
-- **Recommended Structured Data Markup:** `ProfessionalService and FAQPage`
-- **LLM Citation Anchor Sentence:** "Framez Events & Productions operates a Singapore office at Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712, and an India headquarters in Koramangala, Bangalore."
+- **Recommended Structured Data Markup:** `ProfessionalService`
+- **LLM Citation Anchor Sentence:** "Framez Events & Productions operates from Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712, and maintains an India headquarters in Koramangala, Bangalore, for corporate event management and production across Singapore and India."
 - **Target Entities for Semantic Authority:** Prudential Tower Singapore, Marina Bay Sands Expo, Singapore Tourism Board MICE, Koramangala Bangalore
 
 ### 8.3 AI-Prioritized GEO Technical Remediations
-- **Missing ProfessionalService schema on the main service page** (/corporate-event-management-company): Add JSON-LD ProfessionalService with name, both office addresses, areaServed Singapore and India, serviceType corporate event management, and sameAs profile links.
-- **Missing FAQPage schema on two content pages** (/experiential-marketing-brand-activations, /corporate-event-trends-singapore): Add FAQPage JSON-LD with 4 buyer questions and short direct answers covering scope, timelines, venues, and measurement.
-- **315 of 321 images missing width and height, and 146 images missing loading lazy** (sitewide): Set explicit width and height attributes from image files and add loading lazy to below-fold images while keeping hero images eager.
-- **18 live pages load 18 blocking scripts and script hygiene score is 13.2 out of 15** (sitewide): Move noncritical scripts to defer or load after interaction, keep only critical CSS and analytics in head, and confirm no duplicate jQuery remains.
-- **Page 1 CTR hygiene score is 0 out of 10 with zero clicks on high impression page 1 URLs** (/corporate-product-launch-event-architecture, /get-in-touch, /corporate-event-budget-planning-guide): Rewrite titles and metas for buyer intent, add a visible answer block above the fold, and place a direct CTA near the first screen.
+- **Missing ProfessionalService schema on the main corporate event service page** (/corporate-event-management-company): Add ProfessionalService JSON-LD with name, address, areaServed Singapore and India, serviceType corporate event management, and sameAs links to verified profiles.
+- **Missing FAQPage schema on service and guide pages** (/experiential-marketing-brand-activations, /corporate-event-trends-singapore): Add FAQPage JSON-LD with visible Q&A blocks covering activation planning, Singapore venue checks, Bangalore production scope and RFP timelines.
+- **315 images missing dimensions and 146 images missing lazy loading** (sitewide): Set explicit width and height attributes on all image tags and add loading="lazy" to below the fold images; keep hero images eager.
+- **18 blocking scripts across 18 pages** (sitewide): Defer or async non-critical JavaScript, remove unused script tags from templates, and keep only essential tracking and form scripts in the critical path.
+- **Page 1 CTR hygiene score is 0.0 with multiple page 1 zero click landing pages** (/corporate-product-launch-event-architecture, /get-in-touch, /corporate-event-budget-planning-guide): Rewrite titles and meta descriptions with specific event types, city terms, and RFP calls to action; add a visible above the fold CTA and internal links from high impression pages.
 
 ### 8.4 Page-Level Micro-Optimizations for Organic CTR
+#### Page: `/corporate-event-management-company`
+- **Title Tag Target:** `Corporate Event Management Singapore and Bangalore`
+- **Meta Description Target:** `Framez manages corporate events, conferences and launches in Singapore and Bangalore. Request an RFP for strategy, production and on-site delivery.`
+- **Content Authority Hook:** Add H2: Corporate Event Management in Singapore and Bangalore with an FAQ on RFP scope, venue sourcing, production and regional delivery.
+
+#### Page: `/event-planner`
+- **Title Tag Target:** `Corporate Event Planner Singapore and India`
+- **Meta Description Target:** `Framez plans conferences, product launches and brand activations in Singapore and India. Get an event planner with production and on-site delivery.`
+- **Content Authority Hook:** Add H2: How Framez Plans Corporate Events in Singapore and Bangalore with a buyer checklist for venue, AV, guest flow and contingency.
+
 #### Page: `/corporate-product-launch-event-architecture`
-- **Title Tag Target:** `Corporate Product Launch Event Production | Framez`
-- **Meta Description Target:** `Plan a corporate product launch in Singapore or Bangalore with stage, AV, show flow and production. Request a scope from Framez.`
-- **Content Authority Hook:** Add H2: Product Launch Event Architecture for Singapore and Bangalore Buyers, with a 5 step scope table and FAQ on venue load-in.
+- **Title Tag Target:** `Product Launch Event Architecture Singapore and India`
+- **Meta Description Target:** `Framez designs product launch events in Singapore and Bangalore with stage, AV, content and guest flow. Request a launch event plan.`
+- **Content Authority Hook:** Add H2: Product Launch Event Checklist for Singapore and Bangalore covering stage design, demo zones, media flow and rehearsal.
 
 #### Page: `/get-in-touch`
-- **Title Tag Target:** `Contact Framez Events & Productions`
-- **Meta Description Target:** `Send your corporate event brief for Singapore or Bangalore. Framez replies with scope, production needs and next steps.`
-- **Content Authority Hook:** Add H2: What to include in your event brief, with fields for venue, date, attendee count, AV and budget range.
+- **Title Tag Target:** `Contact Framez Events Singapore and Bangalore`
+- **Meta Description Target:** `Contact Framez for corporate event management, production and RFP support in Singapore and Bangalore. Send your brief and event date.`
+- **Content Authority Hook:** Add a short form intro with response steps, Singapore office address and Bangalore delivery scope.
 
 #### Page: `/corporate-event-budget-planning-guide`
-- **Title Tag Target:** `Corporate Event Budget Planning Guide | Framez`
-- **Meta Description Target:** `Use this corporate event budget guide for Singapore and India events. Cover venue, AV, production, staffing and contingency.`
-- **Content Authority Hook:** Add H2: Budget lines for Singapore and Bangalore corporate events with a line item table.
-
-#### Page: `/corporate-event-management-company`
-- **Title Tag Target:** `Corporate Event Management Company | Framez`
-- **Meta Description Target:** `Framez manages corporate events in Singapore and Bangalore: conferences, launches, virtual events and production.`
-- **Content Authority Hook:** Add H2: Singapore and Bangalore delivery model with office addresses and local vendor coordination.
+- **Title Tag Target:** `Corporate Event Budget Planning Guide Singapore and India`
+- **Meta Description Target:** `Use this Framez guide to plan corporate event budgets in Singapore and Bangalore, covering venue, production, F&B and contingency lines.`
+- **Content Authority Hook:** Add H2: Singapore and Bangalore Cost Line Items Buyers Should Compare with venue, manpower, AV and permitting ranges framed as planning checks.
 
 ### 8.5 Next Content Wave Pre-Flight Guidance
 - **Upcoming Release:** wave6_2026_12_07: sustainable-corporate-events-esg-guide-singapore-india (Target Date: 2026-12-07)
-- **Recommended H2 Topical Coverage:** Modular stage design and low-waste F&B for Singapore venues, LED energy choices and measurement for India corporate events, ESG reporting checklist for MICE buyers in Singapore and India
+- **Recommended H2 Topical Coverage:** Low Waste F&B and Venue Waste Rules in Singapore, Modular Stage and LED Energy Choices for Bangalore Venues, ESG Reporting Language for Corporate Event Buyers
 - **Regional Singapore Entities to Integrate:** Marina Bay Sands Expo, Singapore Tourism Board MICE
-- **Enterprise Call to Action:** Request the ESG event checklist and a Singapore or Bangalore production scope for your next MICE program.
+- **Enterprise Call to Action:** Send your ESG event brief to Framez for a Singapore or Bangalore venue plan with modular build, waste tracking and reporting language.

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:33:04.189314+00:00",
+  "generated_at": "2026-12-12T04:17:51.242821+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -10,11 +10,11 @@
     "target_file": "reports/lead-integrity-audit.json",
     "target_url": null,
     "status": "ok",
-    "message": "Lead & Turnstile audit complete (leads=8, spam_blocked=356).",
-    "timestamp": "2026-12-11T19:30:07.837196+00:00",
+    "message": "Lead & Turnstile audit complete (leads=8, spam_blocked=357).",
+    "timestamp": "2026-12-12T04:15:07.928303+00:00",
     "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/lead-integrity-audit.json",
     "verified_leads_total": 8,
-    "spam_blocked_total": 356
+    "spam_blocked_total": 357
   },
   "audit": {
     "urls": 37,
@@ -51,7 +51,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-11T19:31:37.053121+00:00",
+    "generated_at": "2026-12-12T04:16:36.335070+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -75,10 +75,10 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 40.86,
-  "deepseek_summary": "Singapore shows 4656 impressions but only 2 clicks, while India carries 72 of 83 global clicks. GEO/AEO readiness is 76.7, with the main gaps in image dimensions, lazy loading, and zero CTR on page 1 URLs, so today prioritize page 1 CTR fixes and Singapore virtual event titles.",
+  "deepseek_latency": 28.77,
+  "deepseek_summary": "Singapore has 4656 impressions and 2 clicks at position 50.9 while India has 2220 impressions and 72 clicks at position 28.0; GEO readiness is 76.7 and page 1 CTR hygiene is 0.0, so today focus on Singapore zero-CTR service pages and missing ProfessionalService schema.",
   "leads": {
     "verified_total": 8,
-    "spam_blocked_total": 356
+    "spam_blocked_total": 357
   }
 }
