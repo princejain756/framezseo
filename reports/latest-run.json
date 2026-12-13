@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:32:42.541243+00:00",
+  "generated_at": "2026-12-13T04:17:20.408940+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": "https://framez.sg/sitemap.xml",
     "status": "ok",
     "message": "Pushed 37 canonical sitemap URLs to IndexNow.",
-    "timestamp": "2026-12-12T19:30:04.510205+00:00",
+    "timestamp": "2026-12-13T04:15:04.817151+00:00",
     "target_urls": [
       "https://framez.sg/",
       "https://framez.sg/about-us",
@@ -132,7 +132,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-12T19:31:33.063916+00:00",
+    "generated_at": "2026-12-13T04:16:32.963342+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -156,9 +156,9 @@
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
-  "deepseek": "ok",
-  "deepseek_latency": 23.1,
-  "deepseek_summary": "Singapore shows 4,656 impressions and 2 clicks at average position 50.9, while India shows 2,220 impressions and 72 clicks at average position 28.0. GEO/AEO readiness is 76.7 with page-1 CTR hygiene at 0.0, so today's priority is fixing zero-CTR page-1 pages and Singapore virtual event service relevance.",
+  "deepseek": "error",
+  "deepseek_latency": null,
+  "deepseek_summary": null,
   "leads": {
     "verified_total": 8,
     "spam_blocked_total": 357
