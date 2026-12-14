@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:32:44.377912+00:00",
+  "generated_at": "2026-12-14T04:17:52.706522+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": null,
     "status": "ok",
     "message": "Cycle 4 data freeze and telemetry snapshot verified.",
-    "timestamp": "2026-12-13T19:30:01.547746+00:00",
+    "timestamp": "2026-12-14T04:15:01.487524+00:00",
     "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/cycle-freeze-verification.json",
     "boundary_snapshot": "/root/websites/seogeoopt/seo-jobs/framez/reports/monthly-snapshots/boundary-2026-12-14.json"
   },
@@ -23,16 +23,16 @@
     "issue_counts": {}
   },
   "geo_audit": {
-    "readiness_score": 75.9,
+    "readiness_score": 76.7,
     "audited_urls": 37,
     "schema_counts": {
-      "Organization": 36,
+      "Organization": 37,
       "ProfessionalService": 3,
-      "FAQPage": 29,
+      "FAQPage": 30,
       "Service": 13,
-      "Article": 17,
-      "SpeakableSpecification": 15,
-      "BreadcrumbList": 35
+      "Article": 18,
+      "SpeakableSpecification": 16,
+      "BreadcrumbList": 36
     },
     "llms_txt_parity_ok": true,
     "llms_full_txt_parity_ok": true,
@@ -40,9 +40,9 @@
     "duplicate_jquery_count": 0,
     "pages_with_blocking_scripts": 18,
     "total_blocking_scripts": 18,
-    "images_total": 316,
-    "images_missing_dimensions": 311,
-    "images_missing_lazy": 142,
+    "images_total": 321,
+    "images_missing_dimensions": 315,
+    "images_missing_lazy": 146,
     "page1_zero_ctr_query_alerts": 80,
     "page1_zero_ctr_page_alerts": 50,
     "page1_zero_ctr_sgp_alerts": 18,
@@ -50,7 +50,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-13T19:31:29.951061+00:00",
+    "generated_at": "2026-12-14T04:16:31.479366+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -74,8 +74,8 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 28.75,
-  "deepseek_summary": "Singapore shows 4,656 impressions and 2 clicks at average position 50.9, while India shows 2,220 impressions and 72 clicks at position 28.0. GEO readiness is 75.9 with page-1 CTR hygiene at 0.0, so today fix zero-CTR page-1 pages and Singapore virtual event query targeting.",
+  "deepseek_latency": 35.29,
+  "deepseek_summary": "Singapore generates 4656 impressions but only 2 clicks at CTR 0.0004 and average position 50.9, while India generates 2220 impressions and 72 clicks at CTR 0.0324 and position 28.0. Today's priority is to convert the Singapore virtual event query cluster and Page 1 zero CTR pages with answer-first copy, schema completion, and image and script remediation to improve GEO and AEO citation readiness from 76.7.",
   "leads": {
     "verified_total": 8,
     "spam_blocked_total": 357
