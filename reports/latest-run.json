@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-14T04:17:52.706522+00:00",
+  "generated_at": "2026-12-14T19:32:31.482556+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
-    "date_sgt": "2026-12-14",
-    "action_id": "cycle_data_freeze_monthly_synthesis",
-    "title": "Cycle 4 Data Freeze & Monthly Telemetry Verification",
-    "kind": "reporting_freeze",
-    "target_file": "reports/cycle-freeze-verification.json",
+    "date_sgt": "2026-12-15",
+    "action_id": "final_monthly_report_client_presentation",
+    "title": "Final Monthly Cycle Report Verification & Client Delivery",
+    "kind": "client_delivery",
+    "target_file": "reports/final-cycle-report-verification.json",
     "target_url": null,
     "status": "ok",
-    "message": "Cycle 4 data freeze and telemetry snapshot verified.",
-    "timestamp": "2026-12-14T04:15:01.487524+00:00",
-    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/cycle-freeze-verification.json",
-    "boundary_snapshot": "/root/websites/seogeoopt/seo-jobs/framez/reports/monthly-snapshots/boundary-2026-12-14.json"
+    "message": "Final cycle report verification complete (report_found=True, compliant=True).",
+    "timestamp": "2026-12-14T19:30:01.976496+00:00",
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/final-cycle-report-verification.json",
+    "verified_report_file": "/root/websites/seogeoopt/DocMaker/FRAMEZ_NOVEMBER_DECEMBER_2026_SEO_AEO_GEO_REPORT.md"
   },
   "audit": {
     "urls": 37,
@@ -50,7 +50,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-14T04:16:31.479366+00:00",
+    "generated_at": "2026-12-14T19:31:31.398990+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -74,8 +74,8 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 35.29,
-  "deepseek_summary": "Singapore generates 4656 impressions but only 2 clicks at CTR 0.0004 and average position 50.9, while India generates 2220 impressions and 72 clicks at CTR 0.0324 and position 28.0. Today's priority is to convert the Singapore virtual event query cluster and Page 1 zero CTR pages with answer-first copy, schema completion, and image and script remediation to improve GEO and AEO citation readiness from 76.7.",
+  "deepseek_latency": 13.86,
+  "deepseek_summary": "Singapore carries 4656 impressions but only 2 clicks at position 50.9, while India drives 72 of 83 global clicks at position 28.0, so visibility is inverted against commercial value. GEO readiness sits at 76.7 with page-1 CTR hygiene at 0 of 10 and 315 of 321 images missing dimensions, making CTR capture and image remediation today's priority.",
   "leads": {
     "verified_total": 8,
     "spam_blocked_total": 357
