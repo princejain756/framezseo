@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-16T04:17:48.371539+00:00",
+  "generated_at": "2026-12-16T19:32:54.455532+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "status": "skipped",
     "reason": "no_action_for_date",
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   },
   "audit": {
     "urls": 37,
@@ -41,7 +41,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-16T04:16:31.992156+00:00",
+    "generated_at": "2026-12-16T19:31:30.858129+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -65,8 +65,8 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 30.3,
-  "deepseek_summary": "Singapore shows 4656 impressions and 2 clicks at 0.0004 CTR with average position 50.9, while India shows 2220 impressions and 72 clicks at 0.0324 CTR and position 28.0. GEO readiness is 76.7, with page1 CTR hygiene at 0.0 and image dimension coverage at 4.2 of 15; today fix zero-CTR page titles and image dimensions first.",
+  "deepseek_latency": 37.35,
+  "deepseek_summary": "Singapore has 4,656 impressions and 2 clicks at position 50.9, while India has 72 clicks at position 28.0; GEO readiness is 76.7. Top priority is to convert Singapore virtual event and Page-1 zero-CTR impressions into clicks with query-matched titles, FAQ blocks and schema gap fixes.",
   "leads": {
     "verified_total": 8,
     "spam_blocked_total": 381
