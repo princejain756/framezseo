@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-17T04:17:55.917767+00:00",
+  "generated_at": "2026-12-17T19:32:59.233566+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "status": "skipped",
     "reason": "no_action_for_date",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   "audit": {
     "urls": 37,
@@ -41,7 +41,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-17T04:16:31.945419+00:00",
+    "generated_at": "2026-12-17T19:31:31.199542+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -64,9 +64,9 @@
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
-  "deepseek": "ok",
-  "deepseek_latency": 37.76,
-  "deepseek_summary": "Singapore has 4,656 impressions but only 2 clicks at 0.0004 CTR and position 50.9, while India has 2,220 impressions, 72 clicks, 0.0324 CTR and position 28.0. GEO readiness is 76.7 with page-1 CTR hygiene at 0.0, so today's priority is fixing zero-CTR page-1 titles and metas while adding ProfessionalService schema and FAQ answers for Singapore virtual event queries.",
+  "deepseek": "error",
+  "deepseek_latency": null,
+  "deepseek_summary": null,
   "leads": {
     "verified_total": 8,
     "spam_blocked_total": 381

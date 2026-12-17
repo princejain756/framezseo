@@ -1,7 +1,7 @@
 # Framez Events & Productions: Comprehensive Monthly SEO, AEO & GEO Progress Report
 ## Service Cycle: 15 November to 15 December 2026
 
-**Report Generated:** 2026-12-17 12:17:55 SGT (2026-12-17 04:17:55 UTC)  
+**Report Generated:** 2026-12-18 03:32:59 SGT (2026-12-17 19:32:59 UTC)  
 **Client:** Framez Events & Productions (`https://framez.sg`)  
 **Agency Partner:** ADELEV8 Growth OS (`https://portal.adelev8.com`)  
 **Service Cycle Window:** 15 November 2026 to 15 December 2026  
@@ -240,7 +240,7 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 
 ## 7. GEO / AEO Readiness Scorecard
 
-- **Audit Timestamp:** `2026-12-17T04:17:18.131075+00:00`
+- **Audit Timestamp:** `2026-12-17T19:32:17.209071+00:00`
 - **Audited Live Sitemap Inventory:** `37` URLs
 - **Overall GEO / AEO Readiness Score:** **76.7 / 100**
 
