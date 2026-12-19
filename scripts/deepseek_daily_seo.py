@@ -34,6 +34,7 @@ import pathlib
 import re
 import sys
 import time
+import urllib.error
 import urllib.request
 
 BASE_DIR = pathlib.Path(__file__).resolve().parent
@@ -398,7 +399,14 @@ def get_upcoming_wave_info():
             for dw in dynamic_waves:
                 if dw["date"] >= today:
                     return sanitize_dashes_recursive(dw)
-            return sanitize_dashes_recursive(dynamic_waves[-1])
+            return sanitize_dashes_recursive({
+                "wave": "Next Cycle Planning",
+                "date": today,
+                "slug": "next-cycle-wave-planning",
+                "title": "Next Cycle Content Wave (all scheduled waves shipped)",
+                "target_keywords": ["corporate event management singapore", "corporate event organizers bangalore"],
+                "focus": "All previously staged waves have deployed. Prioritize Page-1 zero-CTR, schema completeness, and Core Web Vitals remediations until the next wave ships.",
+            })
     except Exception:
         pass
 
@@ -533,43 +541,103 @@ Please provide a structured daily intelligence evaluation with the following JSO
     return strip_dashes(system_instruction), strip_dashes(user_content)
 
 
-def call_deepseek_v41_flash(system_prompt, user_prompt, api_key, base_url, model):
-    payload = {
-        "model": model,
-        "reasoning_effort": "low",
-        "messages": [
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_prompt}
-        ],
-        "max_tokens": 8192,
-        "temperature": 0.15
-    }
+def active_cycle_ledger_path(rep_dir, date_sgt=None):
+    d_str = date_sgt or today_sgt_str()
+    y, m, d = [int(x) for x in d_str.split("-")[:3]]
+    if d >= 15:
+        sy, sm = y, m
+        ey, em = (y + 1, 1) if m == 12 else (y, m + 1)
+    else:
+        sy, sm = (y - 1, 12) if m == 1 else (y, m - 1)
+        ey, em = y, m
+    return rep_dir / f"cycle-{sy:04d}-{sm:02d}-15-to-{ey:04d}-{em:02d}-15-ledger.jsonl"
 
-    req = urllib.request.Request(
-        base_url,
-        headers={
-            "Authorization": f"Bearer {api_key}",
-            "Content-Type": "application/json",
-            "User-Agent": "BlankTruthServer/1.2 (framez-seo; https://framez.sg)"
-        },
-        data=json.dumps(payload).encode("utf-8")
-    )
 
-    t0 = time.time()
-    with urllib.request.urlopen(req, timeout=90) as resp:
-        raw_body = resp.read().decode("utf-8")
-        latency = round(time.time() - t0, 2)
-        parsed = json.loads(raw_body)
-        choice = parsed.get("choices", [{}])[0].get("message", {})
-        content = choice.get("content", "").strip()
-        usage = parsed.get("usage", {})
-        return {
-            "status": "ok",
-            "latency_seconds": latency,
-            "model": model,
-            "raw_content": content,
-            "usage": usage
+def get_fallback_providers(primary_api_key, primary_base_url, primary_model):
+    providers = [
+        {"name": "opendesign", "url": primary_base_url, "key": primary_api_key, "model": primary_model}
+    ]
+    env_vars = read_env_file(ROOT_ENV_PATH) if ROOT_ENV_PATH.exists() else {}
+    gw_url = os.environ.get("AI_GATEWAY_URL") or env_vars.get("AI_GATEWAY_URL") or ""
+    gw_key = os.environ.get("AI_GATEWAY_API_KEY") or env_vars.get("AI_GATEWAY_API_KEY") or ""
+    if gw_url and gw_key:
+        endpoint = gw_url.rstrip("/")
+        if not endpoint.endswith("/chat/completions"):
+            endpoint = endpoint + ("/chat/completions" if endpoint.endswith("/v1") else "/v1/chat/completions")
+        providers.append({"name": "ai_gateway", "url": endpoint, "key": gw_key, "model": os.environ.get("AI_GATEWAY_MODEL") or "auto"})
+    return providers
+
+
+def call_deepseek_v41_flash(system_prompt, user_prompt, api_key, base_url, model, validator=None):
+    providers = get_fallback_providers(api_key, base_url, model)
+    backoffs = [3, 8]
+    errors = []
+
+    for prov in providers:
+        max_attempts = 3 if prov["name"] == "opendesign" else 2
+        payload = {
+            "model": prov["model"],
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt}
+            ],
+            "max_tokens": 8192,
+            "temperature": 0.15
         }
+        if prov["name"] == "opendesign":
+            payload["reasoning_effort"] = "low"
+
+        for attempt in range(1, max_attempts + 1):
+            req = urllib.request.Request(
+                prov["url"],
+                headers={
+                    "Authorization": f"Bearer {prov['key']}",
+                    "Content-Type": "application/json",
+                    "User-Agent": "BlankTruthServer/1.2 (framez-seo; https://framez.sg)"
+                },
+                data=json.dumps(payload).encode("utf-8")
+            )
+            t0 = time.time()
+            try:
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    raw_body = resp.read().decode("utf-8")
+                    latency = round(time.time() - t0, 2)
+                    parsed = json.loads(raw_body)
+                    choice = parsed.get("choices", [{}])[0].get("message", {})
+                    content = (choice.get("content") or "").strip()
+                    usage = parsed.get("usage", {})
+                    parsed_insights = validator(content) if validator else None
+                    return {
+                        "status": "ok",
+                        "provider": prov["name"],
+                        "gateway": prov["url"],
+                        "latency_seconds": latency,
+                        "model": prov["model"],
+                        "attempts": attempt,
+                        "raw_content": content,
+                        "parsed_insights": parsed_insights,
+                        "usage": usage
+                    }
+            except urllib.error.HTTPError as he:
+                body_snip = ""
+                try:
+                    body_snip = he.read().decode("utf-8", errors="ignore")[:200]
+                except Exception:
+                    pass
+                err = f"{prov['name']} attempt {attempt}/{max_attempts} HTTP {he.code}: {body_snip}"
+                errors.append(err)
+                # Retry on 429 or 5xx; break to fallback on permanent 4xx
+                if he.code not in (408, 429, 500, 502, 503, 504):
+                    break
+            except Exception as ex:
+                err = f"{prov['name']} attempt {attempt}/{max_attempts} {type(ex).__name__}: {str(ex)[:200]}"
+                errors.append(err)
+
+            if attempt < max_attempts:
+                wait_s = backoffs[min(attempt - 1, len(backoffs) - 1)]
+                time.sleep(wait_s)
+
+    raise RuntimeError("All DeepSeek providers failed: " + " | ".join(errors))
 
 
 def clean_json_response(raw_text):
@@ -666,14 +734,20 @@ def run_daily_deepseek_task(base_dir=None):
     system_prompt, user_prompt = build_deepseek_prompt(digest, next_wave)
 
     try:
-        call_res = call_deepseek_v41_flash(system_prompt, user_prompt, api_key, base_url, model)
+        call_res = call_deepseek_v41_flash(
+            system_prompt, user_prompt, api_key, base_url, model, validator=clean_json_response
+        )
         latency = call_res["latency_seconds"]
-        print(f"[{now_iso_utc()}] Received response from {model} in {latency}s")
+        used_model = call_res.get("model", model)
+        used_gateway = call_res.get("gateway", base_url)
+        print(f"[{now_iso_utc()}] Received response from {call_res.get('provider')}:{used_model} in {latency}s (attempt {call_res.get('attempts', 1)})")
 
-        insights = clean_json_response(call_res["raw_content"])
+        insights = call_res.get("parsed_insights") or clean_json_response(call_res["raw_content"])
         insights["meta"] = {
-            "model": model,
-            "gateway": base_url,
+            "provider": call_res.get("provider", "opendesign"),
+            "model": used_model,
+            "gateway": used_gateway,
+            "attempts": call_res.get("attempts", 1),
             "latency_seconds": latency,
             "usage": call_res.get("usage"),
             "timestamp_utc": now_iso_utc()
@@ -691,7 +765,7 @@ def run_daily_deepseek_task(base_dir=None):
         md_path = rep_dir / "deepseek-insights-summary.md"
         md_path.write_text(md_text, encoding="utf-8")
 
-        cycle_ledger_path = rep_dir / "cycle-2026-11-15-to-2026-12-15-ledger.jsonl"
+        cycle_ledger_path = active_cycle_ledger_path(rep_dir, insights.get("analysis_date"))
         append_jsonl_file(cycle_ledger_path, {
             "event": "deepseek_v41_flash_daily_intelligence",
             "timestamp": now_iso_utc(),
@@ -717,6 +791,12 @@ def run_daily_deepseek_task(base_dir=None):
     except Exception as e:
         err_msg = str(e)
         print(f"[{now_iso_utc()}] DeepSeek v4.1 Flash error: {err_msg}")
+        try:
+            rep_dir = base_dir / "reports"
+            rep_dir.mkdir(parents=True, exist_ok=True)
+            append_jsonl_file(rep_dir / "deepseek-errors.jsonl", {"timestamp": now_iso_utc(), "error": err_msg})
+        except Exception:
+            pass
         return {
             "status": "error",
             "error": err_msg,

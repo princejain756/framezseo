@@ -2050,6 +2050,320 @@ STAGED_WAVES = [
 ]
 
 
+# ---- Cycle 5 Waves (2026-12-15 to 2027-01-15) ----
+STAGED_WAVES.extend([
+    {
+        "wave_id": "wave7_2026_12_22",
+        "deploy_date": "2026-12-22",
+        "blog_card": {
+            "img": "assets/images/framez-05.webp",
+            "alt": "Q1 2027 corporate sales kickoff and dealer meet production guide",
+            "heading": "Q1 2027 Sales Kickoff & Dealer Meet Guide",
+            "blurb": "Run-of-show, stage AV, breakout track logistics and venue checks for Q1 sales kickoffs and dealer meets across Singapore and India.",
+        },
+        "spec": {
+            "slug": "sales-kickoff-and-dealer-meet-production-guide",
+            "kind": "guide",
+            "title": "Sales Kickoff & Dealer Meet Production Guide | Framez",
+            "description": "Plan Q1 2027 sales kickoffs and dealer meets in Singapore and India: run-of-show, stage AV, breakout tracks and multi-city logistics.",
+            "h1": "Q1 2027 Sales Kickoff & Dealer Meet Production Guide",
+            "breadcrumb_label": "Sales Kickoff & Dealer Meet Guide",
+            "published": "2026-12-22",
+            "published_human": "22 December 2026",
+            "summary_html": (
+                "First-quarter sales kickoffs (SKOs) and partner or dealer meets align commercial teams around annual targets, "
+                "new product roadmaps and territory plans. Delivering them smoothly across Singapore and India requires tight "
+                "agenda pacing, reliable keynote AV, multi-track breakout routing and clear hotel/transfer coordination."
+            ),
+            "sections": [
+                {
+                    "id": "sko-format",
+                    "toc": "Structuring a high-retention SKO or dealer meet",
+                    "heading": "1. Agenda structure that keeps commercial teams engaged",
+                    "body": [
+                        "Overpacked slide marathons stall energy by mid-afternoon. High-performing SKOs pair concise morning keynotes with interactive afternoon workshops and evening recognition:",
+                        {
+                            "type": "table",
+                            "headers": ["Program Block", "Typical Format", "Production Priority"],
+                            "rows": [
+                                ["<strong>Opening Keynote &amp; Strategy</strong>", "Leadership address, market targets, live Q&amp;A", "Wide LED stage sightlines, crisp lavalier audio, confidence monitors and countdown timers"],
+                                ["<strong>Product &amp; Pricing Labs</strong>", "Small breakout tracks by region or segment", "Fast room flips, dedicated AV techs per room and QR feedback capture"],
+                                ["<strong>Partner / Dealer Showcase</strong>", "Demo pods, case booths, live ordering desk", "Power drops, clean cable runs, directional signage and badge scanning"],
+                                ["<strong>Awards &amp; Gala Dinner</strong>", "Recognition walk-ups, entertainment, dining", "Showcaller cue sheet, walk-up stings, lighting presets and winner stage routing"],
+                            ],
+                        },
+                    ],
+                },
+                {
+                    "id": "logistics-checklist",
+                    "toc": "Singapore and India logistics checklist",
+                    "heading": "2. Pre-event logistics checklist for regional kickoffs",
+                    "body": [
+                        {
+                            "type": "list",
+                            "items": [
+                                "Lock plenary and breakout capacities with room-turn buffers before finalizing speaker decks",
+                                "Collect final slides and embedded video codecs 48 hours ahead for playback testing on show machines",
+                                "Separate airport transfers, check-in desks and dietary flags for domestic vs fly-in delegates",
+                                "Build a single master show-caller cue sheet covering AV, lighting, emcee cues and catering service windows",
+                            ],
+                        },
+                        'Planning a Q1 kickoff or dealer meet? Explore our <a href="/corporate-event-management-company">Corporate Event Management</a>, <a href="/conference-and-mice-event-management">Conference &amp; MICE Management</a>, and <a href="/year-end-corporate-town-hall-and-kickoff-guide">Town Hall &amp; Kickoff Guide</a>.',
+                    ],
+                },
+            ],
+            "faqs": [
+                ("How early should companies book venues for a Q1 sales kickoff?",
+                 "For 150+ attendees in Singapore or major Indian metros such as Bengaluru, Mumbai or Goa, booking 8 to 12 weeks ahead preserves plenary availability and group room blocks."),
+                ("Can Framez produce simultaneous kickoffs across Singapore and India?",
+                 "Yes. With dual regional operations in Singapore (Prudential Tower) and Bengaluru (Koramangala), Framez supports unified show design, local AV sourcing and linked broadcast feeds."),
+            ],
+            "cta_heading": "Planning a Q1 2027 sales kickoff or dealer meet?",
+            "cta_body": "Share your headcount, target cities and program goals so Framez can propose a practical production plan.",
+            "cta_href": "/get-in-touch",
+            "cta_label": "Request a Kickoff Scope",
+            "related": [
+                ("Year-End Town Hall & Kickoff Guide", "/year-end-corporate-town-hall-and-kickoff-guide"),
+                ("Conference & MICE Management", "/conference-and-mice-event-management"),
+                ("Annual Day & Awards Night Guide", "/annual-day-and-awards-night-planning-guide"),
+                ("Corporate Event Budget Guide", "/corporate-event-budget-planning-guide"),
+            ],
+        },
+    },
+    {
+        "wave_id": "wave8_2026_12_28",
+        "deploy_date": "2026-12-28",
+        "blog_card": {
+            "img": "assets/images/framez-06.webp",
+            "alt": "Singapore Dinner and Dance emcee, lighting and AV production guide",
+            "heading": "Singapore D&D Emcee, AV & Show Production Guide",
+            "blurb": "How to brief a Singapore Dinner and Dance emcee, balance stage AV and lucky draws, and keep ballroom timelines on schedule.",
+        },
+        "spec": {
+            "slug": "singapore-dinner-and-dance-emcee-and-av-guide",
+            "kind": "guide",
+            "title": "Singapore D&D Emcee & AV Production Guide | Framez",
+            "description": "Plan a smooth Singapore Dinner and Dance: emcee briefing, showcaller scripts, ballroom AV, lucky draw tech and stage lighting specs.",
+            "h1": "Singapore Dinner & Dance Emcee, AV & Production Guide",
+            "breadcrumb_label": "Singapore D&D Emcee & AV Guide",
+            "published": "2026-12-28",
+            "published_human": "28 December 2026",
+            "summary_html": (
+                "A great Singapore Dinner and Dance (D&amp;D) feels effortless to employees because the emcee, showcaller, "
+                "AV engineer and banquet captain work off one timed cue sheet. This guide covers how to select and brief a "
+                "corporate D&amp;D emcee, specify ballroom audio and lighting, and keep games, awards and lucky draws moving."
+            ),
+            "sections": [
+                {
+                    "id": "emcee-brief",
+                    "toc": "Selecting and briefing your D&D emcee",
+                    "heading": "1. Briefing a corporate D&D emcee for tone and pacing",
+                    "body": [
+                        "Different teams want different energy levels: a regional leadership gala requires crisp executive polish, while a company-wide annual D&amp;D thrives on interactive games and crowd pacing.",
+                        {
+                            "type": "list",
+                            "items": [
+                                "Share audience demographics, language preferences (English, bilingual or multi-cultural cues) and any sensitive internal topics to avoid",
+                                "Deliver a minute-by-minute run-of-show specifying exact transition lengths for speeches, dinner courses, games and lucky draws",
+                                "Schedule a full technical rehearsal with the emcee, showcaller and sound operator before doors open",
+                                "Assign one client point-of-contact authorized to compress or extend segments live if dinner service shifts",
+                            ],
+                        },
+                    ],
+                },
+                {
+                    "id": "ballroom-av",
+                    "toc": "Ballroom AV and lucky draw production specs",
+                    "heading": "2. Essential AV specs for Singapore hotel ballrooms",
+                    "body": [
+                        {
+                            "type": "table",
+                            "headers": ["Technical Element", "What to Specify", "Why It Matters"],
+                            "rows": [
+                                ["<strong>Microphones &amp; RF Backup</strong>", "2 handheld wireless mics plus spare batteries and backup channel", "Keeps emcee transitions smooth during stage games and awards"],
+                                ["<strong>LED Wall &amp; Stage Aspect</strong>", "Confirmed 16:9 canvas resolution and pillar sightline check", "Prevents clipped slides and blind spots at outer tables"],
+                                ["<strong>Digital Lucky Draw System</strong>", "Pre-tested employee ID database with offline local backup", "Avoids duplicate winners, dead links or Wi-Fi lag during finale"],
+                                ["<strong>Lighting Presets</strong>", "House dining look, speech wash, stage game energy, finale sweep", "Separates formal speeches from celebration moments instantly"],
+                            ],
+                        },
+                        'Looking for turnkey ballroom execution? See our <a href="/dinner-and-dance-event-management-singapore">Dinner &amp; Dance Event Management Singapore</a> and <a href="/event-management-company-in-singapore">Singapore Corporate Event Management</a> pages.',
+                    ],
+                },
+            ],
+            "faqs": [
+                ("Does Framez help shortlist and brief a Singapore D&D emcee?",
+                 "Yes. As part of turnkey D&D production, Framez coordinates emcee options matched to company culture, scripts show cues, and runs pre-event technical rehearsals."),
+                ("Should lucky draw software rely on hotel Wi-Fi?",
+                 "No. Always run the verified winner-selection tool locally on a dedicated show laptop with backup HDMI feed so network drops never stall the event finale."),
+            ],
+            "cta_heading": "Planning a Singapore Dinner and Dance?",
+            "cta_body": "Share your preferred date, guest count and venue status for a scoped emcee, AV and show-direction proposal.",
+            "cta_href": "/get-in-touch",
+            "cta_label": "Plan Your D&D With Framez",
+            "related": [
+                ("Dinner & Dance Management SG", "/dinner-and-dance-event-management-singapore"),
+                ("Singapore Event Planning Checklist", "/singapore-corporate-event-planning-checklist"),
+                ("Annual Day & Awards Night Guide", "/annual-day-and-awards-night-planning-guide"),
+                ("Singapore Corporate Event Management", "/event-management-company-in-singapore"),
+            ],
+        },
+    },
+    {
+        "wave_id": "wave9_2027_01_04",
+        "deploy_date": "2027-01-04",
+        "blog_card": {
+            "img": "assets/images/framez-04.webp",
+            "alt": "Hybrid executive summit AV and broadcast production guide",
+            "heading": "Hybrid & Executive Summit AV Production Guide",
+            "blurb": "Redundant streaming, multi-camera switching, audio mixes and remote Q&A design for high-stakes APAC executive summits.",
+        },
+        "spec": {
+            "slug": "hybrid-executive-summit-av-and-broadcast-guide",
+            "kind": "guide",
+            "title": "Hybrid Executive Summit AV & Broadcast Guide | Framez",
+            "description": "Engineering guide for hybrid corporate summits across Singapore and India: dual-line internet, camera switching, audio mixes and remote Q&A.",
+            "h1": "Hybrid & Executive Summit AV and Broadcast Production Guide",
+            "breadcrumb_label": "Hybrid Summit AV Guide",
+            "published": "2027-01-04",
+            "published_human": "4 January 2027",
+            "summary_html": (
+                "Hybrid executive summits fail when teams treat the livestream as a single webcam tacked onto a room mic. "
+                "This engineering guide outlines the network redundancy, separate broadcast audio mixes, camera plots and "
+                "moderation workflows required to serve both in-room leaders and remote APAC stakeholders cleanly."
+            ),
+            "sections": [
+                {
+                    "id": "broadcast-architecture",
+                    "toc": "Redundancy and broadcast engineering baseline",
+                    "heading": "1. Building zero-drop reliability for executive broadcasts",
+                    "body": [
+                        {
+                            "type": "table",
+                            "headers": ["Layer", "Minimum Enterprise Spec", "Risk Mitigated"],
+                            "rows": [
+                                ["<strong>Network Uplinks</strong>", "Dedicated hardwired VLAN plus bonded 5G/LTE failover", "Drops during high-traffic venue Wi-Fi congestion"],
+                                ["<strong>Audio Mixes</strong>", "Separate in-room PA mix and dedicated broadcast feed", "Hollow room echo or clipped applause for remote viewers"],
+                                ["<strong>Encoding &amp; Recording</strong>", "Primary + backup hardware encoders and ISO card recording", "Lost keynote footage or stalled live platform feeds"],
+                                ["<strong>Remote Speaker Testing</strong>", "Mandatory 24-hour pre-call for lighting, mic and bandwidth", "Delayed panel cues and muffled remote presenters"],
+                            ],
+                        },
+                    ],
+                },
+                {
+                    "id": "show-flow",
+                    "toc": "Keeping remote and in-room audiences connected",
+                    "heading": "2. Designing pacing and Q&A for two simultaneous audiences",
+                    "body": [
+                        {
+                            "type": "list",
+                            "items": [
+                                "Keep remote-accessible keynotes to tight 20 to 30 minute blocks with visual chapter slides",
+                                "Assign a dedicated digital moderator to curate live remote Q&amp;A and hand vetted questions to the stage host",
+                                "Use clean lower-thirds and picture-in-picture switching so remote attendees always see both speaker and slide",
+                            ],
+                        },
+                        'See also our <a href="/high-security-cxo-board-summit-protocol">High-Security CXO Summit Protocol</a> and <a href="/conference-and-mice-event-management">Conference &amp; MICE Management</a> pages.',
+                    ],
+                },
+            ],
+            "faqs": [
+                ("Why do hybrid events need a separate broadcast audio mix?",
+                 "Ballroom speakers rely on natural room acoustics, while remote viewers need direct compressed mic audio balanced with playback media and gentle audience ambience."),
+                ("Can Framez link Singapore and Bengaluru offices in one live summit?",
+                 "Yes. Dual regional crews can manage two-way low-latency feeds, synchronized graphics and local failover recording across both hubs."),
+            ],
+            "cta_heading": "Producing a multi-office hybrid summit?",
+            "cta_body": "Share your venue cities, streaming platform and session count for a technical AV and redundancy plan.",
+            "cta_href": "/get-in-touch",
+            "cta_label": "Request a Technical Spec",
+            "related": [
+                ("High-Security CXO Summit Protocol", "/high-security-cxo-board-summit-protocol"),
+                ("Conference & MICE Management", "/conference-and-mice-event-management"),
+                ("Corporate Event ROI Guide", "/corporate-event-roi-measurement-guide"),
+                ("Event Management in Singapore", "/event-management-company-in-singapore"),
+            ],
+        },
+    },
+    {
+        "wave_id": "wave10_2027_01_10",
+        "deploy_date": "2027-01-10",
+        "blog_card": {
+            "img": "assets/images/framez-02.webp",
+            "alt": "APAC regional HQ guide to launching corporate events in India",
+            "heading": "APAC Regional HQ Playbook: India Event Launches",
+            "blurb": "How Singapore and Hong Kong regional HQs scope, budget and execute office launches, summits and roadshows across Bengaluru, Mumbai and Delhi.",
+        },
+        "spec": {
+            "slug": "apac-regional-hq-india-event-launch-playbook",
+            "kind": "guide",
+            "title": "APAC HQ Playbook: India Corporate Event Launches | Framez",
+            "description": "Operational guide for Singapore and Hong Kong APAC HQs running office launches, summits and roadshows in Bengaluru, Mumbai and Delhi.",
+            "h1": "APAC Regional HQ Playbook: Executing Corporate Events in India",
+            "breadcrumb_label": "APAC HQ India Event Playbook",
+            "published": "2027-01-10",
+            "published_human": "10 January 2027",
+            "summary_html": (
+                "Regional headquarters in Singapore and Hong Kong often oversee India expansion events remotely, from "
+                "new Bengaluru or Mumbai office launches to customer summits and factory openings. Working with a single "
+                "dual-hub partner operating in both Singapore (Prudential Tower) and India (Koramangala, Bengaluru) keeps "
+                "procurement, brand compliance, GST documentation and on-ground execution aligned across time zones."
+            ),
+            "sections": [
+                {
+                    "id": "dual-hub-workflow",
+                    "toc": "How Singapore and Hong Kong HQs coordinate India delivery",
+                    "heading": "1. Bridging regional brand standards with India ground execution",
+                    "body": [
+                        {
+                            "type": "table",
+                            "headers": ["Decision Area", "Regional HQ Expectation", "On-Ground India Coordination"],
+                            "rows": [
+                                ["<strong>Briefing &amp; Contracting</strong>", "Clear scope, approval gates and transparent billing", "Single account lead bridging SGT/HKT reviews with IST production crews"],
+                                ["<strong>Brand &amp; Stage Standards</strong>", "Global visual guidelines and executive polish", "Pre-production CAD renders, material samples and lighting test sign-offs"],
+                                ["<strong>Venue &amp; Permits</strong>", "Safety, access and fire-exit compliance", "Local venue clearances, mall/estate approvals and load-in timing control"],
+                                ["<strong>Cost Structuring</strong>", "Line-item visibility without surprise add-ons", "Separated fixed production vs per-guest F&amp;B and local statutory tax lines"],
+                            ],
+                        },
+                    ],
+                },
+                {
+                    "id": "launch-budget-factors",
+                    "toc": "Key cost drivers for an India office or facility launch",
+                    "heading": "2. Factors that determine your India launch event budget",
+                    "body": [
+                        {
+                            "type": "list",
+                            "items": [
+                                "City tier and venue type: private campus/office courtyard vs five-star hotel ballroom or convention hall",
+                                "Guest mix and hospitality: press kits, VIP executive transport, simultaneous translation and regional F&amp;B",
+                                "Production scope: modular vs custom stage fabrication, LED screen dimensions, live broadcast and photography crew",
+                                "Compliance and timelines: express overnight fabrication or peak Q4/Q1 date availability",
+                            ],
+                        },
+                        'Explore our <a href="/event-management-company-in-india">Event Management Company in India</a>, <a href="/event-management-company-in-bangalore">Event Management Company in Bangalore</a>, and <a href="/corporate-event-budget-planning-guide">Corporate Event Budget Guide</a>.',
+                    ],
+                },
+            ],
+            "faqs": [
+                ("Can Singapore-headquartered companies coordinate India events directly in Singapore time?",
+                 "Yes. Framez operates out of Prudential Tower in Singapore and Koramangala in Bengaluru, giving APAC regional teams direct SGT coordination backed by local IST execution."),
+                ("Which Indian cities does Framez cover for corporate launches and summits?",
+                 "Framez delivers corporate events across Bengaluru, Mumbai, Delhi NCR, Hyderabad, Chennai and Pune, supporting single-city launches as well as multi-city roadshows."),
+            ],
+            "cta_heading": "Running an India launch or summit from your APAC HQ?",
+            "cta_body": "Send your target Indian cities, event window and approximate guest count for a line-item production plan.",
+            "cta_href": "/get-in-touch",
+            "cta_label": "Brief Our Dual-Hub Team",
+            "related": [
+                ("Event Management Company in India", "/event-management-company-in-india"),
+                ("Bangalore Event Management", "/event-management-company-in-bangalore"),
+                ("Bangalore Venue Checklist", "/bangalore-corporate-event-venue-and-logistics-checklist"),
+                ("B2B Event Agency RFP Guide", "/b2b-event-agency-rfp-evaluation-guide"),
+            ],
+        },
+    },
+])
+
 if __name__ == "__main__":
     for p in WAVE1_PAGES:
         out = render_page(p)

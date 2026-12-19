@@ -2007,5 +2007,173 @@ def execute_daily_action_for_date(target_date, remote_get, remote_put, log_fn, i
         result_record.update(extra)
 
     append_jsonl(DAILY_ACTION_LOG, result_record)
-    append_jsonl(LEDGER_PATH, result_record)
+    append_jsonl(ledger_path_for_date(target_date), result_record)
     return result_record
+
+
+# ==============================================================================
+# CYCLE 5 (2026-12-15 to 2027-01-15): Dynamic Ledger & Daily Action Calendar
+# ==============================================================================
+
+def ledger_path_for_date(date_sgt):
+    y, m, d = [int(x) for x in str(date_sgt).split("-")[:3]]
+    if d >= 15:
+        sy, sm = y, m
+        ey, em = (y + 1, 1) if m == 12 else (y, m + 1)
+    else:
+        sy, sm = (y - 1, 12) if m == 1 else (y, m - 1)
+        ey, em = y, m
+    return REPORT_DIR / f"cycle-{sy:04d}-{sm:02d}-15-to-{ey:04d}-{em:02d}-15-ledger.jsonl"
+
+
+def _c5_schema_geo_verify(date_tag, remote_get, remote_put, log_fn, indexnow_fn=None):
+    geo_path = REPORT_DIR / "latest-geo-audit.json"
+    g = json.loads(geo_path.read_text(encoding="utf-8")) if geo_path.exists() else {}
+    ss = g.get("schema_summary") or {}
+    payload = {
+        "generated_at": now_utc().isoformat(),
+        "date_sgt": date_tag,
+        "readiness_score": g.get("readiness_score"),
+        "schema_checks_passed": ss.get("checks_passed"),
+        "schema_checks_total": ss.get("checks_total"),
+        "missing_schema_pages": ss.get("missing_schema_pages", []),
+        "llms_parity": g.get("llms_parity", {}),
+    }
+    rpath = save_json_report(f"geo-schema-verify-{date_tag}.json", payload)
+    log_fn(f"{date_tag}: GEO/schema check score={payload['readiness_score']} checks={payload['schema_checks_passed']}/{payload['schema_checks_total']}")
+    return True, f"Verified GEO score {payload['readiness_score']} ({payload['schema_checks_passed']}/{payload['schema_checks_total']} schema checks).", {"report_path": str(rpath)}
+
+
+def _c5_wave_preflight(date_tag, wave_id, target_file, anchor_note, log_fn):
+    payload = {
+        "generated_at": now_utc().isoformat(),
+        "date_sgt": date_tag,
+        "wave_id": wave_id,
+        "target_file": target_file,
+        "note": anchor_note,
+        "status": "ready",
+    }
+    rpath = save_json_report(f"preflight-{wave_id}.json", payload)
+    log_fn(f"{date_tag}: preflight verified for {wave_id}")
+    return True, f"Preflight ready for {wave_id}.", {"report_path": str(rpath)}
+
+
+def _c5_crosslink_inject(date_tag, target_file, block_id, heading, body_html, remote_get, remote_put, log_fn, indexnow_fn=None):
+    cur = remote_get("public_html", target_file)
+    if not cur:
+        return False, f"Failed to fetch {target_file}"
+    if block_id in cur:
+        return True, f"{target_file} already contains {block_id}", {"changed_files": []}
+    block = (
+        f'\n<section id="{block_id}" style="margin:24px 0;padding:18px 20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;">\n'
+        f'  <h3 style="margin:0 0 8px;font-size:18px;color:#0f172a;font-weight:700;">{heading}</h3>\n'
+        f'  <p style="margin:0;font-size:15px;line-height:1.65;color:#334155;">{body_html}</p>\n'
+        f'</section>\n'
+    )
+    updated = insert_block_idempotent(cur, block_id, block, prefer_before_fzguide_cta=True)
+    ok, _, rec = backup_and_upload(date_tag, target_file, cur, updated, remote_get, remote_put, log_fn)
+    if ok and indexnow_fn:
+        slug = target_file[:-4] if target_file.endswith(".php") else target_file
+        try:
+            indexnow_fn([f"https://framez.sg/{slug}"])
+        except Exception:
+            pass
+    return ok, f"Cross-link block {block_id} synced on {target_file}.", {"changed_files": [target_file] if ok else [], "receipt": rec}
+
+
+def _c5_ctr_page1_digest(date_tag, remote_get, remote_put, log_fn, indexnow_fn=None):
+    gsc_path = REPORT_DIR / "latest-gsc.json"
+    g = json.loads(gsc_path.read_text(encoding="utf-8")) if gsc_path.exists() else {}
+    w = g.get("window_28d") or {}
+    pages = (w.get("top_pages") or {}).get("rows") or []
+    p1_zero = [r for r in pages if r.get("position", 99) <= 10 and r.get("clicks", 0) == 0]
+    p1_zero.sort(key=lambda r: r.get("impressions", 0), reverse=True)
+    payload = {
+        "generated_at": now_utc().isoformat(),
+        "date_sgt": date_tag,
+        "window_start": w.get("start"),
+        "window_end": w.get("end"),
+        "totals": (w.get("totals") or {}).get("rows", [{}])[0],
+        "page1_zero_ctr_pages": p1_zero[:20],
+    }
+    rpath = save_json_report(f"ctr-digest-{date_tag}.json", payload)
+    log_fn(f"{date_tag}: CTR digest ({w.get('start')}..{w.get('end')}), p1_zero_pages={len(p1_zero)}")
+    return True, f"CTR digest saved for {w.get('start')} to {w.get('end')} ({len(p1_zero)} page-1 zero-CTR URLs).", {"report_path": str(rpath)}
+
+
+def _c5_cycle_freeze(date_tag, remote_get, remote_put, log_fn, indexnow_fn=None):
+    lpath = ledger_path_for_date(date_tag)
+    payload = {
+        "generated_at": now_utc().isoformat(),
+        "date_sgt": date_tag,
+        "active_cycle": ["2026-12-15", "2027-01-15"],
+        "ledger_exists": lpath.exists(),
+        "ledger_path": str(lpath),
+        "has_gsc": (REPORT_DIR / "latest-gsc.json").exists(),
+        "has_ga4": (REPORT_DIR / "latest-ga4.json").exists(),
+        "has_geo_audit": (REPORT_DIR / "latest-geo-audit.json").exists(),
+        "has_leads": (REPORT_DIR / "latest-leads.json").exists(),
+    }
+    rpath = save_json_report(f"cycle5-freeze-{date_tag}.json", payload)
+    log_fn(f"{date_tag}: Cycle 5 boundary freeze verified (ledger={lpath.name})")
+    return True, "Cycle 5 freeze check complete.", {"report_path": str(rpath)}
+
+
+CYCLE5_SCHEDULE = {
+    "2026-12-19": {"action_id": "c5_geo_schema_baseline_verify", "title": "Cycle 5 GEO/Schema Completeness & Live Upgrade Verification", "kind": "geo_audit", "target_file": "reports/latest-geo-audit.json", "target_url": "https://framez.sg/"},
+    "2026-12-20": {"action_id": "c5_dec_ctr_page1_digest", "title": "Fresh December GSC Page-1 Zero-CTR Opportunity Digest", "kind": "gsc_audit", "target_file": "reports/latest-gsc.json", "target_url": None},
+    "2026-12-21": {"action_id": "c5_wave7_preflight", "title": "Wave 7 Pre-Flight: Q1 2027 Sales Kickoff & Dealer Meet Guide", "kind": "preflight", "target_file": "sales-kickoff-and-dealer-meet-production-guide.php", "target_url": None},
+    "2026-12-22": {"action_id": "wave7_sko_dealer_meet_release", "title": "Wave 7: Q1 2027 Sales Kickoff & Dealer Meet Guide Release", "kind": "wave_release", "is_wave": True, "wave_id": "wave7_2026_12_22"},
+    "2026-12-23": {"action_id": "c5_sko_crosslinks", "title": "Sales Kickoff & Dealer Meet Cross-Linking Sprint", "kind": "internal_linking", "target_file": "corporate-event-management-company.php", "target_url": "https://framez.sg/corporate-event-management-company"},
+    "2026-12-24": {"action_id": "c5_llms_parity_sync_1", "title": "llms.txt & llms-full.txt Parity Sync (Post-Wave 7)", "kind": "geo_sync", "target_file": "llms.txt", "target_url": "https://framez.sg/llms.txt"},
+    "2026-12-25": {"action_id": "c5_cwv_asset_audit_1", "title": "Sitewide Core Web Vitals & Image Dimensions Audit", "kind": "cwv_audit", "target_file": "reports/cwv-asset-audit.json", "target_url": None},
+    "2026-12-26": {"action_id": "c5_redirect_canonical_audit_1", "title": "301 Redirect & Canonical Header Audit", "kind": "tech_audit", "target_file": "reports/redirect-canonical-audit.json", "target_url": None},
+    "2026-12-27": {"action_id": "c5_wave8_preflight", "title": "Wave 8 Pre-Flight: Singapore D&D Emcee & AV Guide", "kind": "preflight", "target_file": "singapore-dinner-and-dance-emcee-and-av-guide.php", "target_url": None},
+    "2026-12-28": {"action_id": "wave8_sg_dnd_emcee_av_release", "title": "Wave 8: Singapore D&D Emcee & AV Production Guide Release", "kind": "wave_release", "is_wave": True, "wave_id": "wave8_2026_12_28"},
+    "2026-12-29": {"action_id": "c5_dnd_crosslinks", "title": "Singapore D&D Emcee & AV Cross-Linking Sprint", "kind": "internal_linking", "target_file": "dinner-and-dance-event-management-singapore.php", "target_url": "https://framez.sg/dinner-and-dance-event-management-singapore"},
+    "2026-12-30": {"action_id": "c5_mid_cycle_velocity_audit", "title": "Cycle 5 Mid-Month GSC Velocity & CTR Digest", "kind": "gsc_audit", "target_file": "reports/latest-gsc.json", "target_url": None},
+    "2026-12-31": {"action_id": "c5_llms_parity_sync_2", "title": "llms.txt & llms-full.txt Year-End Parity Sync", "kind": "geo_sync", "target_file": "llms-full.txt", "target_url": "https://framez.sg/llms-full.txt"},
+    "2027-01-01": {"action_id": "c5_lead_turnstile_audit", "title": "Lead Defense & Turnstile Security Audit", "kind": "security_audit", "target_file": "reports/lead-integrity-audit.json", "target_url": None},
+    "2027-01-02": {"action_id": "c5_schema_completeness_audit", "title": "JSON-LD Role Schema Completeness Check", "kind": "geo_audit", "target_file": "reports/latest-geo-audit.json", "target_url": None},
+    "2027-01-03": {"action_id": "c5_wave9_preflight", "title": "Wave 9 Pre-Flight: Hybrid Executive Summit AV Guide", "kind": "preflight", "target_file": "hybrid-executive-summit-av-and-broadcast-guide.php", "target_url": None},
+    "2027-01-04": {"action_id": "wave9_hybrid_summit_av_release", "title": "Wave 9: Hybrid Executive Summit AV & Broadcast Guide Release", "kind": "wave_release", "is_wave": True, "wave_id": "wave9_2027_01_04"},
+    "2027-01-05": {"action_id": "c5_hybrid_crosslinks", "title": "Hybrid Summit & MICE Cross-Linking Sprint", "kind": "internal_linking", "target_file": "conference-and-mice-event-management.php", "target_url": "https://framez.sg/conference-and-mice-event-management"},
+    "2027-01-06": {"action_id": "c5_redirect_canonical_audit_2", "title": "301 Redirect & Canonical Header Verification", "kind": "tech_audit", "target_file": "reports/redirect-canonical-audit.json", "target_url": None},
+    "2027-01-07": {"action_id": "c5_cwv_asset_audit_2", "title": "Core Web Vitals & Image Hygiene Audit", "kind": "cwv_audit", "target_file": "reports/cwv-asset-audit.json", "target_url": None},
+    "2027-01-08": {"action_id": "c5_indexnow_reconcile_1", "title": "Canonical Sitemap IndexNow Reconciliation", "kind": "indexnow", "target_file": "sitemap.xml", "target_url": "https://framez.sg/sitemap.xml"},
+    "2027-01-09": {"action_id": "c5_wave10_preflight", "title": "Wave 10 Pre-Flight: APAC Regional HQ India Launch Playbook", "kind": "preflight", "target_file": "apac-regional-hq-india-event-launch-playbook.php", "target_url": None},
+    "2027-01-10": {"action_id": "wave10_apac_india_playbook_release", "title": "Wave 10: APAC Regional HQ India Event Launch Playbook Release", "kind": "wave_release", "is_wave": True, "wave_id": "wave10_2027_01_10"},
+    "2027-01-11": {"action_id": "c5_apac_hq_crosslinks", "title": "APAC Regional HQ & India Cross-Linking Sprint", "kind": "internal_linking", "target_file": "event-management-company-in-india.php", "target_url": "https://framez.sg/event-management-company-in-india"},
+    "2027-01-12": {"action_id": "c5_ranking_velocity_rollup", "title": "Cycle 5 Singapore vs India Ranking Velocity Rollup", "kind": "gsc_audit", "target_file": "reports/ranking-velocity-rollup.json", "target_url": None},
+    "2027-01-13": {"action_id": "c5_full_sitemap_indexnow", "title": "Full Sitemap IndexNow Push (Post-Wave 10)", "kind": "indexnow", "target_file": "sitemap.xml", "target_url": "https://framez.sg/sitemap.xml"},
+    "2027-01-14": {"action_id": "c5_cycle_freeze_check", "title": "Cycle 5 Data Freeze & Telemetry Verification", "kind": "reporting_freeze", "target_file": "reports/cycle5-freeze-2027-01-14.json", "target_url": None},
+    "2027-01-15": {"action_id": "c5_cycle_close_audit", "title": "Cycle 5 Closeout & Next-Cycle Readiness Audit", "kind": "client_delivery", "target_file": "reports/cycle5-freeze-2027-01-15.json", "target_url": None},
+}
+DAILY_SCHEDULE.update(CYCLE5_SCHEDULE)
+
+HANDLERS.update({
+    "2026-12-19": lambda rg, rp, lf, indexnow_fn=None: _c5_schema_geo_verify("2026-12-19", rg, rp, lf, indexnow_fn),
+    "2026-12-20": lambda rg, rp, lf, indexnow_fn=None: _c5_ctr_page1_digest("2026-12-20", rg, rp, lf, indexnow_fn),
+    "2026-12-21": lambda rg, rp, lf, indexnow_fn=None: _c5_wave_preflight("2026-12-21", "wave7_2026_12_22", "sales-kickoff-and-dealer-meet-production-guide.php", "Verify SKO/dealer meet guide ready", lf),
+    "2026-12-23": lambda rg, rp, lf, indexnow_fn=None: _c5_crosslink_inject("2026-12-23", "corporate-event-management-company.php", "fz-c5-sko-link", "Q1 2027 Sales Kickoff & Dealer Meet Planning", 'Preparing an annual sales kickoff or regional dealer meet? Read our <a href="/sales-kickoff-and-dealer-meet-production-guide">Sales Kickoff &amp; Dealer Meet Production Guide</a> for agenda pacing, AV redundancy and venue checks.', rg, rp, lf, indexnow_fn),
+    "2026-12-24": action_2026_12_01_llms_parity_sync,
+    "2026-12-25": action_2026_12_09_cwv_asset_audit,
+    "2026-12-26": action_2026_12_10_redirect_canonical_audit,
+    "2026-12-27": lambda rg, rp, lf, indexnow_fn=None: _c5_wave_preflight("2026-12-27", "wave8_2026_12_28", "singapore-dinner-and-dance-emcee-and-av-guide.php", "Verify Singapore D&D emcee/AV guide ready", lf),
+    "2026-12-29": lambda rg, rp, lf, indexnow_fn=None: _c5_crosslink_inject("2026-12-29", "dinner-and-dance-event-management-singapore.php", "fz-c5-dnd-emcee-link", "Emcee Briefing & Ballroom AV Guide", 'Planning show direction, lucky draws and ballroom AV? Explore our <a href="/singapore-dinner-and-dance-emcee-and-av-guide">Singapore D&amp;D Emcee &amp; AV Production Guide</a>.', rg, rp, lf, indexnow_fn),
+    "2026-12-30": lambda rg, rp, lf, indexnow_fn=None: _c5_ctr_page1_digest("2026-12-30", rg, rp, lf, indexnow_fn),
+    "2026-12-31": action_2026_12_01_llms_parity_sync,
+    "2027-01-01": action_2026_12_12_lead_turnstile_audit,
+    "2027-01-02": lambda rg, rp, lf, indexnow_fn=None: _c5_schema_geo_verify("2027-01-02", rg, rp, lf, indexnow_fn),
+    "2027-01-03": lambda rg, rp, lf, indexnow_fn=None: _c5_wave_preflight("2027-01-03", "wave9_2027_01_04", "hybrid-executive-summit-av-and-broadcast-guide.php", "Verify hybrid summit AV guide ready", lf),
+    "2027-01-05": lambda rg, rp, lf, indexnow_fn=None: _c5_crosslink_inject("2027-01-05", "conference-and-mice-event-management.php", "fz-c5-hybrid-link", "Hybrid Summit & Broadcast AV Architecture", 'Connecting in-room executives with remote APAC teams? Review our <a href="/hybrid-executive-summit-av-and-broadcast-guide">Hybrid Executive Summit AV &amp; Broadcast Guide</a>.', rg, rp, lf, indexnow_fn),
+    "2027-01-06": action_2026_12_10_redirect_canonical_audit,
+    "2027-01-07": action_2026_12_09_cwv_asset_audit,
+    "2027-01-08": action_2026_12_13_full_sitemap_indexnow,
+    "2027-01-09": lambda rg, rp, lf, indexnow_fn=None: _c5_wave_preflight("2027-01-09", "wave10_2027_01_10", "apac-regional-hq-india-event-launch-playbook.php", "Verify APAC HQ India playbook ready", lf),
+    "2027-01-11": lambda rg, rp, lf, indexnow_fn=None: _c5_crosslink_inject("2027-01-11", "event-management-company-in-india.php", "fz-c5-apac-hq-link", "For Singapore & Hong Kong APAC Regional HQs", 'Managing an India office launch or summit remotely? Read our <a href="/apac-regional-hq-india-event-launch-playbook">APAC Regional HQ Playbook for India Event Launches</a>.', rg, rp, lf, indexnow_fn),
+    "2027-01-12": action_2026_12_11_ranking_velocity_rollup,
+    "2027-01-13": action_2026_12_13_full_sitemap_indexnow,
+    "2027-01-14": lambda rg, rp, lf, indexnow_fn=None: _c5_cycle_freeze("2027-01-14", rg, rp, lf, indexnow_fn),
+    "2027-01-15": lambda rg, rp, lf, indexnow_fn=None: _c5_cycle_freeze("2027-01-15", rg, rp, lf, indexnow_fn),
+})

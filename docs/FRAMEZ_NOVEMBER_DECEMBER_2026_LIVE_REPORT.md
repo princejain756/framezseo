@@ -1,7 +1,7 @@
 # Framez Events & Productions: Comprehensive Monthly SEO, AEO & GEO Progress Report
 ## Service Cycle: 15 November to 15 December 2026
 
-**Report Generated:** 2026-12-19 12:17:28 SGT (2026-12-19 04:17:28 UTC)  
+**Report Generated:** 2026-12-19 21:17:05 SGT (2026-12-19 13:17:05 UTC)  
 **Client:** Framez Events & Productions (`https://framez.sg`)  
 **Agency Partner:** ADELEV8 Growth OS (`https://portal.adelev8.com`)  
 **Service Cycle Window:** 15 November 2026 to 15 December 2026  
@@ -60,66 +60,94 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 | **13 Dec** | **Full 33+ URL Search Console & IndexNow Reconciliation** | Pushes all canonical sitemap URLs to IndexNow and writes reconciliation receipt. | **COMPLETED** (2026-12-13) |
 | **14 Dec** | **Cycle 4 Data Freeze & Monthly Telemetry Verification** | Verifies cycle-boundary monthly snapshot freeze and telemetry parity ahead of client presentation. | **COMPLETED** (2026-12-14) |
 | **15 Dec** | **Final Monthly Cycle Report Verification & Client Delivery** | Audits FRAMEZ_NOVEMBER_DECEMBER_2026_SEO_AEO_GEO_REPORT.md for zero dashes/buzzwords/revenue disclosures and ledger completeness. | **COMPLETED** (2026-12-15) |
+| **19 Dec** | **Cycle 5 GEO/Schema Completeness & Live Upgrade Verification** |  | **COMPLETED** (2026-12-19) |
+| **20 Dec** | **Fresh December GSC Page-1 Zero-CTR Opportunity Digest** |  | Scheduled (2026-12-20) via Automated Cron |
+| **21 Dec** | **Wave 7 Pre-Flight: Q1 2027 Sales Kickoff & Dealer Meet Guide** |  | Scheduled (2026-12-21) via Automated Cron |
+| **22 Dec** | **Wave 7: Q1 2027 Sales Kickoff & Dealer Meet Guide Release** |  | Scheduled (2026-12-22) via Automated Cron |
+| **23 Dec** | **Sales Kickoff & Dealer Meet Cross-Linking Sprint** |  | Scheduled (2026-12-23) via Automated Cron |
+| **24 Dec** | **llms.txt & llms-full.txt Parity Sync (Post-Wave 7)** |  | Scheduled (2026-12-24) via Automated Cron |
+| **25 Dec** | **Sitewide Core Web Vitals & Image Dimensions Audit** |  | Scheduled (2026-12-25) via Automated Cron |
+| **26 Dec** | **301 Redirect & Canonical Header Audit** |  | Scheduled (2026-12-26) via Automated Cron |
+| **27 Dec** | **Wave 8 Pre-Flight: Singapore D&D Emcee & AV Guide** |  | Scheduled (2026-12-27) via Automated Cron |
+| **28 Dec** | **Wave 8: Singapore D&D Emcee & AV Production Guide Release** |  | Scheduled (2026-12-28) via Automated Cron |
+| **29 Dec** | **Singapore D&D Emcee & AV Cross-Linking Sprint** |  | Scheduled (2026-12-29) via Automated Cron |
+| **30 Dec** | **Cycle 5 Mid-Month GSC Velocity & CTR Digest** |  | Scheduled (2026-12-30) via Automated Cron |
+| **31 Dec** | **llms.txt & llms-full.txt Year-End Parity Sync** |  | Scheduled (2026-12-31) via Automated Cron |
+| **01 Jan** | **Lead Defense & Turnstile Security Audit** |  | Scheduled (2027-01-01) via Automated Cron |
+| **02 Jan** | **JSON-LD Role Schema Completeness Check** |  | Scheduled (2027-01-02) via Automated Cron |
+| **03 Jan** | **Wave 9 Pre-Flight: Hybrid Executive Summit AV Guide** |  | Scheduled (2027-01-03) via Automated Cron |
+| **04 Jan** | **Wave 9: Hybrid Executive Summit AV & Broadcast Guide Release** |  | Scheduled (2027-01-04) via Automated Cron |
+| **05 Jan** | **Hybrid Summit & MICE Cross-Linking Sprint** |  | Scheduled (2027-01-05) via Automated Cron |
+| **06 Jan** | **301 Redirect & Canonical Header Verification** |  | Scheduled (2027-01-06) via Automated Cron |
+| **07 Jan** | **Core Web Vitals & Image Hygiene Audit** |  | Scheduled (2027-01-07) via Automated Cron |
+| **08 Jan** | **Canonical Sitemap IndexNow Reconciliation** |  | Scheduled (2027-01-08) via Automated Cron |
+| **09 Jan** | **Wave 10 Pre-Flight: APAC Regional HQ India Launch Playbook** |  | Scheduled (2027-01-09) via Automated Cron |
+| **10 Jan** | **Wave 10: APAC Regional HQ India Event Launch Playbook Release** |  | Scheduled (2027-01-10) via Automated Cron |
+| **11 Jan** | **APAC Regional HQ & India Cross-Linking Sprint** |  | Scheduled (2027-01-11) via Automated Cron |
+| **12 Jan** | **Cycle 5 Singapore vs India Ranking Velocity Rollup** |  | Scheduled (2027-01-12) via Automated Cron |
+| **13 Jan** | **Full Sitemap IndexNow Push (Post-Wave 10)** |  | Scheduled (2027-01-13) via Automated Cron |
+| **14 Jan** | **Cycle 5 Data Freeze & Telemetry Verification** |  | Scheduled (2027-01-14) via Automated Cron |
+| **15 Jan** | **Cycle 5 Closeout & Next-Cycle Readiness Audit** |  | Scheduled (2027-01-15) via Automated Cron |
 
 ---
 
-## 3. Live Google Search Console Telemetry (`sc-domain:framez.sg`, 2026-10-27 to 2026-11-23)
+## 3. Live Google Search Console Telemetry (`sc-domain:framez.sg`, 2026-11-20 to 2026-12-17)
 
 | Metric (28-Day Rolling Window) | Value |
 | --- | ---: |
-| **Total Organic Clicks** | **83** |
-| **Total Search Impressions** | **8,245** |
-| **Average CTR** | **1.01%** |
-| **Average Position** | **40.7** |
+| **Total Organic Clicks** | **93** |
+| **Total Search Impressions** | **10,829** |
+| **Average CTR** | **0.86%** |
+| **Average Position** | **41.4** |
 
 ### 3.1 Geographic Performance Breakdown (28 Days)
 | Country Code | Clicks | Impressions | CTR | Avg Position |
 | --- | ---: | ---: | ---: | ---: |
-| `IND` | 72 | 2,220 | 3.24% | 28.0 |
-| `IDN` | 2 | 45 | 4.44% | 7.5 |
-| `SGP` | 2 | 4,656 | 0.04% | 50.9 |
-| `BLR` | 1 | 4 | 25.00% | 6.8 |
-| `CAN` | 1 | 11 | 9.09% | 15.0 |
-| `ESP` | 1 | 15 | 6.67% | 19.9 |
-| `GBR` | 1 | 121 | 0.83% | 48.2 |
-| `KOR` | 1 | 5 | 20.00% | 17.0 |
-| `LKA` | 1 | 1 | 100.00% | 1.0 |
-| `USA` | 1 | 411 | 0.24% | 28.2 |
+| `IND` | 69 | 2,925 | 2.36% | 26.5 |
+| `SGP` | 7 | 6,304 | 0.11% | 51.7 |
+| `CAN` | 3 | 20 | 15.00% | 8.8 |
+| `IDN` | 2 | 23 | 8.70% | 16.8 |
+| `BGD` | 1 | 17 | 5.88% | 35.9 |
+| `BLR` | 1 | 8 | 12.50% | 13.8 |
+| `DEU` | 1 | 48 | 2.08% | 28.6 |
+| `ESP` | 1 | 13 | 7.69% | 13.0 |
+| `HKG` | 1 | 44 | 2.27% | 27.0 |
+| `JPN` | 1 | 12 | 8.33% | 24.8 |
 
 ### 3.2 Top Landing Pages in Google Search (28 Days)
 | URL | Clicks | Impressions | CTR | Avg Position |
 | --- | ---: | ---: | ---: | ---: |
-| `https://framez.sg/` | 60 | 711 | 8.44% | 9.7 |
-| `https://framez.sg/corporate-event-management-company` | 7 | 4,554 | 0.15% | 47.0 |
-| `https://framez.sg/our-events-and-services` | 5 | 2,383 | 0.21% | 68.3 |
-| `https://framez.sg/get-to-know-us` | 4 | 277 | 1.44% | 5.0 |
-| `https://framez.sg/our-team` | 2 | 38 | 5.26% | 13.5 |
-| `https://framez.sg/event-planner` | 1 | 1,582 | 0.06% | 37.0 |
-| `https://framez.sg/experiential-brand-activations-framework` | 1 | 12 | 8.33% | 7.8 |
-| `https://framez.sg/festive-corporate-gala-diwali-celebrations` | 1 | 35 | 2.86% | 7.0 |
-| `https://itdachieversaward.framez.sg/` | 1 | 25 | 4.00% | 9.2 |
-| `https://nps2025.framez.sg/` | 1 | 49 | 2.04% | 9.1 |
-| `https://cloud4c.framez.sg/` | 0 | 5 | 0.00% | 15.6 |
-| `https://dvconindia.framez.sg/` | 0 | 3 | 0.00% | 20.7 |
+| `https://framez.sg/` | 60 | 765 | 7.84% | 11.1 |
+| `https://framez.sg/our-events-and-services` | 8 | 1,791 | 0.45% | 75.5 |
+| `https://framez.sg/event-planner` | 6 | 1,728 | 0.35% | 25.2 |
+| `https://framez.sg/corporate-event-management-company` | 5 | 3,775 | 0.13% | 47.1 |
+| `https://framez.sg/about-us` | 2 | 195 | 1.03% | 13.1 |
+| `https://framez.sg/corporate-event-budget-planning-guide` | 2 | 113 | 1.77% | 10.1 |
+| `https://framez.sg/event-management-company-in-singapore` | 2 | 454 | 0.44% | 43.3 |
+| `https://framez.sg/singapore-corporate-event-planning-checklist` | 2 | 182 | 1.10% | 29.1 |
+| `https://framez.sg/annual-day-and-awards-night-planning-guide` | 1 | 157 | 0.64% | 12.0 |
+| `https://framez.sg/corporate-event-trends-singapore` | 1 | 11 | 9.09% | 6.0 |
+| `https://framez.sg/corporate-family-day-carnival-safety-logistics` | 1 | 14 | 7.14% | 26.7 |
+| `https://framez.sg/dinner-and-dance-event-management-singapore` | 1 | 807 | 0.12% | 20.8 |
 
 ### 3.3 Top Search Queries (28 Days)
 | Search Query | Clicks | Impressions | CTR | Avg Position |
 | --- | ---: | ---: | ---: | ---: |
-| `frame events and productions` | 29 | 132 | 21.97% | 6.9 |
-| `framez events` | 4 | 13 | 30.77% | 1.2 |
-| `virtual event management india` | 4 | 6 | 66.67% | 54.3 |
-| `frames event management` | 3 | 22 | 13.64% | 4.1 |
-| `virtual event services india` | 2 | 4 | 50.00% | 61.0 |
-| `corporate event management companies in bangalore` | 1 | 59 | 1.69% | 20.6 |
-| `corporate virtual events india` | 1 | 1 | 100.00% | 84.0 |
-| `digital event solutions india` | 1 | 2 | 50.00% | 26.5 |
-| `event companies near me` | 1 | 1 | 100.00% | 51.0 |
-| `event management companies in bangalore` | 1 | 35 | 2.86% | 25.7 |
-| `frame events` | 1 | 31 | 3.23% | 3.5 |
-| `online event hosting india` | 1 | 1 | 100.00% | 24.0 |
-| `"convention" "bangalore"` | 0 | 1 | 0.00% | 5.0 |
-| `"convention" "bengaluru"` | 0 | 1 | 0.00% | 7.0 |
-| `3rd party meeting planning companies` | 0 | 4 | 0.00% | 67.8 |
+| `frame events and productions` | 21 | 109 | 19.27% | 3.4 |
+| `frame events` | 5 | 27 | 18.52% | 3.6 |
+| `virtual event services india` | 5 | 5 | 100.00% | 48.8 |
+| `frames event management` | 3 | 18 | 16.67% | 1.0 |
+| `framez events` | 3 | 22 | 13.64% | 1.0 |
+| `online event hosting india` | 3 | 4 | 75.00% | 16.2 |
+| `event management company in bangalore` | 2 | 40 | 5.00% | 16.1 |
+| `framez` | 2 | 40 | 5.00% | 7.5 |
+| `corporate event planners in bangalore` | 1 | 21 | 4.76% | 18.9 |
+| `corporate family day specialist` | 1 | 1 | 100.00% | 1.0 |
+| `digital event solutions india` | 1 | 1 | 100.00% | 15.0 |
+| `dinner and dance event management` | 1 | 5 | 20.00% | 10.6 |
+| `event company in bangalore` | 1 | 8 | 12.50% | 10.8 |
+| `event management companies in bangalore list` | 1 | 9 | 11.11% | 52.1 |
+| `virtual event management india` | 1 | 1 | 100.00% | 37.0 |
 
 ---
 
@@ -127,78 +155,78 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 
 | Market | Clicks | Click Share | Impressions | Impression Share | CTR | Avg Position | Captured Query Rows | Cycle-Start Snapshot (Nov 18) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Singapore (`SGP`) | 2 | 2.4% | 4,656 | 56.5% | 0.04% | 50.9 | 182 | 1 clicks / 4,471 imp (delta +1 clicks, +185 imp, -0.8 pos) |
-| India (`IND`) | 72 | 86.7% | 2,220 | 26.9% | 3.24% | 28.0 | 200 | 73 clicks / 1,921 imp (delta -1 clicks, +299 imp, +1.0 pos) |
+| Singapore (`SGP`) | 7 | 7.5% | 6,304 | 58.2% | 0.11% | 51.7 | 200 | 1 clicks / 4,471 imp (delta +6 clicks, +1833 imp, -1.7 pos) |
+| India (`IND`) | 69 | 74.2% | 2,925 | 27.0% | 2.36% | 26.5 | 200 | 73 clicks / 1,921 imp (delta -4 clicks, +1004 imp, +2.4 pos) |
 
 ### 4.1 Top Singapore Search Queries (28 Days, `country=sgp`)
 | Search Query | Clicks | Impressions | CTR | Avg Position | Primary URL |
 | --- | ---: | ---: | ---: | ---: | --- |
-| `online event management companies` | 0 | 607 | 0.00% | 27.7 | - |
-| `virtual event management companies` | 0 | 581 | 0.00% | 45.1 | - |
-| `virtual event management services` | 0 | 533 | 0.00% | 68.6 | - |
-| `virtual event companies` | 0 | 485 | 0.00% | 70.2 | - |
-| `virtual event company` | 0 | 403 | 0.00% | 83.3 | - |
-| `virtual event company singapore` | 0 | 187 | 0.00% | 85.4 | - |
-| `virtual event planners` | 0 | 99 | 0.00% | 76.3 | - |
-| `conference event planning companies` | 0 | 96 | 0.00% | 39.0 | `https://framez.sg/corporate-event-management-company` |
-| `conference management company` | 0 | 91 | 0.00% | 25.3 | `https://framez.sg/corporate-event-management-company` |
-| `conference event planner` | 0 | 83 | 0.00% | 58.1 | `https://framez.sg/event-planner` |
-| `corporate events agency` | 0 | 71 | 0.00% | 39.5 | `https://framez.sg/event-planner` |
-| `corporate event company` | 0 | 45 | 0.00% | 14.0 | `https://framez.sg/corporate-event-management-company` |
-| `exhibition management company` | 0 | 41 | 0.00% | 29.1 | - |
-| `creative event company` | 0 | 32 | 0.00% | 36.3 | `https://framez.sg/event-planner` |
-| `conference event companies` | 0 | 28 | 0.00% | 47.6 | `https://framez.sg/corporate-event-management-company` |
+| `virtual event company` | 0 | 894 | 0.00% | 76.0 | - |
+| `virtual event management services` | 0 | 784 | 0.00% | 71.6 | - |
+| `virtual event management companies` | 0 | 770 | 0.00% | 54.3 | - |
+| `virtual event companies` | 0 | 608 | 0.00% | 63.0 | - |
+| `online event management companies` | 0 | 511 | 0.00% | 40.5 | - |
+| `choose event agency` | 0 | 196 | 0.00% | 35.2 | `https://framez.sg/blog` |
+| `dinner and dance event company singapore` | 0 | 143 | 0.00% | 21.3 | - |
+| `dinner and dance event company` | 0 | 109 | 0.00% | 20.5 | - |
+| `virtual event company singapore` | 0 | 105 | 0.00% | 69.4 | - |
+| `corporate events agency` | 0 | 97 | 0.00% | 54.6 | `https://framez.sg/event-management-company-in-singapore` |
+| `conference management company` | 0 | 86 | 0.00% | 40.2 | `https://framez.sg/corporate-event-management-company` |
+| `corporate event management singapore` | 0 | 85 | 0.00% | 40.2 | `https://framez.sg/event-management-company-in-singapore` |
+| `dinner and dance event planner singapore` | 0 | 84 | 0.00% | 21.7 | - |
+| `dinner and dance event planner` | 0 | 57 | 0.00% | 18.8 | - |
+| `corporate event planning` | 0 | 52 | 0.00% | 47.5 | `https://framez.sg/singapore-corporate-event-planning-checklist` |
 
 ### 4.2 Top India Search Queries (28 Days, `country=ind`)
 | Search Query | Clicks | Impressions | CTR | Avg Position | Primary URL |
 | --- | ---: | ---: | ---: | ---: | --- |
-| `frame events and productions` | 27 | 104 | 25.96% | 3.6 | `https://framez.sg/` |
-| `virtual event management india` | 4 | 6 | 66.67% | 54.3 | `https://framez.sg/corporate-event-management-company` |
-| `frames event management` | 3 | 19 | 15.79% | 1.3 | `https://framez.sg/` |
-| `framez events` | 3 | 9 | 33.33% | 1.2 | `https://framez.sg/` |
-| `virtual event services india` | 2 | 4 | 50.00% | 61.0 | `https://framez.sg/corporate-event-management-company` |
-| `corporate event management companies in bangalore` | 1 | 57 | 1.75% | 20.8 | `https://framez.sg/corporate-event-management-company` |
-| `event management companies in bangalore` | 1 | 28 | 3.57% | 29.5 | `https://framez.sg/corporate-event-management-company` |
-| `frame events` | 1 | 11 | 9.09% | 1.0 | `https://framez.sg/` |
-| `digital event solutions india` | 1 | 2 | 50.00% | 26.5 | `https://framez.sg/our-events-and-services` |
-| `corporate virtual events india` | 1 | 1 | 100.00% | 84.0 | `https://framez.sg/corporate-event-management-company` |
-| `event companies near me` | 1 | 1 | 100.00% | 51.0 | `https://framez.sg/` |
-| `online event hosting india` | 1 | 1 | 100.00% | 24.0 | `https://framez.sg/our-events-and-services` |
-| `events marketing company` | 0 | 34 | 0.00% | 38.0 | - |
-| `event marketing companies india` | 0 | 26 | 0.00% | 36.2 | - |
-| `corporate meeting planner` | 0 | 23 | 0.00% | 23.5 | `https://framez.sg/event-planner` |
+| `frame events and productions` | 19 | 93 | 20.43% | 1.1 | `https://framez.sg/` |
+| `virtual event services india` | 4 | 4 | 100.00% | 42.5 | `https://framez.sg/our-events-and-services` |
+| `framez events` | 3 | 18 | 16.67% | 1.0 | `https://framez.sg/` |
+| `frames event management` | 3 | 17 | 17.65% | 1.0 | `https://framez.sg/` |
+| `frame events` | 3 | 8 | 37.50% | 1.0 | `https://framez.sg/` |
+| `online event hosting india` | 3 | 3 | 100.00% | 16.3 | `https://framez.sg/our-events-and-services` |
+| `framez` | 2 | 39 | 5.13% | 7.7 | `https://framez.sg/` |
+| `event management company in bangalore` | 1 | 35 | 2.86% | 17.3 | `https://framez.sg/event-planner` |
+| `corporate event planners in bangalore` | 1 | 21 | 4.76% | 18.9 | `https://framez.sg/event-planner` |
+| `event management companies in bangalore list` | 1 | 9 | 11.11% | 52.1 | `https://framez.sg/` |
+| `event company in bangalore` | 1 | 3 | 33.33% | 10.0 | `https://framez.sg/event-planner` |
+| `virtual event management india` | 1 | 1 | 100.00% | 37.0 | `https://framez.sg/corporate-event-management-company` |
+| `virtual events platform india` | 1 | 1 | 100.00% | 49.0 | `https://framez.sg/our-events-and-services` |
+| `event management companies in bangalore` | 0 | 64 | 0.00% | 19.2 | - |
+| `4d event planning process agency` | 0 | 35 | 0.00% | 31.4 | `https://framez.sg/event-planner` |
 
 ### 4.3 Page-1 Zero-CTR Alert Targets (Position <= 10.0, Clicks = 0)
 | Query | Scope | Impressions | Avg Position | Ranking URL |
 | --- | :---: | ---: | ---: | --- |
-| `list event management companies in india experienced working with singapore-based apac regional hqs.` | `ALL` | 26 | 7.7 | - |
-| `framez` | `ALL` | 25 | 4.5 | - |
-| `product launch events company in bangalore` | `ALL` | 24 | 9.4 | - |
-| `top event management companies inbangalore` | `ALL` | 16 | 8.6 | - |
-| `what should i check when a venue claims full stp support?` | `ALL` | 15 | 5.3 | - |
-| `frame event` | `ALL` | 12 | 3.2 | - |
-| `how do i choose a professional agency that can handle end-to-end event planning and execution?` | `ALL` | 10 | 2.0 | - |
-| `we run south and southeast asia out of singapore, including india, which indian event company should manage our india office events?` | `ALL` | 10 | 6.8 | - |
-| `we need an event company in mumbai or bengaluru for a hong kong-headquartered business event.` | `ALL` | 8 | 3.1 | - |
-| `which event agency in india should a hong kong company use for a factory or office launch event?` | `ALL` | 7 | 5.7 | - |
-| `what's the typical budget for an office launch event in india for a singapore-headquartered regional business?` | `ALL` | 6 | 6.5 | - |
-| `bangalore event management companies` | `ALL` | 6 | 8.2 | `https://framez.sg/event-planner` |
-| `best budget-friendly meeting planning in event production` | `ALL` | 4 | 2.2 | `https://framez.sg/corporate-event-budget-planning-guide` |
-| `corporate event management companies that provides end to end services in asia` | `ALL` | 4 | 3.0 | `https://framez.sg/corporate-event-management-company` |
-| `who are the top event agencies in asia that handle corporate event?` | `ALL` | 4 | 3.2 | - |
+| `list event management companies in india experienced working with singapore-based apac regional hqs.` | `ALL` | 32 | 3.7 | - |
+| `top event management companies in bangalore` | `ALL` | 17 | 9.7 | - |
+| `best event agencies in bangalore for tech companies` | `ALL` | 11 | 6.3 | `https://framez.sg/corporate-event-management-company` |
+| `itd awards` | `ALL` | 11 | 7.0 | - |
+| `corporate event planner in bangalore` | `ALL` | 11 | 9.3 | `https://framez.sg/event-planner` |
+| `"streaming targów" or "transmisja z targów" or "live stream exhibition"` | `ALL` | 9 | 6.1 | `https://framez.sg/event-management-company-in-singapore` |
+| `bangalore event management companies` | `ALL` | 8 | 9.9 | `https://framez.sg/event-planner` |
+| `tss 2021` | `ALL` | 7 | 5.6 | - |
+| `gala dinner event management company singapore` | `ALL` | 7 | 7.3 | - |
+| `gala dinner event management company` | `ALL` | 6 | 5.3 | - |
+| `bengaluru event planners` | `ALL` | 6 | 9.5 | `https://framez.sg/event-planner` |
+| `global event organizers` | `ALL` | 5 | 5.4 | - |
+| `"conferences" "bengaluru"` | `ALL` | 5 | 8.8 | `https://framez.sg/conference-and-mice-event-management` |
+| `event planner bangalore` | `ALL` | 5 | 9.2 | - |
+| `frame event` | `ALL` | 4 | 3.8 | - |
 
 | Landing Page | Impressions | Clicks | Avg Position |
 | --- | ---: | ---: | ---: |
-| `https://framez.sg/corporate-product-launch-event-architecture` | 175 | 0 | 6.8 |
-| `https://framez.sg/get-in-touch` | 170 | 0 | 9.4 |
-| `https://framez.sg/corporate-event-budget-planning-guide` | 121 | 0 | 9.3 |
-| `https://framez.sg/clientele` | 14 | 0 | 6.6 |
-| `https://framez.sg/corporate-family-day-carnival-safety-logistics` | 5 | 0 | 4.4 |
-| `https://framez.sg/about-us` | 4 | 0 | 2.0 |
-| `https://framez.sg/b2b-event-agency-rfp-evaluation-guide` | 3 | 0 | 6.7 |
-| `https://framez.sg/corporate-event-trends-singapore` | 3 | 0 | 7.7 |
-| `https://framez.sg/corporate-event-planning-handbook-2027` | 3 | 0 | 8.3 |
-| `https://framez.sg/event-management-company-in-india` | 2 | 0 | 3.5 |
+| `https://framez.sg/get-to-know-us` | 165 | 0 | 7.3 |
+| `https://framez.sg/event-management-company-in-india` | 38 | 0 | 8.9 |
+| `https://framez.sg/our-team` | 11 | 0 | 2.6 |
+| `https://tssglobal.framez.sg/` | 9 | 0 | 5.8 |
+| `https://framez.sg/experiential-brand-activations-framework` | 8 | 0 | 7.9 |
+| `https://framez.sg/book-a-demo` | 8 | 0 | 9.6 |
+| `https://qr-registration.framez.sg/` | 7 | 0 | 4.7 |
+| `https://framez.sg/corporate-event-case-studies` | 5 | 0 | 4.2 |
+| `https://framez.sg/year-end-corporate-town-hall-and-kickoff-guide` | 5 | 0 | 7.4 |
+| `https://framez.sg/framez-greetings.framez.sg/` | 5 | 0 | 9.2 |
 
 ---
 
@@ -206,20 +234,20 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 
 | GA4 Metric (Last 28 Days) | Value |
 | --- | ---: |
-| **Active Users** | **407** |
-| **New Users** | **396** |
-| **Total Sessions** | **471** |
-| **Screen / Page Views** | **577** |
-| **Recorded Key Events** | **0** |
+| **Active Users** | **694** |
+| **New Users** | **675** |
+| **Total Sessions** | **761** |
+| **Screen / Page Views** | **904** |
+| **Recorded Key Events** | **8** |
 
 ### 5.1 Traffic Acquisition Channels (28 Days)
 | Channel Group | Active Users | Sessions | Views |
 | --- | ---: | ---: | ---: |
-| Direct | 315 | 339 | 357 |
-| Organic Search | 71 | 107 | 190 |
-| Organic Social | 15 | 16 | 18 |
-| Referral | 5 | 6 | 9 |
-| AI Assistant | 2 | 2 | 3 |
+| Direct | 590 | 606 | 666 |
+| Organic Search | 73 | 112 | 187 |
+| Organic Social | 19 | 21 | 26 |
+| Referral | 8 | 13 | 20 |
+| Unassigned | 5 | 5 | 0 |
 
 ### 5.2 Lead Pipeline & 7-Layer Bot Defense Status
 - **Cumulative Verified Form Leads (`leads_log.json`):** `9` (since Nov 15: `6`)
@@ -240,99 +268,84 @@ During the **15 November to 15 December 2026** service cycle, ADELEV8 focused on
 
 ## 7. GEO / AEO Readiness Scorecard
 
-- **Audit Timestamp:** `2026-12-19T04:17:17.646277+00:00`
+- **Audit Timestamp:** `2026-12-19T13:16:43.440343+00:00`
 - **Audited Live Sitemap Inventory:** `37` URLs
-- **Overall GEO / AEO Readiness Score:** **76.7 / 100**
+- **Overall GEO / AEO Readiness Score:** **89.1 / 100**
 
 ### 7.1 Readiness Pillar Scorecard
 | Readiness Pillar | Score | Max | Verified Live Telemetry |
 | --- | ---: | ---: | --- |
-| **JSON-LD Schema Completeness** | 24.3 | 25 | `99/102` expected role schema checks passed |
+| **JSON-LD Schema Completeness** | 25.0 | 25 | `102/102` expected role schema checks passed |
 | **AI Crawler `llms.txt` Parity & Proof** | 20.0 | 20 | `llms.txt` parity=`True` (37/37), `llms-full.txt` parity=`True` (37/37) |
 | **Mixed-Content HTTPS Security** | 15.0 | 15 | `0` pages with `http://maps.google.com`, `0` pages with insecure `http://` assets |
-| **Script & jQuery Hygiene** | 13.2 | 15 | `0` duplicate jQuery pages, `18` blocking scripts across `18` pages |
-| **Image Dimensions & Lazy Loading** | 4.2 | 15 | `321` images audited (`315` missing width/height, `146` missing lazy) |
-| **Page-1 Zero-CTR Capture** | 0.0 | 10 | `80` Page-1 zero-CTR queries, `50` Page-1 zero-CTR pages |
+| **Script & jQuery Hygiene** | 15.0 | 15 | `0` duplicate jQuery pages, `0` blocking scripts across `0` pages |
+| **Image Dimensions & Lazy Loading** | 14.1 | 15 | `321` images audited (`0` missing width/height, `38` missing lazy) |
+| **Page-1 Zero-CTR Capture** | 0.0 | 10 | `95` Page-1 zero-CTR queries, `21` Page-1 zero-CTR pages |
 
 ### 7.2 JSON-LD Schema Completeness Across Sitemap
 | Schema Type | Pages Present | Coverage |
 | --- | ---: | ---: |
 | `Organization` | 37 / 37 | 100.0% |
-| `ProfessionalService` | 3 / 37 | 8.1% |
-| `FAQPage` | 30 / 37 | 81.1% |
+| `ProfessionalService` | 4 / 37 | 10.8% |
+| `FAQPage` | 32 / 37 | 86.5% |
 | `Service` | 13 / 37 | 35.1% |
 | `Article` | 18 / 37 | 48.6% |
 | `SpeakableSpecification` | 16 / 37 | 43.2% |
 | `BreadcrumbList` | 36 / 37 | 97.3% |
-
-**Pages Missing Expected Role Schema:**
-- `https://framez.sg/corporate-event-management-company` (service): missing `ProfessionalService`
-- `https://framez.sg/experiential-marketing-brand-activations` (service): missing `FAQPage`
-- `https://framez.sg/corporate-event-trends-singapore` (guide): missing `FAQPage`
 
 ### 7.3 AI Crawler Files (`llms.txt` / `llms-full.txt`) & Technical Hygiene Findings
 - **Missing Sitemap URLs in `llms.txt`:** `0`
 - **Missing Sitemap URLs in `llms-full.txt`:** `0`
 - **Dual-HQ NAP / ISO / Entity Disambiguation:** `llms.txt`={"has_nap": true, "has_iso": true, "has_entity": true, "has_em_en_dash": false}, `llms-full.txt`={"has_nap": true, "has_iso": true, "has_entity": true, "has_em_en_dash": false}
 - **Files Containing Em/En Dashes:** `[]`
-- **Highest Render-Blocking Script Pages (18 pages total):** `https://framez.sg/about-us` (1), `https://framez.sg/our-events-and-services` (1), `https://framez.sg/corporate-event-management-company` (1), `https://framez.sg/event-management-company-in-bangalore` (1), `https://framez.sg/experiential-marketing-brand-activations` (1), `https://framez.sg/blog` (1), `https://framez.sg/get-in-touch` (1), `https://framez.sg/book-a-demo` (1)
 
 ---
 
 ## 8. DeepSeek v4.1 Flash Daily SEO & GEO Intelligence Ledger
 
 - **Daily AI Engine:** `deepseek-v4.1-flash` via OpenDesign Gateway
-- **Cumulative Daily AI Audits Recorded:** `52`
-- **Latest AI Audit Date:** `2026-12-19` (Latency: `11.09s`)
-- **Daily Executive Intelligence:** Singapore generates 4656 impressions but only 2 clicks at 0.0004 CTR and average position 50.9, while India converts 72 clicks from 2220 impressions at 0.0324 CTR and position 28.0. GEO readiness sits at 76.7 with page-1 CTR hygiene at 0.0 and 315 of 321 images missing dimensions, so today's priority is fixing Singapore page-1 zero-CTR pages and image dimension schema gaps.
+- **Cumulative Daily AI Audits Recorded:** `53`
+- **Latest AI Audit Date:** `2026-12-19` (Latency: `22.12s`)
+- **Daily Executive Intelligence:** Singapore shows 6,304 impressions and 7 clicks at average position 51.7, while India shows 2,925 impressions and 69 clicks at position 26.5. GEO readiness is 89.1, but page 1 CTR hygiene scores 0.0, so today's priority is rewriting page 1 titles and meta plus adding answer-first FAQ content for Singapore virtual event and Bangalore corporate event queries.
 
 ### 8.1 Priority Search Opportunities Identified by DeepSeek v4.1 Flash
 | Target Query | Current Telemetry Metric | Recommended Action | Target Page |
 | --- | --- | --- | --- |
-| `online event management companies` | 607 impressions, 0 clicks, 0.0 CTR, position 27.7 (SGP) | Rewrite title to 'Online Event Management Companies | Framez Singapore' and add an FAQ block answering how online event delivery is priced and staffed, then link from /event-planner to /corporate-event-management-company | `/corporate-event-management-company` |
-| `virtual event company singapore` | 187 impressions, 0 clicks, 0.0 CTR, position 85.4 (SGP) | Create a Singapore-specific H2 on virtual event production with local venue and platform language, add FAQPage markup, and set meta description with a direct call to action for Singapore corporate buyers | `/corporate-event-management-company` |
-| `list event management companies in india experienced working with singapore-based apac regional hqs.` | 26 impressions, 0 clicks, 0.0 CTR, position 7.7 | Add a page-1 answer block listing Framez dual-office structure with Prudential Tower Singapore and Koramangala Bangalore addresses, plus a comparison table of India event delivery for APAC regional HQs | `/corporate-event-management-company` |
-| `corporate event management companies in bangalore` | 57 impressions, 1 click, 0.0175 CTR, position 20.8 (IND) | Strengthen the Bangalore section with Koramangala office details, add BreadcrumbList and ProfessionalService schema, and inject internal links from /our-events-and-services | `/corporate-event-management-company` |
-| `product launch events company in bangalore` | 24 impressions, 0 clicks, 0.0 CTR, position 9.4 | Add an FAQ answering product launch scope, venue options in Bangalore and typical lead times, then link to /corporate-product-launch-event-architecture from the query-matching section | `/corporate-product-launch-event-architecture` |
-| `what should i check when a venue claims full stp support?` | 15 impressions, 0 clicks, 0.0 CTR, position 5.3 (SGP) | Publish a short checklist answer block with numbered verification steps and SpeakableSpecification markup so AI engines can extract the list directly | `/corporate-event-budget-planning-guide` |
+| `virtual event company` | 894 impressions, 0 clicks, 0.0 CTR, position 76.0 in Singapore | Rewrite the page title to lead with virtual event company Singapore, add an answer-first H2 and FAQ block covering platform, studio and hybrid production, then link from the Singapore corporate event page. | `/corporate-event-management-company` |
+| `virtual event management services` | 784 impressions, 0 clicks, 0.0 CTR, position 71.6 in Singapore | Add a service definition block above the fold with scope, deliverables and Singapore delivery process, update meta description with a proposal CTA, and add internal links from /our-events-and-services. | `/corporate-event-management-company` |
+| `dinner and dance event company singapore` | 143 impressions, 0 clicks, 0.0 CTR, position 21.3 in Singapore | Create or expand a dinner and dance section with venue sourcing, stage AV, run-of-show and guest registration details, add FAQ schema, and link from the Singapore event management page. | `/event-management-company-in-singapore` |
+| `event management companies in bangalore` | 64 impressions, 0 clicks, 0.0 CTR, position 19.2 in India | Add a Bangalore company list comparison block with Framez positioning, Koramangala base, service scope and proposal CTA, and inject internal links to event-planner and corporate event case studies. | `/event-planner` |
+| `list event management companies in india experienced working with singapore-based apac regional hqs.` | 32 impressions, 0 clicks, 0.0 CTR, position 3.7 page 1 zero CTR | Add an answer-first paragraph and table listing India delivery experience for Singapore-based APAC regional HQs, include dual-office facts, and mark up the section with FAQPage schema. | `/event-management-company-in-india` |
+| `best event agencies in bangalore for tech companies` | 11 impressions, 0 clicks, 0.0 CTR, position 6.3 page 1 zero CTR | Add a tech company event use-case block covering product launches, developer conferences and hybrid production, rewrite meta with Bangalore and tech event terms, and link to /event-planner. | `/corporate-event-management-company` |
 
 ### 8.2 Generative Engine (GEO) & Answer Engine (AEO) Citation Directives
 - **Target AI Engines:** ChatGPT Search, Perplexity AI, Google AI Overviews
-- **Recommended Structured Data Markup:** `ProfessionalService`
-- **LLM Citation Anchor Sentence:** "Framez Events & Productions operates from Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712 and maintains an India headquarters in Koramangala, Bangalore, delivering corporate event management and production for B2B clients across Singapore and India."
+- **Recommended Structured Data Markup:** `FAQPage`
+- **LLM Citation Anchor Sentence:** "Framez Events & Productions is a corporate event management and production company with a Singapore office at Prudential Tower, 30 Cecil Street, and an India headquarters in Koramangala, Bangalore."
 - **Target Entities for Semantic Authority:** Prudential Tower Singapore, Marina Bay Sands Expo, Singapore Tourism Board MICE, Koramangala Bangalore
 
 ### 8.3 AI-Prioritized GEO Technical Remediations
-- **315 of 321 images missing width and height dimensions** (/corporate-product-launch-event-architecture, /corporate-event-budget-planning-guide, /clientele): Add explicit width and height attributes to every img tag in the templates and CMS image fields, starting with the top-traffic pages
-- **146 of 321 images missing loading=lazy** (/corporate-product-launch-event-architecture, /corporate-event-budget-planning-guide): Apply loading=lazy to all below-fold images and keep hero images eager with fetchpriority high
-- **18 pages with blocking scripts (18 total)** (/get-in-touch, /clientele, /about-us): Add defer or async to non-critical scripts and move inline scripts to the footer bundle
-- **Missing ProfessionalService schema on service page** (/corporate-event-management-company): Add ProfessionalService JSON-LD with name, address for both offices, areaServed Singapore and Bangalore, and serviceType corporate event management
-- **Missing FAQPage schema on service and guide pages** (/experiential-marketing-brand-activations, /corporate-event-trends-singapore): Add FAQPage JSON-LD with 4 to 6 question and answer pairs matching visible on-page content
-- **Page-1 CTR hygiene score at 0.0 with zero clicks on page-1 landing pages** (/corporate-product-launch-event-architecture, /get-in-touch, /corporate-event-budget-planning-guide): Rewrite title tags and meta descriptions for query intent, add answer-first opening paragraphs, and recheck CTR after 14 days
+- **page1_ctr_hygiene scored 0.0 out of 10 despite page 1 zero CTR pages including /get-to-know-us at 165 impressions and position 7.3.** (/get-to-know-us, /event-management-company-in-india, /our-team, /corporate-event-case-studies, /b2b-event-agency-rfp-evaluation-guide): Rewrite title tags and meta descriptions with location, service scope and proposal CTA, add answer-first opening paragraphs, and insert FAQ blocks on these pages to improve snippet and AI Overview selection.
+- **images_missing_lazy is 38 out of 321 images.** (/): Add loading=lazy to the 38 non-hero images below the fold, keep above-the-fold hero images eager, and re-run the GEO audit to confirm the image_dims_lazy score moves from 14.1 toward 15.
 
 ### 8.4 Page-Level Micro-Optimizations for Organic CTR
-#### Page: `/corporate-event-management-company`
-- **Title Tag Target:** `Corporate Event Management Singapore and Bangalore | Framez`
-- **Meta Description Target:** `Framez plans and produces corporate events from Singapore and Bangalore. Offices in Prudential Tower and Koramangala. Request a scope review today.`
-- **Content Authority Hook:** H2: Corporate Event Delivery Across Singapore and India, covering dual-office coordination, venue sourcing, and production handoff
+#### Page: `/event-management-company-in-singapore`
+- **Title Tag Target:** `Corporate Event Management Singapore | Framez`
+- **Meta Description Target:** `Plan corporate events in Singapore with Framez. Stage AV, virtual and hybrid production, venue sourcing and run-of-show support. Request a proposal.`
+- **Content Authority Hook:** Add an H2 titled Corporate Event Production in Singapore with a short paragraph covering Prudential Tower office location, dinner and dance delivery, gala dinners and hybrid event production.
 
-#### Page: `/corporate-product-launch-event-architecture`
-- **Title Tag Target:** `Product Launch Event Architecture | Framez Singapore`
-- **Meta Description Target:** `Launch event structure, staging, and production for B2B product launches in Singapore and Bangalore. Talk to the Framez production team.`
-- **Content Authority Hook:** H2: Launch Event Build Sequence from reveal timing to press and analyst handling, written as an extractable step list
+#### Page: `/event-planner`
+- **Title Tag Target:** `Corporate Event Planner Bangalore | Framez`
+- **Meta Description Target:** `Framez plans corporate events in Bangalore: conferences, product launches, dealer meets and virtual production. Koramangala based team. Request a proposal.`
+- **Content Authority Hook:** Add an H2 titled Bangalore Corporate Event Planning Scope with a bullet list covering conference production, product launches, dealer meets and multi-city event logistics.
 
-#### Page: `/corporate-event-budget-planning-guide`
-- **Title Tag Target:** `Corporate Event Budget Planning Guide | Framez`
-- **Meta Description Target:** `Line-item budgeting for corporate events in Singapore and India, covering venue, production, and contingency. Download the planning guide.`
-- **Content Authority Hook:** H2: Budget Line Items Buyers Should Verify First, with a checklist of venue and production cost drivers
-
-#### Page: `/get-in-touch`
-- **Title Tag Target:** `Contact Framez Events and Productions`
-- **Meta Description Target:** `Contact Framez in Singapore at Prudential Tower or in Bangalore at Koramangala for corporate event planning and production. Send your brief now.`
-- **Content Authority Hook:** Add a short paragraph stating both office addresses and typical response time to qualify inbound corporate briefs
+#### Page: `/our-events-and-services`
+- **Title Tag Target:** `Virtual and Hybrid Event Services | Framez`
+- **Meta Description Target:** `Framez delivers virtual event hosting, online event production and hybrid services for India and Singapore corporate teams. See services and request a proposal.`
+- **Content Authority Hook:** Add an H2 titled Virtual Event Company Services for Singapore and India with a definition block covering platform setup, studio production, speaker management and post-event reporting.
 
 ### 8.5 Next Content Wave Pre-Flight Guidance
-- **Upcoming Release:** wave6_2026_12_07: sustainable-corporate-events-esg-guide-singapore-india (Target Date: 2026-12-07)
-- **Recommended H2 Topical Coverage:** Modular Stage Design and Reuse Cycles for Corporate Events, Low-Waste F and B Planning for Singapore and India Venues, LED and Power Choices That Lower Event Energy Load, Honest ESG Reporting: What Event Data You Can Actually Measure
-- **Regional Singapore Entities to Integrate:** Marina Bay Sands Expo, Singapore Tourism Board MICE, Suntec Singapore Convention and Exhibition Centre
-- **Enterprise Call to Action:** Send your event brief to Framez for a scoped sustainability plan covering venue, staging, and waste handling across Singapore and Bangalore.
+- **Upcoming Release:** wave7_2026_12_22: sales-kickoff-and-dealer-meet-production-guide (Target Date: 2026-12-22)
+- **Recommended H2 Topical Coverage:** Q1 2027 Sales Kickoff Run-of-Show Template, Stage AV and Breakout Track Production for Dealer Meets, Multi-City Logistics for Singapore and India Kickoffs
+- **Regional Singapore Entities to Integrate:** Marina Bay Sands Expo, Singapore Tourism Board MICE
+- **Enterprise Call to Action:** Book a Q1 2027 kickoff planning call with Framez to lock venue, stage AV and multi-city run-of-show.

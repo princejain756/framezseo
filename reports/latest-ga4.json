@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-11-25T04:16:25.012111+00:00",
+  "generated_at": "2026-12-19T13:15:51.928357+00:00",
   "property_id": "547082278",
   "totals_28d": {
     "metricHeaders": [
@@ -29,19 +29,19 @@
       {
         "metricValues": [
           {
-            "value": "407"
+            "value": "694"
           },
           {
-            "value": "396"
+            "value": "675"
           },
           {
-            "value": "471"
+            "value": "761"
           },
           {
-            "value": "577"
+            "value": "904"
           },
           {
-            "value": "0"
+            "value": "8"
           }
         ]
       }
@@ -82,13 +82,13 @@
         ],
         "metricValues": [
           {
-            "value": "315"
+            "value": "590"
           },
           {
-            "value": "339"
+            "value": "606"
           },
           {
-            "value": "357"
+            "value": "666"
           }
         ]
       },
@@ -100,13 +100,13 @@
         ],
         "metricValues": [
           {
-            "value": "71"
+            "value": "73"
           },
           {
-            "value": "107"
+            "value": "112"
           },
           {
-            "value": "190"
+            "value": "187"
           }
         ]
       },
@@ -118,13 +118,13 @@
         ],
         "metricValues": [
           {
-            "value": "15"
+            "value": "19"
           },
           {
-            "value": "16"
+            "value": "21"
           },
           {
-            "value": "18"
+            "value": "26"
           }
         ]
       },
@@ -136,13 +136,31 @@
         ],
         "metricValues": [
           {
+            "value": "8"
+          },
+          {
+            "value": "13"
+          },
+          {
+            "value": "20"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Unassigned"
+          }
+        ],
+        "metricValues": [
+          {
             "value": "5"
           },
           {
-            "value": "6"
+            "value": "5"
           },
           {
-            "value": "9"
+            "value": "0"
           }
         ]
       },
@@ -154,18 +172,18 @@
         ],
         "metricValues": [
           {
-            "value": "2"
-          },
-          {
-            "value": "2"
+            "value": "3"
           },
           {
             "value": "3"
+          },
+          {
+            "value": "5"
           }
         ]
       }
     ],
-    "rowCount": 5,
+    "rowCount": 6,
     "metadata": {
       "currencyCode": "INR",
       "timeZone": "Asia/Calcutta"
@@ -193,7 +211,7 @@
         ],
         "metricValues": [
           {
-            "value": "577"
+            "value": "904"
           }
         ]
       },
@@ -205,7 +223,7 @@
         ],
         "metricValues": [
           {
-            "value": "472"
+            "value": "756"
           }
         ]
       },
@@ -217,7 +235,7 @@
         ],
         "metricValues": [
           {
-            "value": "396"
+            "value": "675"
           }
         ]
       },
@@ -229,7 +247,7 @@
         ],
         "metricValues": [
           {
-            "value": "254"
+            "value": "374"
           }
         ]
       },
@@ -241,7 +259,7 @@
         ],
         "metricValues": [
           {
-            "value": "215"
+            "value": "275"
           }
         ]
       },
@@ -253,14 +271,26 @@
         ],
         "metricValues": [
           {
-            "value": "10"
+            "value": "45"
           }
         ]
       },
       {
         "dimensionValues": [
           {
-            "value": "click"
+            "value": "form_start"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "form_submit"
           }
         ],
         "metricValues": [
@@ -277,12 +307,48 @@
         ],
         "metricValues": [
           {
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "click"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "email_click"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "whatsapp_click"
+          }
+        ],
+        "metricValues": [
+          {
             "value": "1"
           }
         ]
       }
     ],
-    "rowCount": 8,
+    "rowCount": 12,
     "metadata": {
       "currencyCode": "INR",
       "timeZone": "Asia/Calcutta"

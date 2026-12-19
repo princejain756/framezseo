@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-19T13:14:17.142399+00:00",
+  "date_sgt": "2026-12-19",
+  "readiness_score": 76.7,
+  "schema_checks_passed": 99,
+  "schema_checks_total": 102,
+  "missing_schema_pages": [
+    {
+      "url": "https://framez.sg/corporate-event-management-company",
+      "role": "service",
+      "missing": [
+        "ProfessionalService"
+      ]
+    },
+    {
+      "url": "https://framez.sg/experiential-marketing-brand-activations",
+      "role": "service",
+      "missing": [
+        "FAQPage"
+      ]
+    },
+    {
+      "url": "https://framez.sg/corporate-event-trends-singapore",
+      "role": "guide",
+      "missing": [
+        "FAQPage"
+      ]
+    }
+  ],
+  "llms_parity": {
+    "sitemap_url_count": 37,
+    "llms_txt_urls": 37,
+    "llms_full_txt_urls": 37,
+    "missing_in_llms_txt": [],
+    "missing_in_llms_full_txt": [],
+    "extra_in_llms_txt": [],
+    "extra_in_llms_full_txt": [],
+    "llms_txt_parity_ok": true,
+    "llms_full_txt_parity_ok": true,
+    "llms_txt_proof": {
+      "has_nap": true,
+      "has_iso": true,
+      "has_entity": true,
+      "has_em_en_dash": false
+    },
+    "llms_full_txt_proof": {
+      "has_nap": true,
+      "has_iso": true,
+      "has_entity": true,
+      "has_em_en_dash": false
+    },
+    "em_en_dash_files": []
+  }
+}
