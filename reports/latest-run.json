@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:32:45.876233+00:00",
+  "generated_at": "2026-12-19T04:17:28.755916+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "status": "skipped",
@@ -41,7 +41,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-18T19:31:30.661234+00:00",
+    "generated_at": "2026-12-19T04:16:31.251178+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -65,10 +65,10 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 28.85,
-  "deepseek_summary": "India delivers 72 clicks on 2,220 impressions while Singapore delivers 2 clicks on 4,656 impressions and zero clicks on top virtual event queries. GEO readiness is 76.7 with image dimensions and page-1 CTR hygiene as the weakest items; today prioritize Singapore title and FAQ capture for online and virtual event management queries.",
+  "deepseek_latency": 11.09,
+  "deepseek_summary": "Singapore generates 4656 impressions but only 2 clicks at 0.0004 CTR and average position 50.9, while India converts 72 clicks from 2220 impressions at 0.0324 CTR and position 28.0. GEO readiness sits at 76.7 with page-1 CTR hygiene at 0.0 and 315 of 321 images missing dimensions, so today's priority is fixing Singapore page-1 zero-CTR pages and image dimension schema gaps.",
   "leads": {
     "verified_total": 9,
-    "spam_blocked_total": 404
+    "spam_blocked_total": 405
   }
 }
