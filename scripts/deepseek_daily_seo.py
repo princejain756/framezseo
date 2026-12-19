@@ -43,8 +43,12 @@ REPORT_DIR = JOB_DIR / "reports"
 ROOT_ENV_PATH = pathlib.Path("/root/websites/seogeoopt/.env")
 OPENDESIGN_KEY_FILE = pathlib.Path("/root/.commandcode/opendesign-api-key.secret")
 
-DEFAULT_BASE_URL = "https://amr-link.open-design.ai/v1/chat/completions"
-DEFAULT_MODEL = "deepseek-v4.1-flash"
+DEFAULT_COMMANDCODE_URL = "https://api.commandcode.ai/provider/v1/chat/completions"
+DEFAULT_COMMANDCODE_MODEL = "deepseek/deepseek-v4.1-flash"
+DEFAULT_OPENDESIGN_URL = "https://amr-link.open-design.ai/v1/chat/completions"
+DEFAULT_OPENDESIGN_MODEL = "deepseek-v4.1-flash"
+DEFAULT_BASE_URL = DEFAULT_COMMANDCODE_URL
+DEFAULT_MODEL = DEFAULT_COMMANDCODE_MODEL
 
 
 def read_env_file(path):
@@ -62,10 +66,7 @@ def read_env_file(path):
 
 
 def get_api_credentials():
-    env_vars = {}
-    if ROOT_ENV_PATH.exists():
-        env_vars = read_env_file(ROOT_ENV_PATH)
-
+    env_vars = read_env_file(ROOT_ENV_PATH) if ROOT_ENV_PATH.exists() else {}
     secret_key = None
     if OPENDESIGN_KEY_FILE.exists():
         try:
@@ -73,35 +74,17 @@ def get_api_credentials():
         except Exception:
             pass
 
-    api_key = (
-        os.environ.get("OPENDESIGN_API_KEY")
-        or secret_key
-        or env_vars.get("OPENDESIGN_API_KEY")
-        or os.environ.get("COMMANDCODE_API_KEY")
-        or env_vars.get("COMMANDCODE_API_KEY")
-        or ""
-    )
-    base_url = (
-        os.environ.get("OPENDESIGN_BASE_URL")
-        or env_vars.get("OPENDESIGN_BASE_URL")
-        or DEFAULT_BASE_URL
-    )
-    if not base_url or "open-design.ai" not in base_url:
-        base_url = DEFAULT_BASE_URL
-    model = (
-        os.environ.get("DEEPSEEK_MODEL")
-        or env_vars.get("DEEPSEEK_MODEL")
-        or DEFAULT_MODEL
-    )
-    for prefix in ("opendesign/", "deepseek/"):
-        if str(model).startswith(prefix):
-            model = str(model)[len(prefix):]
-    # Strict guard: ensure it strictly uses normal deepseek-v4.1-flash and never an eco variant
-    if "eco" in str(model).lower() or str(model) != DEFAULT_MODEL:
-        model = DEFAULT_MODEL
+    cc_key = os.environ.get("COMMANDCODE_API_KEY") or env_vars.get("COMMANDCODE_API_KEY") or ""
+    cc_url = os.environ.get("COMMANDCODE_BASE_URL") or env_vars.get("COMMANDCODE_BASE_URL") or DEFAULT_COMMANDCODE_URL
+    od_key = os.environ.get("OPENDESIGN_API_KEY") or secret_key or env_vars.get("OPENDESIGN_API_KEY") or ""
+    od_url = os.environ.get("OPENDESIGN_BASE_URL") or env_vars.get("OPENDESIGN_BASE_URL") or DEFAULT_OPENDESIGN_URL
 
-    return api_key, base_url, model
-
+    # Primary: CommandCode deepseek/deepseek-v4.1-flash (must keep deepseek/ prefix!)
+    if cc_key:
+        return cc_key, cc_url, DEFAULT_COMMANDCODE_MODEL
+    if od_key:
+        return od_key, od_url, DEFAULT_OPENDESIGN_MODEL
+    return "", cc_url, DEFAULT_COMMANDCODE_MODEL
 
 def load_json_file(path, default=None):
     if default is None:
@@ -554,17 +537,59 @@ def active_cycle_ledger_path(rep_dir, date_sgt=None):
 
 
 def get_fallback_providers(primary_api_key, primary_base_url, primary_model):
-    providers = [
-        {"name": "opendesign", "url": primary_base_url, "key": primary_api_key, "model": primary_model}
-    ]
     env_vars = read_env_file(ROOT_ENV_PATH) if ROOT_ENV_PATH.exists() else {}
+    secret_key = None
+    if OPENDESIGN_KEY_FILE.exists():
+        try:
+            secret_key = OPENDESIGN_KEY_FILE.read_text(encoding="utf-8").strip()
+        except Exception:
+            pass
+
+    providers = []
+    cc_key = os.environ.get("COMMANDCODE_API_KEY") or env_vars.get("COMMANDCODE_API_KEY") or ""
+    cc_url = os.environ.get("COMMANDCODE_BASE_URL") or env_vars.get("COMMANDCODE_BASE_URL") or DEFAULT_COMMANDCODE_URL
+    if cc_key:
+        providers.append({
+            "name": "commandcode",
+            "url": cc_url,
+            "key": cc_key,
+            "model": DEFAULT_COMMANDCODE_MODEL,
+            "user_agent": "command-code/1.0",
+        })
+
+    od_key = os.environ.get("OPENDESIGN_API_KEY") or secret_key or env_vars.get("OPENDESIGN_API_KEY") or ""
+    od_url = os.environ.get("OPENDESIGN_BASE_URL") or env_vars.get("OPENDESIGN_BASE_URL") or DEFAULT_OPENDESIGN_URL
+    if od_key:
+        providers.append({
+            "name": "opendesign",
+            "url": od_url,
+            "key": od_key,
+            "model": DEFAULT_OPENDESIGN_MODEL,
+            "user_agent": "BlankTruthServer/1.2 (framez-seo; https://framez.sg)",
+        })
+
     gw_url = os.environ.get("AI_GATEWAY_URL") or env_vars.get("AI_GATEWAY_URL") or ""
     gw_key = os.environ.get("AI_GATEWAY_API_KEY") or env_vars.get("AI_GATEWAY_API_KEY") or ""
     if gw_url and gw_key:
         endpoint = gw_url.rstrip("/")
         if not endpoint.endswith("/chat/completions"):
             endpoint = endpoint + ("/chat/completions" if endpoint.endswith("/v1") else "/v1/chat/completions")
-        providers.append({"name": "ai_gateway", "url": endpoint, "key": gw_key, "model": os.environ.get("AI_GATEWAY_MODEL") or "auto"})
+        providers.append({
+            "name": "ai_gateway",
+            "url": endpoint,
+            "key": gw_key,
+            "model": os.environ.get("AI_GATEWAY_MODEL") or "auto",
+            "user_agent": "BlankTruthServer/1.2 (framez-seo; https://framez.sg)",
+        })
+
+    if not providers and primary_api_key:
+        providers.append({
+            "name": "primary",
+            "url": primary_base_url,
+            "key": primary_api_key,
+            "model": primary_model,
+            "user_agent": "command-code/1.0",
+        })
     return providers
 
 
@@ -573,8 +598,8 @@ def call_deepseek_v41_flash(system_prompt, user_prompt, api_key, base_url, model
     backoffs = [3, 8]
     errors = []
 
-    for prov in providers:
-        max_attempts = 3 if prov["name"] == "opendesign" else 2
+    for idx, prov in enumerate(providers):
+        max_attempts = 3 if idx == 0 else 2
         payload = {
             "model": prov["model"],
             "messages": [
@@ -593,13 +618,13 @@ def call_deepseek_v41_flash(system_prompt, user_prompt, api_key, base_url, model
                 headers={
                     "Authorization": f"Bearer {prov['key']}",
                     "Content-Type": "application/json",
-                    "User-Agent": "BlankTruthServer/1.2 (framez-seo; https://framez.sg)"
+                    "User-Agent": prov.get("user_agent", "command-code/1.0")
                 },
                 data=json.dumps(payload).encode("utf-8")
             )
             t0 = time.time()
             try:
-                with urllib.request.urlopen(req, timeout=90) as resp:
+                with urllib.request.urlopen(req, timeout=150) as resp:
                     raw_body = resp.read().decode("utf-8")
                     latency = round(time.time() - t0, 2)
                     parsed = json.loads(raw_body)
@@ -626,7 +651,6 @@ def call_deepseek_v41_flash(system_prompt, user_prompt, api_key, base_url, model
                     pass
                 err = f"{prov['name']} attempt {attempt}/{max_attempts} HTTP {he.code}: {body_snip}"
                 errors.append(err)
-                # Retry on 429 or 5xx; break to fallback on permanent 4xx
                 if he.code not in (408, 429, 500, 502, 503, 504):
                     break
             except Exception as ex:
@@ -638,7 +662,6 @@ def call_deepseek_v41_flash(system_prompt, user_prompt, api_key, base_url, model
                 time.sleep(wait_s)
 
     raise RuntimeError("All DeepSeek providers failed: " + " | ".join(errors))
-
 
 def clean_json_response(raw_text):
     cleaned = raw_text.strip()
@@ -668,7 +691,7 @@ def generate_markdown_summary(insights):
     lines = [
         "# DeepSeek v4.1 Flash Daily SEO & GEO Intelligence Summary",
         f"**Date:** {insights.get('analysis_date', today_sgt_str())} (Singapore Time)  ",
-        f"**Model:** `{DEFAULT_MODEL}` via OpenDesign Gateway (Normal)  ",
+        f"**Provider / Model:** `{(insights.get('meta') or {}).get('provider', 'commandcode')}` / `{(insights.get('meta') or {}).get('model', DEFAULT_MODEL)}`  ",
         f"**Generated:** {now_iso_utc()}  ",
         "",
         "## Executive Summary",
@@ -724,7 +747,7 @@ def run_daily_deepseek_task(base_dir=None):
     print(f"[{now_iso_utc()}] Starting DeepSeek v4.1 Flash daily SEO intelligence task...")
     api_key, base_url, model = get_api_credentials()
     if not api_key:
-        err_msg = "Missing OpenDesign API key (checked env OPENDESIGN_API_KEY and /root/.commandcode/opendesign-api-key.secret)"
+        err_msg = "Missing DeepSeek API key (checked COMMANDCODE_API_KEY and OPENDESIGN_API_KEY)"
         print(f"[{now_iso_utc()}] DeepSeek v4.1 Flash error: {err_msg}")
         return {"status": "error", "error": err_msg, "timestamp": now_iso_utc()}
 
@@ -770,7 +793,8 @@ def run_daily_deepseek_task(base_dir=None):
             "event": "deepseek_v41_flash_daily_intelligence",
             "timestamp": now_iso_utc(),
             "date_sgt": insights.get("analysis_date"),
-            "model": model,
+            "provider": call_res.get("provider", "commandcode"),
+            "model": used_model,
             "latency_seconds": latency,
             "executive_summary": insights.get("executive_summary"),
             "top_keyword_count": len(insights.get("top_keyword_opportunities", [])),

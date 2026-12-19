@@ -1669,6 +1669,10 @@ def maybe_refresh_cycle_report():
             try:
                 subprocess.run([sys.executable, str(gen)], check=True, timeout=60)
                 log("report: refreshed FRAMEZ_NOVEMBER_DECEMBER_2026_SEO_AEO_GEO_REPORT.md")
+                pdf_script = pathlib.Path("/root/websites/seogeoopt/DocMaker/render_monthly_report_pdf.js")
+                if pdf_script.exists():
+                    subprocess.run(["node", str(pdf_script)], check=True, timeout=90)
+                    log("report: refreshed branded A4 PDF report")
                 return
             except Exception as e:
                 log(f"report: warning ({e})")

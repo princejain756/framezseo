@@ -382,12 +382,85 @@ def _build_geo_scorecard_section(geo_audit):
     return lines
 
 
+
+def _build_linkedin_section(li):
+    if not li or not (li.get("windows") or {}).get("nov14_dec14_2026"):
+        return [
+            "---",
+            "",
+            "## 9. Verified B2B LinkedIn Page Telemetry (`Frame Events & Productions`)",
+            "",
+            "LinkedIn export sync is scheduled via `/macmini` (`com.prince.framez-linkedin`). No `.xls` export has landed yet for this cycle.",
+            "",
+        ]
+    w = li["windows"]["nov14_dec14_2026"]
+    c = w.get("content") or {}
+    v = w.get("visitors") or {}
+    f = w.get("followers") or {}
+    avail = w.get("data_range_available") or {}
+    days_cnt = c.get("days_count", 0)
+    repost_val = c.get("reposts_total", 0)
+    repost_note = f"{repost_val} (net)" if repost_val < 0 else str(repost_val)
+    coverage_note = (
+        f"Full cycle window covered ({days_cnt} days: {w.get('start')} to {w.get('end')})."
+        if days_cnt >= 30
+        else f"Official LinkedIn export covers {days_cnt} days ({avail.get('content_min')} to {min(w.get('end',''), avail.get('content_max') or '')}); pre-{avail.get('content_min')} days omitted rather than estimated."
+    )
+    lines = [
+        "---",
+        "",
+        "## 9. Verified B2B LinkedIn Page Telemetry (`Frame Events & Productions`, ID `31036893`)",
+        "",
+        "Pulled automatically via `mac-mini` `ego-browser` from LinkedIn Page Admin Analytics (official `.xls` exports parsed by `xlrd` on VPS `sp`).",
+        "",
+        f"- **Reporting Window:** `{w.get('start')}` to `{w.get('end')}` ({coverage_note})",
+        f"- **Total Page Followers:** **{li.get('followers_total', 'N/A')}**",
+        "",
+        "| LinkedIn Metric | Cycle Window Value | Notes |",
+        "| --- | ---: | --- |",
+        f"| **Organic Impressions** | **{c.get('impressions_organic', 0):,}** | Sponsored: {c.get('impressions_sponsored', 0):,} |",
+        f"| **Total Impressions** | **{c.get('impressions_total', 0):,}** | Official LinkedIn export |",
+        f"| **Direct Content Clicks** | **{c.get('clicks_total', 0):,}** | Organic CTR: **{w.get('ctr_pct', 0):.2f}%** |",
+        f"| **Reactions (Likes)** | **{c.get('reactions_total', 0):,}** | Page post affirmations |",
+        f"| **Comments** | **{c.get('comments_total', 0):,}** | Organic dialogue |",
+        f"| **Reposts** | **{repost_note}** | Net change inside window |",
+        f"| **Weighted Engagement Rate** | **{w.get('engagement_rate_pct', 0):.2f}%** | `(clicks + reactions + comments + reposts) / impressions` |",
+        f"| **Page Views** | **{v.get('page_views_total', 0):,}** | Total LinkedIn page views |",
+        f"| **Unique Visitors** | **{v.get('unique_visitors_total', 0):,}** | Distinct professional visitors |",
+        f"| **New Followers Gained** | **{f.get('followers_total_new', 0):,}** | Organic: {f.get('followers_organic', 0):,}, Sponsored: {f.get('followers_sponsored', 0):,} |",
+        "",
+    ]
+    posts = li.get("top_posts_nov14_dec14") or li.get("top_posts_all") or []
+    if posts:
+        lines.extend([
+            "### 9.1 Top LinkedIn Posts in Window",
+            "| Created Date | Post Summary | Type | Impressions | Clicks | Reactions | Comments | Eng. Rate |",
+            "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |",
+        ])
+        for pst in posts[:5]:
+            title_clean = sanitize_text(pst.get("title", "")).replace("|", "/")[:95]
+            er_raw = pst.get("engagement_rate", 0)
+            er_disp = f"{er_raw * 100:.2f}%" if 0 < er_raw <= 1 else f"{er_raw:.2f}%"
+            lines.append(
+                f"| {pst.get('created_date') or 'N/A'} | {title_clean} | {pst.get('post_type') or 'Organic'} | "
+                f"{pst.get('impressions', 0):,} | {pst.get('clicks', 0):,} | {pst.get('reactions', 0):,} | "
+                f"{pst.get('comments', 0):,} | {er_disp} |"
+            )
+        lines.append("")
+    return lines
+
+
 def build_report(doc_path=None, local_doc=None):
     audit = load_json(REPORT_DIR / "latest-audit.json", {})
     geo_audit = load_json(REPORT_DIR / "latest-geo-audit.json", {})
     gsc = load_json(REPORT_DIR / "latest-gsc.json", {})
     ga4 = load_json(REPORT_DIR / "latest-ga4.json", {})
     leads = load_json(REPORT_DIR / "latest-leads.json", {})
+    linkedin = load_json(REPORT_DIR / "latest-linkedin.json", {})
+    deepseek_hdr = load_json(REPORT_DIR / "latest-deepseek-insights.json", {})
+    ds_meta = deepseek_hdr.get("meta") or {}
+    ds_provider = ds_meta.get("provider", "commandcode")
+    ds_model = ds_meta.get("model", "deepseek/deepseek-v4.1-flash")
     state = load_json(JOB / "state.json", {})
     ledger = load_ledger()
 
@@ -420,15 +493,15 @@ def build_report(doc_path=None, local_doc=None):
 
     lines = [
         "# Framez Events & Productions: Comprehensive Monthly SEO, AEO & GEO Progress Report",
-        "## Service Cycle: 15 November to 15 December 2026",
+        "## Service Cycle: 14 November to 14 December 2026",
         "",
         f"**Report Generated:** {now_sgt} ({now_utc})  ",
         "**Client:** Framez Events & Productions (`https://framez.sg`)  ",
         "**Agency Partner:** ADELEV8 Growth OS (`https://portal.adelev8.com`)  ",
-        "**Service Cycle Window:** 15 November 2026 to 15 December 2026  ",
+        "**Service Cycle Window:** 14 November 2026 to 14 December 2026  ",
         "**Verified Retainer Status:** PAID (Monthly Retainer Cycle Active)  ",
         "**Audit & Cron Engine:** Daily Automated Run (`/etc/cron.d/framez-seo`, 04:15 UTC & 19:30 UTC)  ",
-        "**AI Intelligence Engine:** DeepSeek v4.1 Flash (`deepseek-v4.1-flash` via OpenDesign Gateway)  ",
+        f"**AI Intelligence Engine:** DeepSeek v4.1 Flash (`{ds_model}` via `{ds_provider}` with OpenDesign fallback)  ",
         "",
         "---",
         "",
@@ -614,7 +687,7 @@ def build_report(doc_path=None, local_doc=None):
         "",
         "## 8. DeepSeek v4.1 Flash Daily SEO & GEO Intelligence Ledger",
         "",
-        "- **Daily AI Engine:** `deepseek-v4.1-flash` via OpenDesign Gateway",
+        f"- **Daily AI Engine:** `{ds_model}` via `{ds_provider}` (fallback: OpenDesign `deepseek-v4.1-flash`)",
         f"- **Cumulative Daily AI Audits Recorded:** `{len(deepseek_ledger)}`",
         f"- **Latest AI Audit Date:** `{deepseek_latest.get('analysis_date', 'N/A')}` (Latency: `{(deepseek_latest.get('meta') or {}).get('latency_seconds', 'N/A')}s`)",
         f"- **Daily Executive Intelligence:** {deepseek_latest.get('executive_summary', 'N/A')}",
@@ -675,6 +748,8 @@ def build_report(doc_path=None, local_doc=None):
             f"- **Enterprise Call to Action:** {upcoming.get('commercial_call_to_action', 'N/A')}",
             "",
         ])
+
+    lines.extend(_build_linkedin_section(linkedin))
 
     report_text = sanitize_text("\n".join(lines))
     target_doc = pathlib.Path(doc_path) if doc_path else DOC_PATH
