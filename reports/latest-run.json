@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-19T13:17:05.605064+00:00",
+  "generated_at": "2026-12-19T19:33:50.022998+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
-    "date_sgt": "2026-12-19",
-    "action_id": "c5_geo_schema_baseline_verify",
-    "title": "Cycle 5 GEO/Schema Completeness & Live Upgrade Verification",
-    "kind": "geo_audit",
-    "target_file": "reports/latest-geo-audit.json",
-    "target_url": "https://framez.sg/",
+    "date_sgt": "2026-12-20",
+    "action_id": "c5_dec_ctr_page1_digest",
+    "title": "Fresh December GSC Page-1 Zero-CTR Opportunity Digest",
+    "kind": "gsc_audit",
+    "target_file": "reports/latest-gsc.json",
+    "target_url": null,
     "status": "ok",
-    "message": "Verified GEO score 76.7 (99/102 schema checks).",
-    "timestamp": "2026-12-19T13:14:17.142882+00:00",
-    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/geo-schema-verify-2026-12-19.json"
+    "message": "CTR digest saved for 2026-11-20 to 2026-12-17 (21 page-1 zero-CTR URLs).",
+    "timestamp": "2026-12-19T19:30:02.187005+00:00",
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/ctr-digest-2026-12-20.json"
   },
   "audit": {
     "urls": 37,
     "issues": 0,
     "broken": 0,
-    "changed": 37,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -49,7 +49,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-19T13:15:45.776839+00:00",
+    "generated_at": "2026-12-19T19:31:30.780177+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -64,24 +64,19 @@
     "urls": 37,
     "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
-    "submitted": 37,
-    "status": 200,
-    "ok": true
+    "submitted": 0,
+    "status": null
   },
   "gsc": "ok",
   "ga4": "ok",
   "deepseek": "ok",
-  "deepseek_latency": 22.12,
-  "deepseek_summary": "Singapore shows 6,304 impressions and 7 clicks at average position 51.7, while India shows 2,925 impressions and 69 clicks at position 26.5. GEO readiness is 89.1, but page 1 CTR hygiene scores 0.0, so today's priority is rewriting page 1 titles and meta plus adding answer-first FAQ content for Singapore virtual event and Bangalore corporate event queries.",
+  "deepseek_latency": 85.97,
+  "deepseek_summary": "Singapore shows 6,304 impressions and 7 clicks at 0.0011 CTR and average position 51.7, while India shows 2,925 impressions and 69 clicks at 0.0236 CTR and position 26.5. GEO readiness is 89.1 with page-1 CTR hygiene at 0.0 and 38 images missing lazy loading, so today's priority is Singapore page-1 CTR repair and virtual event query capture.",
   "leads": {
     "verified_total": 9,
     "spam_blocked_total": 405
-  },
-  "git_sync": {
-    "status": "pushed",
-    "commit": "SEO daily automated sync: 2026-12-19 (ok)"
   }
 }
