@@ -17,9 +17,9 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 - **Expanded Live Search Inventory:** **37 verified canonical pages** (up from 26 at the end of October), with **0 broken links** and **37/37** pages tracked in Google Analytics 4.
 - **GEO & AEO Readiness Score:** **89.1 / 100**, with **100%** structured data compliance (`102/102` role checks), **0** render-blocking scripts, **0** images missing explicit dimensions, and full 37-page AI search directory alignment.
 - **Google Search Console (`2026-11-21 to 2026-12-18`):** **94 clicks** and **10,571 impressions** across search (Singapore up to **7 clicks / 6,304 impressions**; India at **69 clicks / 2,925 impressions** with average position improved to **26.5**).
-- **Website Traffic & Inquiries (GA4, 28 Days):** **711** active users, **777** sessions, **921** page views, **45** inquiry CTA clicks, and **8** tracked form lead events (plus **3** active users arriving from AI Assistants).
+- **Website Traffic & Inquiries (GA4, 28 Days):** **725** active users, **792** sessions, **940** page views, **46** inquiry CTA clicks, and **8** tracked form lead events (plus **3** active users arriving from AI Assistants).
 - **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **4,646** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
-- **Lead Pipeline & Security:** **6** verified corporate form inquiries received this cycle (**9** cumulative), with **406** spam bot submissions blocked.
+- **Lead Pipeline & Security:** **6** verified corporate form inquiries received this cycle (**9** cumulative), with **408** spam bot submissions blocked.
 
 ---
 
@@ -163,28 +163,28 @@ These queries already rank on page 1 (position 10 or better) and represent immed
 
 | GA4 Metric (Last 28 Days) | Value |
 | --- | ---: |
-| **Active Users** | **711** |
-| **New Users** | **692** |
-| **Total Sessions** | **777** |
-| **Page Views** | **921** |
+| **Active Users** | **725** |
+| **New Users** | **705** |
+| **Total Sessions** | **792** |
+| **Page Views** | **940** |
 | **Tracked Key Events (Lead Submissions)** | **8** |
-| **Inquiry CTA Clicks** | **45** |
+| **Inquiry CTA Clicks** | **46** |
 | **WhatsApp Clicks** | **1** |
 | **Email Clicks** | **1** |
 
 ### 5.1 Traffic Acquisition Channels (28 Days)
 | Channel Group | Active Users | Sessions | Page Views |
 | --- | ---: | ---: | ---: |
-| Direct | 607 | 622 | 682 |
-| Organic Search | 74 | 113 | 189 |
+| Direct | 620 | 636 | 699 |
+| Organic Search | 74 | 114 | 191 |
 | Organic Social | 18 | 20 | 25 |
 | Referral | 8 | 13 | 20 |
-| Unassigned | 7 | 7 | 0 |
+| Unassigned | 6 | 6 | 0 |
 | AI Assistant | 3 | 3 | 5 |
 
 ### 5.2 Inquiry Pipeline & 7-Layer Spam Protection
 - **Verified Corporate Form Inquiries:** **6** during this cycle (**9** cumulative).
-- **Automated Spam Submissions Blocked:** **159** during this cycle (**406** cumulative).
+- **Automated Spam Submissions Blocked:** **161** during this cycle (**408** cumulative).
 
 ---
 

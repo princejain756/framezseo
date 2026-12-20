@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-20T04:16:35.221879+00:00",
+  "generated_at": "2026-12-20T19:31:37.136930+00:00",
   "property_id": "547082278",
   "totals_28d": {
     "metricHeaders": [
@@ -29,16 +29,16 @@
       {
         "metricValues": [
           {
-            "value": "711"
+            "value": "725"
           },
           {
-            "value": "692"
+            "value": "705"
           },
           {
-            "value": "777"
+            "value": "792"
           },
           {
-            "value": "921"
+            "value": "940"
           },
           {
             "value": "8"
@@ -82,13 +82,13 @@
         ],
         "metricValues": [
           {
-            "value": "607"
+            "value": "620"
           },
           {
-            "value": "622"
+            "value": "636"
           },
           {
-            "value": "682"
+            "value": "699"
           }
         ]
       },
@@ -103,10 +103,10 @@
             "value": "74"
           },
           {
-            "value": "113"
+            "value": "114"
           },
           {
-            "value": "189"
+            "value": "191"
           }
         ]
       },
@@ -154,10 +154,10 @@
         ],
         "metricValues": [
           {
-            "value": "7"
+            "value": "6"
           },
           {
-            "value": "7"
+            "value": "6"
           },
           {
             "value": "0"
@@ -211,7 +211,7 @@
         ],
         "metricValues": [
           {
-            "value": "921"
+            "value": "940"
           }
         ]
       },
@@ -223,7 +223,7 @@
         ],
         "metricValues": [
           {
-            "value": "772"
+            "value": "786"
           }
         ]
       },
@@ -235,7 +235,7 @@
         ],
         "metricValues": [
           {
-            "value": "692"
+            "value": "705"
           }
         ]
       },
@@ -247,7 +247,7 @@
         ],
         "metricValues": [
           {
-            "value": "383"
+            "value": "399"
           }
         ]
       },
@@ -259,7 +259,7 @@
         ],
         "metricValues": [
           {
-            "value": "280"
+            "value": "290"
           }
         ]
       },
@@ -271,7 +271,7 @@
         ],
         "metricValues": [
           {
-            "value": "45"
+            "value": "46"
           }
         ]
       },
