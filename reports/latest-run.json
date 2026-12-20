@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:33:50.022998+00:00",
+  "generated_at": "2026-12-20T04:18:36.377644+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": null,
     "status": "ok",
     "message": "CTR digest saved for 2026-11-20 to 2026-12-17 (21 page-1 zero-CTR URLs).",
-    "timestamp": "2026-12-19T19:30:02.187005+00:00",
+    "timestamp": "2026-12-20T04:15:01.435061+00:00",
     "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/ctr-digest-2026-12-20.json"
   },
   "audit": {
@@ -42,14 +42,14 @@
     "images_total": 321,
     "images_missing_dimensions": 0,
     "images_missing_lazy": 38,
-    "page1_zero_ctr_query_alerts": 95,
+    "page1_zero_ctr_query_alerts": 96,
     "page1_zero_ctr_page_alerts": 21,
-    "page1_zero_ctr_sgp_alerts": 29,
-    "page1_zero_ctr_ind_alerts": 46
+    "page1_zero_ctr_sgp_alerts": 33,
+    "page1_zero_ctr_ind_alerts": 45
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-19T19:31:30.780177+00:00",
+    "generated_at": "2026-12-20T04:16:30.446930+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -73,10 +73,10 @@
   "gsc": "ok",
   "ga4": "ok",
   "deepseek": "ok",
-  "deepseek_latency": 85.97,
-  "deepseek_summary": "Singapore shows 6,304 impressions and 7 clicks at 0.0011 CTR and average position 51.7, while India shows 2,925 impressions and 69 clicks at 0.0236 CTR and position 26.5. GEO readiness is 89.1 with page-1 CTR hygiene at 0.0 and 38 images missing lazy loading, so today's priority is Singapore page-1 CTR repair and virtual event query capture.",
+  "deepseek_latency": 73.29,
+  "deepseek_summary": "Singapore shows 6,130 impressions and 7 clicks at 0.0011 CTR and position 51.2, while India shows 2,871 impressions and 70 clicks at 0.0244 CTR and position 26.2. GEO readiness is 89.1 with page 1 CTR hygiene at 0.0 and 38 images missing lazy loading, so today's priority is CTR remediation on Singapore virtual event and dinner and dance queries plus Bangalore event management queries.",
   "leads": {
     "verified_total": 9,
-    "spam_blocked_total": 405
+    "spam_blocked_total": 406
   }
 }
