@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:33:30.128625+00:00",
+  "generated_at": "2026-12-21T04:18:35.241886+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": null,
     "status": "ok",
     "message": "Preflight ready for wave7_2026_12_22.",
-    "timestamp": "2026-12-20T19:30:02.010503+00:00",
+    "timestamp": "2026-12-21T04:15:01.832832+00:00",
     "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/preflight-wave7_2026_12_22.json"
   },
   "audit": {
@@ -42,14 +42,14 @@
     "images_total": 321,
     "images_missing_dimensions": 0,
     "images_missing_lazy": 38,
-    "page1_zero_ctr_query_alerts": 96,
-    "page1_zero_ctr_page_alerts": 21,
+    "page1_zero_ctr_query_alerts": 103,
+    "page1_zero_ctr_page_alerts": 19,
     "page1_zero_ctr_sgp_alerts": 33,
-    "page1_zero_ctr_ind_alerts": 45
+    "page1_zero_ctr_ind_alerts": 44
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-20T19:31:30.395993+00:00",
+    "generated_at": "2026-12-21T04:16:31.288226+00:00",
     "total_urls": 37,
     "core_urls": 20,
     "guide_urls": 17,
@@ -73,8 +73,8 @@
   "gsc": "ok",
   "ga4": "ok",
   "deepseek": "ok",
-  "deepseek_latency": 64.69,
-  "deepseek_summary": "Singapore carries 6130 impressions but only 7 clicks at 0.11 CTR and average position 51.2, while India converts 2871 impressions into 70 clicks at 2.44 CTR and position 26.2, so the gap is Singapore relevance and page-1 click capture. GEO readiness is 89.1 with page-1 CTR hygiene at 0 of 10 and 38 of 321 images missing lazy loading, making zero-CTR page-1 pages and the Singapore virtual and dinner-and-dance clusters today's priority.",
+  "deepseek_latency": 68.24,
+  "deepseek_summary": "Singapore has 5,985 impressions and 7 clicks at 0.0012 CTR and position 50.5, while India has 2,802 impressions and 70 clicks at 0.025 CTR and position 25.8. GEO readiness is 89.1, with page 1 CTR hygiene at 0 and 38 images missing lazy loading, so today's priority is Singapore virtual event and dinner and dance query capture plus page 1 zero CTR remediation.",
   "leads": {
     "verified_total": 9,
     "spam_blocked_total": 408
