@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T04:16:28.625048+00:00",
+  "generated_at": "2026-12-21T19:31:48.354914+00:00",
   "site": "https://framez.sg",
-  "sitemap_urls": 37,
-  "audited": 37,
+  "sitemap_urls": 38,
+  "audited": 38,
   "broken": [],
   "pages_with_issues": 0,
   "issue_counts": {},
@@ -10,7 +10,10 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/blog",
+    "https://framez.sg/sales-kickoff-and-dealer-meet-production-guide"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -291,9 +294,9 @@
     {
       "url": "https://framez.sg/blog",
       "status": 200,
-      "sha256": "19b0671ee55e03e3b25731229d6935d15f69540e3159b10bad8064e47ca00d11",
-      "content_length": 66126,
-      "sitemap_lastmod": "2026-12-19",
+      "sha256": "c830a1fdf1aa7b45da64e2383d418b5d50930b5215ea5e5d94ad3a7770ae5d6a",
+      "content_length": 66951,
+      "sitemap_lastmod": "2026-12-21",
       "issues": [],
       "title": "Corporate Event Planning Guides & Insights | Framez",
       "title_len": 51,
@@ -302,11 +305,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 954,
-      "images": 24,
+      "word_count": 982,
+      "images": 25,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 61,
+      "internal_links": 62,
       "jsonld_types": [
         "CollectionPage",
         "BreadcrumbList",
@@ -1023,6 +1026,34 @@
       "h1_count": 1,
       "has_ga4": true,
       "word_count": 832,
+      "images": 4,
+      "images_missing_alt": 0,
+      "images_duplicate_alt": 0,
+      "internal_links": 44,
+      "jsonld_types": [
+        "WebPage",
+        "BreadcrumbList",
+        "Article",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "url": "https://framez.sg/sales-kickoff-and-dealer-meet-production-guide",
+      "status": 200,
+      "sha256": "a05532e8e5ff466a8956d0815e5b452c77c16668818858f439428b2486c970c1",
+      "content_length": 43880,
+      "sitemap_lastmod": "2026-12-21",
+      "issues": [],
+      "title": "Sales Kickoff & Dealer Meet Production Guide | Framez",
+      "title_len": 53,
+      "description_len": 133,
+      "canonical": "https://framez.sg/sales-kickoff-and-dealer-meet-production-guide",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1_count": 1,
+      "has_ga4": true,
+      "word_count": 600,
       "images": 4,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,

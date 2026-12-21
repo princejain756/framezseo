@@ -14,12 +14,12 @@
 During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on turning Framez's technical foundation into commercial search visibility across **Singapore** and **Bangalore**, unifying analytics across every commercial page, launching six new high-intent landing pages and buyer guides, and raising live search and AI-readiness quality.
 
 ### Headline Results
-- **Expanded Live Search Inventory:** **37 verified canonical pages** (up from 26 at the end of October), with **0 broken links** and **37/37** pages tracked in Google Analytics 4.
+- **Expanded Live Search Inventory:** **38 verified canonical pages** (up from 26 at the end of October), with **0 broken links** and **38/38** pages tracked in Google Analytics 4.
 - **GEO & AEO Readiness Score:** **89.1 / 100**, with **100%** structured data compliance (`102/102` role checks), **0** render-blocking scripts, **0** images missing explicit dimensions, and full 37-page AI search directory alignment.
 - **Google Search Console (`2026-11-22 to 2026-12-19`):** **93 clicks** and **10,330 impressions** across search (Singapore up to **7 clicks / 6,304 impressions**; India at **69 clicks / 2,925 impressions** with average position improved to **26.5**).
-- **Website Traffic & Inquiries (GA4, 28 Days):** **725** active users, **792** sessions, **940** page views, **46** inquiry CTA clicks, and **8** tracked form lead events (plus **3** active users arriving from AI Assistants).
+- **Website Traffic & Inquiries (GA4, 28 Days):** **720** active users, **783** sessions, **924** page views, **45** inquiry CTA clicks, and **8** tracked form lead events (plus **3** active users arriving from AI Assistants).
 - **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **4,652** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
-- **Lead Pipeline & Security:** **6** verified corporate form inquiries received this cycle (**9** cumulative), with **408** spam bot submissions blocked.
+- **Lead Pipeline & Security:** **6** verified corporate form inquiries received this cycle (**9** cumulative), with **430** spam bot submissions blocked.
 
 ---
 
@@ -163,58 +163,58 @@ These queries already rank on page 1 (position 10 or better) and represent immed
 
 | GA4 Metric (Last 28 Days) | Value |
 | --- | ---: |
-| **Active Users** | **725** |
-| **New Users** | **705** |
-| **Total Sessions** | **792** |
-| **Page Views** | **940** |
+| **Active Users** | **720** |
+| **New Users** | **700** |
+| **Total Sessions** | **783** |
+| **Page Views** | **924** |
 | **Tracked Key Events (Lead Submissions)** | **8** |
-| **Inquiry CTA Clicks** | **46** |
+| **Inquiry CTA Clicks** | **45** |
 | **WhatsApp Clicks** | **1** |
 | **Email Clicks** | **1** |
 
 ### 5.1 Traffic Acquisition Channels (28 Days)
 | Channel Group | Active Users | Sessions | Page Views |
 | --- | ---: | ---: | ---: |
-| Direct | 620 | 636 | 699 |
-| Organic Search | 74 | 114 | 191 |
-| Organic Social | 18 | 20 | 25 |
-| Referral | 8 | 13 | 20 |
-| Unassigned | 6 | 6 | 0 |
-| AI Assistant | 3 | 3 | 5 |
+| Direct | 618 | 634 | 698 |
+| Organic Search | 72 | 109 | 178 |
+| Organic Social | 17 | 18 | 24 |
+| Referral | 9 | 14 | 21 |
+| Unassigned | 7 | 7 | 0 |
+| AI Assistant | 2 | 2 | 3 |
 
 ### 5.2 Inquiry Pipeline & 7-Layer Spam Protection
 - **Verified Corporate Form Inquiries:** **6** during this cycle (**9** cumulative).
-- **Automated Spam Submissions Blocked:** **161** during this cycle (**408** cumulative).
+- **Automated Spam Submissions Blocked:** **183** during this cycle (**430** cumulative).
 
 ---
 
 ## 6. Technical Health & GEO / AEO Readiness Scorecard
 
-Overall live website readiness score: **89.1 / 100** across **37** verified canonical pages (**0** broken links, **37/37** pages tracked in GA4).
+Overall live website readiness score: **89.1 / 100** across **38** verified canonical pages (**0** broken links, **38/38** pages tracked in GA4).
 
 | Readiness Pillar | Score | Max | Verified Outcome |
 | --- | ---: | ---: | --- |
-| **Structured Data (Schema)** | **25.0** | 25.0 | `102/102` expected page-role schema checks passing |
-| **AI Search Directory Parity** | **20.0** | 20.0 | Complete (37/37 live URLs aligned in `llms.txt` and `llms-full.txt`) |
+| **Structured Data (Schema)** | **25.0** | 25.0 | `105/105` expected page-role schema checks passing |
+| **AI Search Directory Parity** | **20.0** | 20.0 | Complete (38/38 live URLs aligned in `llms.txt` and `llms-full.txt`) |
 | **HTTPS & Mixed-Content Security** | **15.0** | 15.0 | `0` insecure assets or legacy map embeds across all pages |
 | **Script & Rendering Speed** | **15.0** | 15.0 | `0` render-blocking scripts, `0` duplicate library loads |
-| **Image Sizing & Lazy Loading** | **14.1** | 15.0 | `0` images missing dimensions, `38` above-the-fold logos loaded eagerly |
+| **Image Sizing & Lazy Loading** | **14.1** | 15.0 | `1` images missing dimensions, `39` above-the-fold logos loaded eagerly |
 | **Page-1 Zero-CTR Capture** | **0.0** | 10.0 | Primary focus for the upcoming cycle (titles, snippets & FAQ conversion) |
 
 ### 6.1 Structured Data Coverage Across Live Pages
 | Schema Type | Pages Covered | Coverage |
 | --- | ---: | ---: |
-| `Organization` | 37 / 37 | 100.0% |
-| `BreadcrumbList` | 36 / 37 | 97.3% |
-| `FAQPage` | 32 / 37 | 86.5% |
-| `Article` | 18 / 37 | 48.6% |
-| `SpeakableSpecification` | 16 / 37 | 43.2% |
-| `Service` | 13 / 37 | 35.1% |
-| `ProfessionalService` | 4 / 37 | 10.8% |
+| `Organization` | 38 / 38 | 100.0% |
+| `BreadcrumbList` | 37 / 38 | 97.4% |
+| `FAQPage` | 33 / 38 | 86.8% |
+| `Article` | 19 / 38 | 50.0% |
+| `SpeakableSpecification` | 17 / 38 | 44.7% |
+| `Service` | 13 / 38 | 34.2% |
+| `ProfessionalService` | 4 / 38 | 10.5% |
 
 ### 6.2 Entity & Brand Disambiguation Verification
-- **Dual-HQ & Credentials Verified:** Office details for Prudential Tower (Singapore) and Koramangala (Bengaluru), ISO 9001/27001 credentials, and consistent brand entity alignment are verified across all 37 live pages.
-- **Crawl Health:** 37 live URLs audited with 0 broken links and 0 critical technical issues.
+- **Dual-HQ & Credentials Verified:** Office details for Prudential Tower (Singapore) and Koramangala (Bengaluru), ISO 9001/27001 credentials, and consistent brand entity alignment are verified across all 38 live pages.
+- **Crawl Health:** 38 live URLs audited with 0 broken links and 0 critical technical issues.
 
 ---
 

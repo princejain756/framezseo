@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T04:17:26.971150+00:00",
+  "generated_at": "2026-12-21T19:32:48.129176+00:00",
   "site": "https://framez.sg",
-  "sitemap_urls": 37,
-  "audited_urls": 37,
+  "sitemap_urls": 38,
+  "audited_urls": 38,
   "readiness_score": 89.1,
   "readiness_breakdown": {
     "schema_completeness_max25": 25.0,
@@ -14,22 +14,22 @@
   },
   "schema_summary": {
     "counts": {
-      "Organization": 37,
+      "Organization": 38,
       "ProfessionalService": 4,
-      "FAQPage": 32,
+      "FAQPage": 33,
       "Service": 13,
-      "Article": 18,
-      "SpeakableSpecification": 16,
-      "BreadcrumbList": 36
+      "Article": 19,
+      "SpeakableSpecification": 17,
+      "BreadcrumbList": 37
     },
-    "checks_passed": 102,
-    "checks_total": 102,
+    "checks_passed": 105,
+    "checks_total": 105,
     "missing_schema_pages": []
   },
   "llms_parity": {
-    "sitemap_url_count": 37,
-    "llms_txt_urls": 37,
-    "llms_full_txt_urls": 37,
+    "sitemap_url_count": 38,
+    "llms_txt_urls": 38,
+    "llms_full_txt_urls": 38,
     "missing_in_llms_txt": [],
     "missing_in_llms_full_txt": [],
     "extra_in_llms_txt": [],
@@ -57,10 +57,16 @@
     "pages_with_blocking_scripts": 0,
     "total_blocking_scripts": 0,
     "blocking_scripts_pages": [],
-    "images_total": 321,
-    "images_missing_dimensions": 0,
-    "images_missing_lazy": 38,
-    "pages_missing_image_dimensions": [],
+    "images_total": 326,
+    "images_missing_dimensions": 1,
+    "images_missing_lazy": 39,
+    "pages_missing_image_dimensions": [
+      {
+        "url": "https://framez.sg/blog",
+        "missing": 1,
+        "total": 25
+      }
+    ],
     "pages_missing_image_lazy": [
       {
         "url": "https://framez.sg/",
@@ -115,7 +121,7 @@
       {
         "url": "https://framez.sg/blog",
         "missing": 1,
-        "total": 24
+        "total": 25
       },
       {
         "url": "https://framez.sg/get-in-touch",
@@ -244,6 +250,11 @@
       },
       {
         "url": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+        "missing": 1,
+        "total": 4
+      },
+      {
+        "url": "https://framez.sg/sales-kickoff-and-dealer-meet-production-guide",
         "missing": 1,
         "total": 4
       }
@@ -2367,8 +2378,8 @@
       "duplicate_jquery": false,
       "blocking_script_count": 0,
       "blocking_scripts": [],
-      "images_total": 24,
-      "images_missing_dimensions": 0,
+      "images_total": 25,
+      "images_missing_dimensions": 1,
       "images_missing_lazy": 1,
       "page1_zero_ctr": null
     },
@@ -3203,6 +3214,37 @@
     },
     {
       "url": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+      "status": 200,
+      "role": "guide",
+      "jsonld_types": [
+        "Article",
+        "BreadcrumbList",
+        "FAQPage",
+        "Organization",
+        "WebPage",
+        "WebSite"
+      ],
+      "jsonld_invalid": 0,
+      "has_organization": true,
+      "has_professional_service": false,
+      "has_faq_page": true,
+      "has_service": false,
+      "has_article": true,
+      "has_speakable": true,
+      "missing_expected_schema": [],
+      "mixed_content_maps_google": [],
+      "mixed_content_assets": [],
+      "jquery_scripts": [],
+      "duplicate_jquery": false,
+      "blocking_script_count": 0,
+      "blocking_scripts": [],
+      "images_total": 4,
+      "images_missing_dimensions": 0,
+      "images_missing_lazy": 1,
+      "page1_zero_ctr": null
+    },
+    {
+      "url": "https://framez.sg/sales-kickoff-and-dealer-meet-production-guide",
       "status": 200,
       "role": "guide",
       "jsonld_types": [
