@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:16:30.510180+00:00",
+  "generated_at": "2026-12-22T19:31:33.891302+00:00",
   "site": "https://framez.sg",
   "sitemap_urls": 38,
   "audited": 38,
@@ -10,7 +10,9 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/corporate-event-management-company"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -94,9 +96,9 @@
     {
       "url": "https://framez.sg/corporate-event-management-company",
       "status": 200,
-      "sha256": "0407db03fffeb879b5f0b5290908f37935eb6992fc683b9a5567222c0da97d65",
-      "content_length": 65624,
-      "sitemap_lastmod": "2026-12-19",
+      "sha256": "d07dd518ab3720ca6d9aa980d5f2ba9ada4268a602c65aa094ccff7b7b5def04",
+      "content_length": 66200,
+      "sitemap_lastmod": "2026-12-22",
       "issues": [],
       "title": "Corporate Event Management Singapore & Bangalore | Framez",
       "title_len": 57,
@@ -105,11 +107,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 1194,
+      "word_count": 1228,
       "images": 10,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 48,
+      "internal_links": 49,
       "jsonld_types": [
         "WebPage",
         "Service",

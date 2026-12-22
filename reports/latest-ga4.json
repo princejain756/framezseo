@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-22T04:16:37.737427+00:00",
+  "generated_at": "2026-12-22T19:31:42.376777+00:00",
   "property_id": "547082278",
   "totals_28d": {
     "metricHeaders": [
@@ -29,19 +29,19 @@
       {
         "metricValues": [
           {
-            "value": "722"
+            "value": "749"
           },
           {
-            "value": "702"
+            "value": "730"
           },
           {
-            "value": "785"
+            "value": "814"
           },
           {
-            "value": "926"
+            "value": "960"
           },
           {
-            "value": "8"
+            "value": "10"
           }
         ]
       }
@@ -82,13 +82,13 @@
         ],
         "metricValues": [
           {
-            "value": "620"
+            "value": "650"
           },
           {
-            "value": "636"
+            "value": "666"
           },
           {
-            "value": "700"
+            "value": "736"
           }
         ]
       },
@@ -100,13 +100,13 @@
         ],
         "metricValues": [
           {
-            "value": "72"
+            "value": "70"
           },
           {
-            "value": "109"
+            "value": "107"
           },
           {
-            "value": "178"
+            "value": "174"
           }
         ]
       },
@@ -139,10 +139,10 @@
             "value": "9"
           },
           {
-            "value": "14"
+            "value": "15"
           },
           {
-            "value": "21"
+            "value": "22"
           }
         ]
       },
@@ -154,13 +154,13 @@
         ],
         "metricValues": [
           {
-            "value": "7"
+            "value": "8"
           },
           {
-            "value": "7"
+            "value": "8"
           },
           {
-            "value": "0"
+            "value": "2"
           }
         ]
       },
@@ -172,13 +172,13 @@
         ],
         "metricValues": [
           {
-            "value": "2"
+            "value": "1"
+          },
+          {
+            "value": "1"
           },
           {
             "value": "2"
-          },
-          {
-            "value": "3"
           }
         ]
       }
@@ -211,7 +211,7 @@
         ],
         "metricValues": [
           {
-            "value": "926"
+            "value": "960"
           }
         ]
       },
@@ -223,7 +223,7 @@
         ],
         "metricValues": [
           {
-            "value": "779"
+            "value": "807"
           }
         ]
       },
@@ -235,7 +235,7 @@
         ],
         "metricValues": [
           {
-            "value": "702"
+            "value": "730"
           }
         ]
       },
@@ -247,7 +247,7 @@
         ],
         "metricValues": [
           {
-            "value": "385"
+            "value": "390"
           }
         ]
       },
@@ -259,7 +259,7 @@
         ],
         "metricValues": [
           {
-            "value": "285"
+            "value": "288"
           }
         ]
       },
@@ -283,7 +283,7 @@
         ],
         "metricValues": [
           {
-            "value": "8"
+            "value": "10"
           }
         ]
       },
@@ -295,7 +295,7 @@
         ],
         "metricValues": [
           {
-            "value": "8"
+            "value": "10"
           }
         ]
       },
@@ -307,7 +307,7 @@
         ],
         "metricValues": [
           {
-            "value": "8"
+            "value": "10"
           }
         ]
       },

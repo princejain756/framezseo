@@ -1,22 +1,36 @@
 {
-  "generated_at": "2026-12-22T04:20:10.256419+00:00",
+  "generated_at": "2026-12-22T19:32:30.992299+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
-    "status": "wave_release_day",
-    "action": {
-      "action_id": "wave7_sko_dealer_meet_release",
-      "title": "Wave 7: Q1 2027 Sales Kickoff & Dealer Meet Guide Release",
-      "kind": "wave_release",
-      "is_wave": true,
-      "wave_id": "wave7_2026_12_22"
-    },
-    "date": "2026-12-22"
+    "event": "daily_micro_action_executed",
+    "date_sgt": "2026-12-23",
+    "action_id": "c5_sko_crosslinks",
+    "title": "Sales Kickoff & Dealer Meet Cross-Linking Sprint",
+    "kind": "internal_linking",
+    "target_file": "corporate-event-management-company.php",
+    "target_url": "https://framez.sg/corporate-event-management-company",
+    "status": "ok",
+    "message": "Cross-link block fz-c5-sko-link synced on corporate-event-management-company.php.",
+    "timestamp": "2026-12-22T19:30:08.277404+00:00",
+    "changed_files": [
+      "corporate-event-management-company.php"
+    ],
+    "receipt": {
+      "file": "corporate-event-management-company.php",
+      "changed": true,
+      "bytes_before": 32486,
+      "bytes_after": 33062,
+      "sha256_before": "4968c3337b98ae76a63e1eb5510f2a991f95f8abf42fbff562271c1fafe671ec",
+      "sha256_after": "fdf089a607a43adfd91a2368d993cfef9792d906555344d9c81df3cfa4a4deb2",
+      "readback_sha256": "fdf089a607a43adfd91a2368d993cfef9792d906555344d9c81df3cfa4a4deb2",
+      "sha256_verified": true
+    }
   },
   "audit": {
     "urls": 38,
     "issues": 0,
     "broken": 0,
-    "changed": 0,
+    "changed": 1,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -47,7 +61,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-22T04:16:33.203756+00:00",
+    "generated_at": "2026-12-22T19:31:36.603018+00:00",
     "total_urls": 38,
     "core_urls": 20,
     "guide_urls": 18,
@@ -62,19 +76,20 @@
     "urls": 38,
     "added": [],
     "removed": [],
-    "uploaded": false
+    "uploaded": true
   },
   "indexnow": {
-    "submitted": 0,
-    "status": null
+    "submitted": 1,
+    "status": 200,
+    "ok": true
   },
   "gsc": "ok",
   "ga4": "ok",
-  "deepseek": "ok",
-  "deepseek_latency": 62.61,
-  "deepseek_summary": "Singapore shows 5,838 impressions but only 8 clicks at 0.0014 CTR and average position 49.8, while India shows 2,747 impressions, 71 clicks and 0.0258 CTR at position 25.8. GEO readiness is 89.1 with page-1 CTR hygiene at 0.0, so today's priority is to capture Singapore virtual event and dinner and dance queries plus page-1 zero-CTR India and Singapore queries.",
+  "deepseek": "error",
+  "deepseek_latency": null,
+  "deepseek_summary": null,
   "leads": {
-    "verified_total": 9,
-    "spam_blocked_total": 430
+    "verified_total": 10,
+    "spam_blocked_total": 431
   }
 }
