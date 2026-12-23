@@ -74,7 +74,7 @@ _FORBIDDEN_CLIENT_TERMS = [
 ]
 
 _DELIVERABLES_NOV14_DEC14 = [
-    ("14 to 15 Nov", "Inquiry Form Security Hardening", "Deployed 7-layer Turnstile spam and bot protection across contact and demo request forms so sales teams receive genuine corporate inquiries only.", "Completed"),
+    ("14 to 15 Nov", "Ongoing Form Security & Cycle Baseline", "Maintained the existing 7-layer Cloudflare Turnstile spam and bot defense stack (originally deployed 11 September 2026) actively screening contact and demo forms, and captured the new cycle baseline.", "Completed"),
     ("16 Nov", "Core Page Metadata & OpenGraph Overhaul", "Rewrote search titles, meta descriptions, social preview tags, and descriptive image alt text across 15 commercial and guide pages.", "Completed"),
     ("17 Nov", "Structured Data Compliance & Sitemap Update", "Removed outdated product/rating schema from the Health & Safety statement and reconciled the XML sitemap to 27 verified canonical URLs.", "Completed"),
     ("18 Nov", "Singapore Flagship Page & Core Rebuilds", "Launched the dedicated Singapore Corporate Event Management page with Prudential Tower entity alignment, rebuilt Event Marketing, India Corporate Events, and Event Planner pages, and unified GA4 conversion tracking sitewide.", "Completed"),

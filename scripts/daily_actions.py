@@ -340,7 +340,7 @@ DAILY_SCHEDULE = {
         "action_id": "foundation_turnstile_defense",
         "title": "Turnstile Form Protection & Cron Deployment",
         "kind": "security_infrastructure",
-        "summary": "7-layer Turnstile bot protection on contact forms and daily cron installation.",
+        "summary": "Maintained existing 7-layer Turnstile bot protection (live since 11 Sep 2026) and installed daily cron.",
         "executed_prior": True,
     },
     "2026-11-16": {

@@ -18,7 +18,7 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 - **GEO & AEO Readiness Score:** **89.1 / 100**, with **100%** structured data compliance (`102/102` role checks), **0** render-blocking scripts, **0** images missing explicit dimensions, and full 37-page AI search directory alignment.
 - **Google Search Console (`2026-11-24 to 2026-12-21`):** **92 clicks** and **9,788 impressions** across search (Singapore up to **7 clicks / 6,304 impressions**; India at **69 clicks / 2,925 impressions** with average position improved to **26.5**).
 - **Website Traffic & Inquiries (GA4, 28 Days):** **768** active users, **828** sessions, **975** page views, **44** inquiry CTA clicks, and **10** tracked form lead events (plus **3** active users arriving from AI Assistants).
-- **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **0** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
+- **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **4,652** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
 - **Lead Pipeline & Security:** **7** verified corporate form inquiries received this cycle (**10** cumulative), with **433** spam bot submissions blocked.
 
 ---
@@ -27,7 +27,7 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 
 | Window | Deliverable | Work Executed & Business Impact | Status |
 | --- | --- | --- | --- |
-| **14 to 15 Nov** | **Inquiry Form Security Hardening** | Deployed 7-layer Turnstile spam and bot protection across contact and demo request forms so sales teams receive genuine corporate inquiries only. | **Completed** |
+| **14 to 15 Nov** | **Ongoing Form Security & Cycle Baseline** | Maintained the existing 7-layer Cloudflare Turnstile spam and bot defense stack (originally deployed 11 September 2026) actively screening contact and demo forms, and captured the new cycle baseline. | **Completed** |
 | **16 Nov** | **Core Page Metadata & OpenGraph Overhaul** | Rewrote search titles, meta descriptions, social preview tags, and descriptive image alt text across 15 commercial and guide pages. | **Completed** |
 | **17 Nov** | **Structured Data Compliance & Sitemap Update** | Removed outdated product/rating schema from the Health & Safety statement and reconciled the XML sitemap to 27 verified canonical URLs. | **Completed** |
 | **18 Nov** | **Singapore Flagship Page & Core Rebuilds** | Launched the dedicated Singapore Corporate Event Management page with Prudential Tower entity alignment, rebuilt Event Marketing, India Corporate Events, and Event Planner pages, and unified GA4 conversion tracking sitewide. | **Completed** |
@@ -222,7 +222,7 @@ Overall live website readiness score: **89.1 / 100** across **38** verified cano
 
 Sourced from official LinkedIn Page Analytics for Frame Events & Productions (**2026-11-14 to 2026-12-14**, full 31-day window, 100% organic with zero paid spend).
 
-- **Total Page Followers:** **0** (**+89** new organic followers this cycle)
+- **Total Page Followers:** **4,652** (**+89** new organic followers this cycle)
 
 | LinkedIn Metric | 14 Nov to 14 Dec 2026 | Context |
 | --- | ---: | --- |
@@ -239,7 +239,7 @@ Sourced from official LinkedIn Page Analytics for Frame Events & Productions (**
 ### 7.1 Top LinkedIn Post Published in Cycle
 | Date | Post Summary | Type | Impressions | Clicks | Reactions | Comments | Reposts | Eng. Rate |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-11 | We're Hiring! / Senior 2D Designer Location: Bengaluru Experience: 5+ Years Industry: Events... | Organic | 2,329 | 49 | 10 | 1 | 3 | 2.71% |
+| 2026-12-11 | We're Hiring! / Senior 2D Designer Location: Bengaluru Experience: 5+ Years Industry: Events... | Organic | 2,408 | 54 | 11 | 1 | 3 | 2.87% |
 
 ---
 
