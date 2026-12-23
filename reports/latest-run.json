@@ -108,5 +108,9 @@
   "leads": {
     "verified_total": 10,
     "spam_blocked_total": 433
+  },
+  "git_sync": {
+    "status": "pushed",
+    "commit": "SEO daily automated sync: 2026-12-23 (ok)"
   }
 }
