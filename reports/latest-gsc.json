@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-23T04:16:33.142276+00:00",
+  "generated_at": "2026-12-23T19:31:39.751383+00:00",
   "property": "sc-domain:framez.sg",
   "sitemaps": [
     {
@@ -13,7 +13,7 @@
     {
       "path": "https://framez.sg/sitemap.xml",
       "lastSubmitted": "2026-11-18T04:56:42.637Z",
-      "lastDownloaded": "2026-12-16T03:28:10.207Z",
+      "lastDownloaded": "2026-12-23T04:48:08.337Z",
       "errors": "0",
       "warnings": "0"
     },

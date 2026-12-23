@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-23T04:16:37.407685+00:00",
+  "generated_at": "2026-12-23T19:31:45.153654+00:00",
   "property_id": "547082278",
   "totals_28d": {
     "metricHeaders": [
@@ -29,16 +29,16 @@
       {
         "metricValues": [
           {
-            "value": "750"
+            "value": "768"
           },
           {
-            "value": "731"
+            "value": "749"
           },
           {
-            "value": "815"
+            "value": "828"
           },
           {
-            "value": "961"
+            "value": "975"
           },
           {
             "value": "10"
@@ -82,13 +82,13 @@
         ],
         "metricValues": [
           {
-            "value": "651"
+            "value": "674"
           },
           {
-            "value": "667"
+            "value": "690"
           },
           {
-            "value": "737"
+            "value": "761"
           }
         ]
       },
@@ -100,13 +100,13 @@
         ],
         "metricValues": [
           {
-            "value": "70"
+            "value": "65"
           },
           {
-            "value": "107"
+            "value": "97"
           },
           {
-            "value": "174"
+            "value": "163"
           }
         ]
       },
@@ -118,13 +118,31 @@
         ],
         "metricValues": [
           {
-            "value": "17"
+            "value": "16"
           },
           {
-            "value": "18"
+            "value": "16"
           },
           {
-            "value": "24"
+            "value": "23"
+          }
+        ]
+      },
+      {
+        "dimensionValues": [
+          {
+            "value": "Unassigned"
+          }
+        ],
+        "metricValues": [
+          {
+            "value": "10"
+          },
+          {
+            "value": "12"
+          },
+          {
+            "value": "4"
           }
         ]
       },
@@ -143,24 +161,6 @@
           },
           {
             "value": "22"
-          }
-        ]
-      },
-      {
-        "dimensionValues": [
-          {
-            "value": "Unassigned"
-          }
-        ],
-        "metricValues": [
-          {
-            "value": "7"
-          },
-          {
-            "value": "7"
-          },
-          {
-            "value": "2"
           }
         ]
       },
@@ -211,7 +211,7 @@
         ],
         "metricValues": [
           {
-            "value": "961"
+            "value": "975"
           }
         ]
       },
@@ -223,7 +223,7 @@
         ],
         "metricValues": [
           {
-            "value": "808"
+            "value": "821"
           }
         ]
       },
@@ -235,7 +235,7 @@
         ],
         "metricValues": [
           {
-            "value": "731"
+            "value": "749"
           }
         ]
       },
@@ -247,7 +247,7 @@
         ],
         "metricValues": [
           {
-            "value": "390"
+            "value": "391"
           }
         ]
       },
@@ -259,7 +259,7 @@
         ],
         "metricValues": [
           {
-            "value": "289"
+            "value": "291"
           }
         ]
       },
@@ -271,7 +271,7 @@
         ],
         "metricValues": [
           {
-            "value": "45"
+            "value": "44"
           }
         ]
       },

@@ -1,18 +1,47 @@
 {
-  "generated_at": "2026-12-23T04:18:26.222561+00:00",
+  "generated_at": "2026-12-23T19:33:33.890597+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
-    "date_sgt": "2026-12-23",
-    "action_id": "c5_sko_crosslinks",
-    "title": "Sales Kickoff & Dealer Meet Cross-Linking Sprint",
-    "kind": "internal_linking",
-    "target_file": "corporate-event-management-company.php",
-    "target_url": "https://framez.sg/corporate-event-management-company",
+    "date_sgt": "2026-12-24",
+    "action_id": "c5_llms_parity_sync_1",
+    "title": "llms.txt & llms-full.txt Parity Sync (Post-Wave 7)",
+    "kind": "geo_sync",
+    "target_file": "llms.txt",
+    "target_url": "https://framez.sg/llms.txt",
     "status": "ok",
-    "message": "corporate-event-management-company.php already contains fz-c5-sko-link",
-    "timestamp": "2026-12-23T04:15:03.689418+00:00",
-    "changed_files": []
+    "message": "Synced llms.txt & llms-full.txt against 38 sitemap URLs and pinged IndexNow.",
+    "timestamp": "2026-12-23T19:30:06.678377+00:00",
+    "target_urls": [
+      "https://framez.sg/llms.txt",
+      "https://framez.sg/llms-full.txt"
+    ],
+    "sha256_receipts": [
+      {
+        "file": "llms.txt",
+        "changed": false,
+        "sha256_before": "81b8c50f61b24b6178f3aaa92e8eb112d8ed757c8125a940b4df274a81e7c7e6",
+        "sha256_after": "81b8c50f61b24b6178f3aaa92e8eb112d8ed757c8125a940b4df274a81e7c7e6",
+        "sha256_verified": true
+      },
+      {
+        "file": "llms-full.txt",
+        "changed": false,
+        "sha256_before": "6d633ab7f085ab2a922a1250349aa87c372fec3e25ff6d73649f004b7e80b4ca",
+        "sha256_after": "6d633ab7f085ab2a922a1250349aa87c372fec3e25ff6d73649f004b7e80b4ca",
+        "sha256_verified": true
+      }
+    ],
+    "indexnow": {
+      "submitted": 2,
+      "status": 200,
+      "ok": true,
+      "urls": [
+        "https://framez.sg/llms-full.txt",
+        "https://framez.sg/llms.txt"
+      ]
+    },
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/llms-parity-2026-12-01.json"
   },
   "audit": {
     "urls": 38,
@@ -49,7 +78,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-23T04:16:31.442172+00:00",
+    "generated_at": "2026-12-23T19:31:38.976083+00:00",
     "total_urls": 38,
     "core_urls": 20,
     "guide_urls": 18,
@@ -74,10 +103,10 @@
   "gsc": "ok",
   "ga4": "ok",
   "deepseek": "ok",
-  "deepseek_latency": 60.46,
-  "deepseek_summary": "India carries the click volume (70 clicks, 2.65% CTR, avg position 25.4) while Singapore holds the impression base (5,689 impressions, 8 clicks, 0.14% CTR, avg position 49.1), so Singapore visibility is broad but non-converting. GEO readiness is 89.1 with page-1 CTR hygiene scoring 0 of 10, making zero-click page-1 pages and Singapore virtual and dinner and dance queries the top priority today.",
+  "deepseek_latency": 58.56,
+  "deepseek_summary": "Singapore shows 5,689 impressions and 8 clicks at 0.0014 CTR and position 49.1, while India shows 2,645 impressions and 70 clicks at 0.0265 CTR and position 25.4. GEO/AEO readiness is 89.1, but Page-1 CTR hygiene scores 0.0, so today's priority is converting Singapore zero-click virtual event and Dinner and Dance impressions with title, meta, FAQ and internal link fixes.",
   "leads": {
     "verified_total": 10,
-    "spam_blocked_total": 432
+    "spam_blocked_total": 433
   }
 }
