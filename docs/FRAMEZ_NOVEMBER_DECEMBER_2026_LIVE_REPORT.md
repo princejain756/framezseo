@@ -5,16 +5,16 @@
 **Prepared by:** ADELEV8 Growth & Search Engineering (`https://adelev8.com`)  
 **Service Cycle:** 14 November 2026 to 14 December 2026  
 **Scope:** Technical SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Analytics, Lead Security & B2B LinkedIn Performance  
-**Report Date:** 23 December 2026  
+**Report Date:** 24 December 2026  
 
 ---
 
 ## 1. Executive Summary & Key Outcomes
 
-During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on turning Framez's technical foundation into commercial search visibility across **Singapore** and **Bangalore**, unifying analytics across every commercial page, launching six new high-intent landing pages and buyer guides, and raising live search and AI-readiness quality.
+During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on turning Framez's technical foundation into commercial search visibility across **Singapore** and **Bangalore**, unifying analytics across every commercial page, launching 10 new commercial and planning pages within the cycle (plus 1 existing Health & Safety page added to the sitemap, bringing inventory from 26 to 37 as of 14 December), and raising live search and AI-readiness quality.
 
 ### Headline Results
-- **Expanded Live Search Inventory:** **38 verified canonical pages** (up from 26 at the end of October), with **0 broken links** and **38/38** pages tracked in Google Analytics 4.
+- **Search Inventory:** **37 verified canonical pages** at cycle close on 14 December (up from 26 at end of October; **38 live today**), with **0 broken links** and **38/38** live pages tracked in Google Analytics 4.
 - **GEO & AEO Readiness Score:** **89.1 / 100**, with **100%** structured data compliance (`102/102` role checks), **0** render-blocking scripts, **0** images missing explicit dimensions, and full 37-page AI search directory alignment.
 - **Google Search Console (`2026-11-24 to 2026-12-21`):** **92 clicks** and **9,788 impressions** across search (Singapore up to **7 clicks / 6,304 impressions**; India at **69 clicks / 2,925 impressions** with average position improved to **26.5**).
 - **Website Traffic & Inquiries (GA4, 28 Days):** **768** active users, **828** sessions, **975** page views, **44** inquiry CTA clicks, and **10** tracked form lead events (plus **3** active users arriving from AI Assistants).
@@ -28,20 +28,22 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 | Window | Deliverable | Work Executed & Business Impact | Status |
 | --- | --- | --- | --- |
 | **14 to 15 Nov** | **Ongoing Form Security & Cycle Baseline** | Maintained the existing 7-layer Cloudflare Turnstile spam and bot defense stack (originally deployed 11 September 2026) actively screening contact and demo forms, and captured the new cycle baseline. | **Completed** |
-| **16 Nov** | **Core Page Metadata & OpenGraph Overhaul** | Rewrote search titles, meta descriptions, social preview tags, and descriptive image alt text across 15 commercial and guide pages. | **Completed** |
-| **17 Nov** | **Structured Data Compliance & Sitemap Update** | Removed outdated product/rating schema from the Health & Safety statement and reconciled the XML sitemap to 27 verified canonical URLs. | **Completed** |
-| **18 Nov** | **Singapore Flagship Page & Core Rebuilds** | Launched the dedicated Singapore Corporate Event Management page with Prudential Tower entity alignment, rebuilt Event Marketing, India Corporate Events, and Event Planner pages, and unified GA4 conversion tracking sitewide. | **Completed** |
+| **17 Nov** | **20-Page On-Page Overhaul & Schema Cleanup** | Updated metadata, OpenGraph tags, image alt text, and on-page SEO across 20 live pages, removed outdated product and rating schema from the Health & Safety statement, and added it to the XML sitemap (26 to 27 verified URLs). | **Completed** |
+| **18 Nov** | **Singapore Flagship Page & Core Rebuilds** | Launched the dedicated Singapore Corporate Event Management page (`/event-management-company-in-singapore`) with Prudential Tower entity alignment, rebuilt Event Marketing, India Corporate Events, and Event Planner pages, and unified GA4 conversion tracking sitewide (28 URLs). | **Completed** |
 | **19 Nov** | **Multi-Channel Conversion Tracking Audit** | Verified WhatsApp click, phone click, email click, inquiry button, and form lead events across all live landing pages. | **Completed** |
 | **20 Nov** | **Clientele Portfolio Expansion** | Expanded the clientele page with APAC enterprise sector breakdowns, engagement highlights, and FAQ structured data to strengthen commercial trust. | **Completed** |
-| **21 Nov** | **Conference & MICE Page Launch** | Published the dedicated Conference & MICE Event Management page targeting regional conference organizers and enterprise summit planners. | **Completed** |
-| **22 to 23 Nov** | **MICE Cross-Linking & Bangalore Authority Sprint** | Added contextual internal links across service pages and strengthened Koramangala, Whitefield, and Outer Ring Road credibility signals on the Bangalore page. | **Completed** |
-| **24 to 26 Nov** | **Exhibition & Trade Show Launch + Image Sitemap** | Added Singapore EXPO and Sands Expo venue specs, published the Exhibition & Trade Show Management page, linked it from service hubs, and verified image sitemap coverage. | **Completed** |
-| **27 to 29 Nov** | **Demo Scope Estimator & Town Hall / SKO Guide** | Enhanced the Book-a-Demo page with enterprise RFP scoping tiers and FAQs, and published the Year-End Corporate Town Hall & Sales Kickoff Guide. | **Completed** |
-| **30 Nov to 01 Dec** | **Mid-Cycle Search Review & AI Directory Alignment** | Reviewed mid-cycle query and CTR velocity in Search Console, synchronized llms.txt and llms-full.txt to match all live URLs, and submitted updated pages to search engines. | **Completed** |
-| **02 to 04 Dec** | **Bangalore Tech Corridors & Venue Checklist** | Strengthened BIEC, KTPO, and Bangalore corridor entity coverage and published the Bangalore Corporate Event Venue & Logistics Checklist with offsite cross-links. | **Completed** |
-| **05 to 08 Dec** | **Green MICE & Sustainable Events ESG Guide** | Added Singapore Green Plan 2030, BCA Green Mark, and modular staging guidance, then launched the Sustainable Corporate Events & ESG Guide linked across RFP resources. | **Completed** |
+| **21 Nov** | **Conference & MICE Launch + 20-File Site Upgrade** | Published the Conference & MICE Event Management page (`/conference-and-mice-event-management`, 29 URLs) and upgraded 20 existing site files across headers, redirects, AI directory files, and core service templates. | **Completed** |
+| **22 Nov** | **Singapore Dinner & Dance Page + MICE Cross-Links** | Published the dedicated Dinner & Dance Event Management Singapore page (`/dinner-and-dance-event-management-singapore`, 30 URLs) and added contextual internal links pointing to the new MICE hub. | **Completed** |
+| **23 Nov** | **Bangalore Corporate CTR & Schema Sprint** | Reinforced search titles, meta descriptions, Koramangala, Whitefield, and Outer Ring Road credibility proof, and FAQ structured data on the Bangalore service page. | **Completed** |
+| **24 to 25 Nov** | **Exhibition & Trade Show Page Launch** | Added Singapore EXPO and Sands Expo venue specs and published the Exhibition & Trade Show Management page (`/exhibition-and-trade-show-management`, 31 URLs). | **Completed** |
+| **26 Nov** | **Product Launch Page & Image Sitemap Sync** | Published the Product Launch Event Management page (`/product-launch-event-management`, 32 URLs), cross-linked exhibition and launch services, and verified image sitemap coverage. | **Completed** |
+| **27 to 29 Nov** | **Demo Estimator & Town Hall / SKO Guide** | Enhanced Book-a-Demo with enterprise RFP scoping tiers and FAQs, added Q4 town hall and Q1 kickoff anchors, and published the Year-End Corporate Town Hall & Sales Kickoff Guide (`/year-end-corporate-town-hall-and-kickoff-guide`, 33 URLs). | **Completed** |
+| **30 Nov to 01 Dec** | **Annual Day Page & Mid-Cycle Search Review** | Reviewed mid-cycle Search Console velocity, synchronized llms.txt and llms-full.txt to full parity, and published the Corporate Annual Day & Awards Night Management page (`/corporate-annual-day-and-awards-night-management`, 34 URLs). | **Completed** |
+| **02 to 03 Dec** | **Bangalore Corridors & Venue Checklist Launch** | Strengthened BIEC, KTPO, and Bangalore corridor entity coverage and published the Bangalore Corporate Event Venue & Logistics Checklist (`/bangalore-corporate-event-venue-and-logistics-checklist`, 35 URLs). | **Completed** |
+| **04 to 05 Dec** | **Case Studies Page & Offsite Cross-Links** | Cross-linked the Executive Offsite Retreat blueprint, added Singapore Green Plan 2030 / BCA Green Mark sustainability context, and published Corporate Event Case Studies (`/corporate-event-case-studies`, 36 URLs). | **Completed** |
+| **06 to 08 Dec** | **Sustainable Corporate Events ESG Guide** | Updated modular aluminium/LED staging guidance and published the Sustainable Corporate Events & ESG Guide (`/sustainable-corporate-events-esg-guide-singapore-india`, 37 URLs) linked across service and RFP pages. | **Completed** |
 | **09 to 10 Dec** | **Performance, Redirect & Canonical Audit** | Audited page payloads, verified single-hop 301 redirects with zero broken links, and confirmed clean self-canonical headers across all 37 URLs. | **Completed** |
-| **11 to 14 Dec** | **Core Web Vitals Upgrade & Cycle Closeout** | Optimized rendering by adding measured dimensions to 171 images, deferring render-blocking scripts to zero, completing missing ProfessionalService and FAQPage schemas, and preparing this monthly report. | **Completed** |
+| **11 to 14 Dec** | **Search Velocity, Security & Cycle Baseline** | Completed Singapore vs India ranking velocity review, verified live inquiry form security, submitted all 37 canonical URLs for indexing, and captured the cycle closeout baseline. | **Completed** |
 
 ---
 
@@ -213,7 +215,7 @@ Overall live website readiness score: **89.1 / 100** across **38** verified cano
 | `ProfessionalService` | 4 / 38 | 10.5% |
 
 ### 6.2 Entity & Brand Disambiguation Verification
-- **Dual-HQ & Credentials Verified:** Office details for Prudential Tower (Singapore) and Koramangala (Bengaluru), ISO 9001/27001 credentials, and consistent brand entity alignment are verified across all 38 live pages.
+- **Dual-HQ & Credentials Verified:** Office details for Prudential Tower (Singapore) and Koramangala (Bengaluru), ISO 9001:2015 and ISO 27001:2013 certificate proofs, and consistent brand entity alignment are verified across all 38 live pages.
 - **Crawl Health:** 38 live URLs audited with 0 broken links and 0 critical technical issues.
 
 ---

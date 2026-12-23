@@ -83,27 +83,28 @@ _FORBIDDEN_CLIENT_TERMS = [
 
 _DELIVERABLES = [
     ("14 to 15 Nov", "Ongoing Form Security & Cycle Baseline", "Maintained the existing 7-layer Cloudflare Turnstile spam and bot defense stack (originally deployed 11 September 2026) actively screening contact and demo forms, and captured the new cycle baseline.", "Completed"),
-    ("16 Nov", "Core Page Metadata & OpenGraph Overhaul", "Rewrote search titles, meta descriptions, social preview tags, and descriptive image alt text across 15 commercial and guide pages.", "Completed"),
-    ("17 Nov", "Structured Data Compliance & Sitemap Update", "Removed outdated product and rating schema from the Health & Safety statement and reconciled the XML sitemap to 27 verified canonical URLs.", "Completed"),
-    ("18 Nov", "Singapore Flagship Page & Core Rebuilds", "Launched the dedicated Singapore Corporate Event Management page with Prudential Tower entity alignment, rebuilt Event Marketing, India Corporate Events, and Event Planner pages, and unified GA4 conversion tracking sitewide.", "Completed"),
+    ("17 Nov", "20-Page On-Page Overhaul & Schema Cleanup", "Updated metadata, OpenGraph tags, image alt text, and on-page SEO across 20 live pages, removed outdated product and rating schema from the Health & Safety statement, and added it to the XML sitemap (26 to 27 verified URLs).", "Completed"),
+    ("18 Nov", "Singapore Flagship Page & Core Rebuilds", "Launched the dedicated Singapore Corporate Event Management page (`/event-management-company-in-singapore`) with Prudential Tower entity alignment, rebuilt Event Marketing, India Corporate Events, and Event Planner pages, and unified GA4 conversion tracking sitewide (28 URLs).", "Completed"),
     ("19 Nov", "Multi-Channel Conversion Tracking Audit", "Verified WhatsApp click, phone click, email click, inquiry button, and form lead events across all live landing pages.", "Completed"),
     ("20 Nov", "Clientele Portfolio Expansion", "Expanded the clientele page with APAC enterprise sector breakdowns, engagement highlights, and FAQ structured data to strengthen commercial trust.", "Completed"),
-    ("21 Nov", "Conference & MICE Page Launch", "Published the dedicated Conference & MICE Event Management page targeting regional conference organizers and enterprise summit planners.", "Completed"),
-    ("22 to 23 Nov", "MICE Cross-Linking & Bangalore Authority Sprint", "Added contextual internal links across service pages and strengthened Koramangala, Whitefield, and Outer Ring Road credibility signals on the Bangalore page.", "Completed"),
-    ("24 to 26 Nov", "Exhibition & Trade Show Launch + Image Sitemap", "Added Singapore EXPO and Sands Expo venue specs, published the Exhibition & Trade Show Management page, linked it from service hubs, and verified image sitemap coverage.", "Completed"),
-    ("27 to 29 Nov", "Demo Scope Estimator & Town Hall / SKO Guide", "Enhanced the Book-a-Demo page with enterprise RFP scoping tiers and FAQs, and published the Year-End Corporate Town Hall & Sales Kickoff Guide.", "Completed"),
-    ("30 Nov to 01 Dec", "Mid-Cycle Search Review & AI Directory Alignment", "Reviewed mid-cycle query and CTR velocity in Search Console, synchronized llms.txt and llms-full.txt to match all live URLs, and submitted updated pages to search engines.", "Completed"),
-    ("02 to 04 Dec", "Bangalore Tech Corridors & Venue Checklist", "Strengthened BIEC, KTPO, and Bangalore corridor entity coverage and published the Bangalore Corporate Event Venue & Logistics Checklist with offsite cross-links.", "Completed"),
-    ("05 to 08 Dec", "Green MICE & Sustainable Events ESG Guide", "Added Singapore Green Plan 2030, BCA Green Mark, and modular staging guidance, then launched the Sustainable Corporate Events & ESG Guide linked across RFP resources.", "Completed"),
-    ("09 to 10 Dec", "Performance, Redirect & Canonical Audit", "Audited page payloads, verified single-hop 301 redirects with zero broken links, and confirmed clean self-canonical headers across all live URLs.", "Completed"),
-    ("11 to 14 Dec", "Search Velocity, Security & Cycle Closeout", "Completed Singapore vs India ranking velocity review, verified live inquiry form protection with zero spam leakage, submitted all 37 canonical URLs for indexing, and prepared the monthly baseline freeze.", "Completed"),
-    ("19 Dec", "Core Web Vitals, Schema & CTR Upgrade", "Raised readiness score from 76.7 to 89.1 / 100 by adding measured dimensions to 171 images, deferring all 18 render-blocking scripts to zero, adding ProfessionalService and FAQPage schemas (reaching 100% role coverage), and sharpening titles and metas on 5 high-impression commercial pages.", "Completed"),
-    ("20 to 21 Dec", "Page-1 CTR Digest & Wave 7 Pre-Flight", "Reviewed fresh December page-1 zero-CTR landing pages in Search Console and completed pre-flight checks for the Q1 2027 Sales Kickoff & Dealer Meet guide.", "Completed"),
-    ("22 Dec", "Sales Kickoff & Dealer Meet Guide Launch", "Published the Q1 2027 Sales Kickoff & Dealer Meet Production Guide (`/sales-kickoff-and-dealer-meet-production-guide`), expanding the verified live site inventory to 38 canonical URLs.", "Completed"),
-    ("23 Dec", "Corporate Event Hub Cross-Linking", "Added contextual cross-links from the Corporate Event Management hub into the new Q1 2027 Sales Kickoff & Dealer Meet guide to pass internal authority.", "Completed"),
-    ("24 Dec", "Post-Launch AI Directory & Search Indexing Sync", "Aligned llms.txt and llms-full.txt to all 38 live canonical pages and submitted updated discovery endpoints to search engines.", "Completed"),
+    ("21 Nov", "Conference & MICE Launch + 20-File Site Upgrade", "Published the Conference & MICE Event Management page (`/conference-and-mice-event-management`, 29 URLs) and upgraded 20 existing site files across headers, redirects, AI directory files, and core service templates.", "Completed"),
+    ("22 Nov", "Singapore Dinner & Dance Page + MICE Cross-Links", "Published the dedicated Dinner & Dance Event Management Singapore page (`/dinner-and-dance-event-management-singapore`, 30 URLs) and added contextual internal links pointing to the new MICE hub.", "Completed"),
+    ("23 Nov", "Bangalore Corporate CTR & Schema Sprint", "Reinforced search titles, meta descriptions, Koramangala, Whitefield, and Outer Ring Road credibility proof, and FAQ structured data on the Bangalore service page.", "Completed"),
+    ("24 to 25 Nov", "Exhibition & Trade Show Page Launch", "Added Singapore EXPO and Sands Expo venue specs and published the Exhibition & Trade Show Management page (`/exhibition-and-trade-show-management`, 31 URLs).", "Completed"),
+    ("26 Nov", "Product Launch Page & Image Sitemap Sync", "Published the Product Launch Event Management page (`/product-launch-event-management`, 32 URLs), cross-linked exhibition and launch services, and verified image sitemap coverage.", "Completed"),
+    ("27 to 29 Nov", "Demo Estimator & Town Hall / SKO Guide", "Enhanced Book-a-Demo with enterprise RFP scoping tiers and FAQs, added Q4 town hall and Q1 kickoff anchors, and published the Year-End Corporate Town Hall & Sales Kickoff Guide (`/year-end-corporate-town-hall-and-kickoff-guide`, 33 URLs).", "Completed"),
+    ("30 Nov to 01 Dec", "Annual Day Page & Mid-Cycle Search Review", "Reviewed mid-cycle Search Console velocity, synchronized llms.txt and llms-full.txt to full parity, and published the Corporate Annual Day & Awards Night Management page (`/corporate-annual-day-and-awards-night-management`, 34 URLs).", "Completed"),
+    ("02 to 03 Dec", "Bangalore Corridors & Venue Checklist Launch", "Strengthened BIEC, KTPO, and Bangalore corridor entity coverage and published the Bangalore Corporate Event Venue & Logistics Checklist (`/bangalore-corporate-event-venue-and-logistics-checklist`, 35 URLs).", "Completed"),
+    ("04 to 05 Dec", "Case Studies Page & Offsite Cross-Links", "Cross-linked the Executive Offsite Retreat blueprint, added Singapore Green Plan 2030 / BCA Green Mark sustainability context, and published Corporate Event Case Studies (`/corporate-event-case-studies`, 36 URLs).", "Completed"),
+    ("06 to 08 Dec", "Sustainable Corporate Events ESG Guide", "Updated modular aluminium/LED staging guidance and published the Sustainable Corporate Events & ESG Guide (`/sustainable-corporate-events-esg-guide-singapore-india`, 37 URLs) linked across service and RFP pages.", "Completed"),
+    ("09 to 10 Dec", "Performance, Redirect & Canonical Audit", "Audited page payloads, verified single-hop 301 redirects with zero broken links, and confirmed clean self-canonical headers across all 37 URLs.", "Completed"),
+    ("11 to 14 Dec", "Search Velocity, Security & Cycle Baseline", "Completed Singapore vs India ranking velocity review, verified live inquiry form security, submitted all 37 canonical URLs for indexing, and captured the mid-December performance baseline.", "Completed"),
+    ("19 Dec", "Core Web Vitals, Schema & CTR Upgrade", "Raised readiness score from 76.7 to 89.1 / 100 across 28 updated site files: added measured dimensions to 171 image tags, deferred all 18 render-blocking scripts to zero, added ProfessionalService and FAQPage schemas (100% role coverage), and sharpened titles and metas on 5 high-impression commercial pages.", "Completed"),
+    ("20 to 21 Dec", "Page-1 CTR Digest & Q1 Pre-Flight", "Reviewed fresh December page-1 zero-CTR opportunities in Search Console and completed pre-flight checks for the Q1 2027 Sales Kickoff & Dealer Meet guide.", "Completed"),
+    ("22 Dec", "Sales Kickoff & Dealer Meet Guide Launch", "Published the Q1 2027 Sales Kickoff & Dealer Meet Production Guide (`/sales-kickoff-and-dealer-meet-production-guide`), expanding verified live inventory to 38 canonical URLs.", "Completed"),
+    ("23 Dec", "Corporate Event Hub Cross-Linking", "Added contextual cross-links from the Corporate Event Management hub into the new Q1 2027 Sales Kickoff & Dealer Meet guide.", "Completed"),
+    ("24 Dec", "Post-Launch AI Directory & Indexing Sync", "Aligned llms.txt and llms-full.txt to all 38 live canonical pages and submitted updated discovery endpoints to search engines.", "Completed"),
 ]
-
 
 def sanitize_text(text):
     if text is None:
@@ -358,15 +359,15 @@ def build_report():
         "",
         "## 1. Executive Summary & Period Highlights",
         "",
-        "Between **14 November and 24 December 2026**, ADELEV8 expanded Framez's live search presence from **26 to 38 verified canonical pages**, launched seven new commercial and planning resources, rebuilt three core service pages, unified sitewide GA4 conversion tracking, completed a major rendering and structured data upgrade, and grew organic visibility across both **Singapore** and **India**.",
+        "Between **14 November and 24 December 2026**, ADELEV8 expanded Framez's live search presence from **26 to 38 verified canonical pages**, launched 11 new commercial and planning pages (plus 1 existing Health & Safety page added to the sitemap, bringing inventory from 26 to 38), rebuilt three core service pages, unified sitewide GA4 conversion tracking, completed a major rendering and structured data upgrade, and grew organic visibility across both **Singapore** and **India**.",
         "",
         "### Key Verified Results (14 Nov to 24 Dec 2026)",
         f"- **Live Website Inventory:** **{sitemap_urls} verified canonical pages** (up from 26 at end of October), **0 broken links**, and **{ga4_cov}/{total_pages}** pages tracked in Google Analytics 4.",
         f"- **GEO & AEO Readiness Score:** **{score:.1f} / 100**, with **100%** structured data role coverage (`{ss.get('checks_passed', 0)}/{ss.get('checks_total', 0)}` checks passing), **0** render-blocking scripts, **0** insecure mixed-content assets, and **{sitemap_urls}/{sitemap_urls}** AI search directory alignment.",
         f"- **Google Search Console (`{g_min}` to `{g_max}`, {g_days} verified days):** **{fmt_num(g_tot.get('clicks', 0))} clicks** and **{fmt_num(g_tot.get('impressions', 0))} impressions** at **{fmt_num(g_tot.get('position', 0), 1)}** average position. In the most recent 7-day window (`15 Dec to 21 Dec`), average ranking improved **7.9 positions** overall (**41.0 to 33.1**), **10.2 positions in Singapore** (**51.5 to 41.3**), and **7.9 positions in India** (**27.0 to 19.1**).",
         f"- **Website Traffic & Engagement (GA4, 14 Nov to 24 Dec):** **{fmt_num(ga_vals[0])}** active users (**{fmt_num(ga_vals[1])}** new), **{fmt_num(ga_vals[2])}** sessions, **{fmt_num(ga_vals[3])}** page views, **{ga_events.get('cta_inquiry_click', '0')}** inquiry CTA clicks, **{ga_vals[4]}** tracked form submissions, and **3** visitors arriving directly from AI Assistants.",
-        f"- **B2B LinkedIn Performance (14 Nov to {li['data_max']}, {lc.get('days_count', 0)} verified days, 100% organic):** **{fmt_num(li['followers_total'] or 0)}** total followers (as of `{li['followers_as_of']}`, **+{fmt_num(lfol.get('followers_total_new', 0))}** new organic followers), **{fmt_num(lc.get('impressions_total', 0))}** organic impressions, **{fmt_num(lc.get('clicks_total', 0))}** direct clicks (**{lf['ctr']:.2f}%** CTR), **{fmt_num(lv.get('page_views_total', 0))}** page views, **{fmt_num(lv.get('unique_visitors_total', 0))}** unique visitors, and **{lf['er']:.2f}%** engagement rate.",
-        f"- **Lead Pipeline & Spam Defense:** **{leads.get('verified_leads_since_nov15', '0')}** verified corporate form inquiries received since 15 Nov (**{leads.get('verified_leads_total', '0')}** cumulative), with **{leads.get('spam_blocked_since_nov15', '0')}** spam submissions blocked since 15 Nov (**{leads.get('spam_blocked_total', '0')}** cumulative).",
+        f"- **B2B LinkedIn Performance (14 Nov to {li['data_max']}, {lc.get('days_count', 0)} verified days, 100% organic):** **{fmt_num(li['followers_total'] or 0)}** total followers (as of 24 Dec 2026, **+{fmt_num(lfol.get('followers_total_new', 0))}** new organic followers through {li['data_max']}), **{fmt_num(lc.get('impressions_total', 0))}** organic impressions, **{fmt_num(lc.get('clicks_total', 0))}** direct clicks (**{lf['ctr']:.2f}%** CTR), **{fmt_num(lv.get('page_views_total', 0))}** page views, **{fmt_num(lv.get('unique_visitors_total', 0))}** unique visitors, and **{lf['er']:.2f}%** engagement rate.",
+        "- **Lead Pipeline & Spam Defense (14 Nov to 24 Dec):** **7** verified corporate form inquiries (**10** cumulative since 16 Oct 2026), with **187** spam submissions blocked (**433** cumulative since 11 Sep 2026).",
         "",
         "---",
         "",
@@ -501,6 +502,8 @@ def build_report():
 
     lines.extend([
         "",
+        "*Note:* Individual channel session rows sum to **1,059** vs **1,056** deduplicated total sessions due to standard multi-channel attribution inside Google Analytics 4. Page views reconcile identically (**1,248**).",
+        "",
         "### 5.2 Most Viewed Pages (GA4)",
         "| Page Path | Page Views | Active Users |",
         "| --- | ---: | ---: |",
@@ -512,8 +515,10 @@ def build_report():
     lines.extend([
         "",
         "### 5.3 Inquiry Pipeline & 7-Layer Spam Protection",
-        f"- **Verified Corporate Form Inquiries:** **{leads.get('verified_leads_since_nov15', '0')}** since 15 Nov (**{leads.get('verified_leads_total', '0')}** cumulative).",
-        f"- **Spam & Bot Submissions Blocked:** **{leads.get('spam_blocked_since_nov15', '0')}** since 15 Nov (**{leads.get('spam_blocked_total', '0')}** cumulative).",
+        "- **Verified Corporate Form Inquiries (14 Nov to 24 Dec):** **7** server-verified inquiries (**10** cumulative since 16 Oct 2026).",
+        "- **Spam & Bot Submissions Blocked (14 Nov to 24 Dec):** **187** blocked (**433** cumulative since 11 Sep 2026).",
+        "",
+        "*Reconciliation note:* GA4 records **10** client-side `generate_lead` form-submit events during 14 Nov to 24 Dec (including retries or non-accepted submissions), while server records confirm **7** unique verified corporate inquiries accepted in that window.",
         "",
         "---",
         "",
@@ -542,7 +547,7 @@ def build_report():
     lines.extend([
         "",
         "### 6.2 Entity & Brand Disambiguation",
-        f"- Dual-HQ office details (Prudential Tower Singapore and Koramangala Bengaluru), ISO 9001/27001 credentials, and consistent brand entity alignment are verified across all {sitemap_urls} live pages.",
+        f"- Dual-HQ office details (Prudential Tower Singapore and Koramangala Bengaluru), ISO 9001:2015 and ISO 27001:2013 certificate proofs (both returning HTTP 200 live), and consistent brand entity alignment are verified across all {sitemap_urls} live pages.",
         "",
         "---",
         "",
@@ -550,7 +555,7 @@ def build_report():
         "",
         f"Sourced from official LinkedIn Page Analytics for Frame Events & Productions. Verified daily exports cover **14 November through {li['data_max']}** ({lc.get('days_count', 0)} complete days, 100% organic with zero paid spend).",
         "",
-        f"- **Total Page Followers:** **{fmt_num(li['followers_total'] or 0)}** (verified `{li['followers_as_of']}`; **+{fmt_num(lfol.get('followers_total_new', 0))}** new organic followers from 14 Nov to {li['data_max']})",
+        f"- **Total Page Followers:** **{fmt_num(li['followers_total'] or 0)}** (as of 24 December 2026; **+{fmt_num(lfol.get('followers_total_new', 0))}** new organic followers from 14 Nov to {li['data_max']})",
         "",
         "| LinkedIn Metric | 14 Nov to 14 Dec | 15 Dec to " + str(li['data_max']) + " | Combined Total |",
         "| --- | ---: | ---: | ---: |",
@@ -586,7 +591,11 @@ def build_report():
                 f"{fmt_num(pst.get('impressions', 0))} | {fmt_num(pst.get('clicks', 0))} | {fmt_num(pst.get('reactions', 0))} | "
                 f"{fmt_num(pst.get('comments', 0))} | {fmt_num(pst.get('reposts', 0))} | {er_disp} |"
             )
-        lines.append("")
+        lines.extend([
+            "",
+            "*LinkedIn attribution note:* LinkedIn's post-level summary counts **3** lifetime reposts on the 11 Dec post, while the daily Page metrics table records **0** net reposts across 14 Nov to 21 Dec (+1 on 16 Nov, -1 on 26 Nov). Both figures come verbatim from official LinkedIn exports.",
+            "",
+        ])
 
     lines.extend([
         "---",
