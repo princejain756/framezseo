@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:32:30.992299+00:00",
+  "generated_at": "2026-12-23T04:18:26.222561+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -10,27 +10,15 @@
     "target_file": "corporate-event-management-company.php",
     "target_url": "https://framez.sg/corporate-event-management-company",
     "status": "ok",
-    "message": "Cross-link block fz-c5-sko-link synced on corporate-event-management-company.php.",
-    "timestamp": "2026-12-22T19:30:08.277404+00:00",
-    "changed_files": [
-      "corporate-event-management-company.php"
-    ],
-    "receipt": {
-      "file": "corporate-event-management-company.php",
-      "changed": true,
-      "bytes_before": 32486,
-      "bytes_after": 33062,
-      "sha256_before": "4968c3337b98ae76a63e1eb5510f2a991f95f8abf42fbff562271c1fafe671ec",
-      "sha256_after": "fdf089a607a43adfd91a2368d993cfef9792d906555344d9c81df3cfa4a4deb2",
-      "readback_sha256": "fdf089a607a43adfd91a2368d993cfef9792d906555344d9c81df3cfa4a4deb2",
-      "sha256_verified": true
-    }
+    "message": "corporate-event-management-company.php already contains fz-c5-sko-link",
+    "timestamp": "2026-12-23T04:15:03.689418+00:00",
+    "changed_files": []
   },
   "audit": {
     "urls": 38,
     "issues": 0,
     "broken": 0,
-    "changed": 1,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -54,14 +42,14 @@
     "images_total": 326,
     "images_missing_dimensions": 1,
     "images_missing_lazy": 39,
-    "page1_zero_ctr_query_alerts": 101,
+    "page1_zero_ctr_query_alerts": 97,
     "page1_zero_ctr_page_alerts": 20,
-    "page1_zero_ctr_sgp_alerts": 32,
-    "page1_zero_ctr_ind_alerts": 41
+    "page1_zero_ctr_sgp_alerts": 31,
+    "page1_zero_ctr_ind_alerts": 38
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-22T19:31:36.603018+00:00",
+    "generated_at": "2026-12-23T04:16:31.442172+00:00",
     "total_urls": 38,
     "core_urls": 20,
     "guide_urls": 18,
@@ -76,7 +64,7 @@
     "urls": 38,
     "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
     "submitted": 1,
@@ -85,11 +73,11 @@
   },
   "gsc": "ok",
   "ga4": "ok",
-  "deepseek": "error",
-  "deepseek_latency": null,
-  "deepseek_summary": null,
+  "deepseek": "ok",
+  "deepseek_latency": 60.46,
+  "deepseek_summary": "India carries the click volume (70 clicks, 2.65% CTR, avg position 25.4) while Singapore holds the impression base (5,689 impressions, 8 clicks, 0.14% CTR, avg position 49.1), so Singapore visibility is broad but non-converting. GEO readiness is 89.1 with page-1 CTR hygiene scoring 0 of 10, making zero-click page-1 pages and Singapore virtual and dinner and dance queries the top priority today.",
   "leads": {
     "verified_total": 10,
-    "spam_blocked_total": 431
+    "spam_blocked_total": 432
   }
 }

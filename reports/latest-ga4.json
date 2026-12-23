@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-22T19:31:42.376777+00:00",
+  "generated_at": "2026-12-23T04:16:37.407685+00:00",
   "property_id": "547082278",
   "totals_28d": {
     "metricHeaders": [
@@ -29,16 +29,16 @@
       {
         "metricValues": [
           {
-            "value": "749"
+            "value": "750"
           },
           {
-            "value": "730"
+            "value": "731"
           },
           {
-            "value": "814"
+            "value": "815"
           },
           {
-            "value": "960"
+            "value": "961"
           },
           {
             "value": "10"
@@ -82,13 +82,13 @@
         ],
         "metricValues": [
           {
-            "value": "650"
+            "value": "651"
           },
           {
-            "value": "666"
+            "value": "667"
           },
           {
-            "value": "736"
+            "value": "737"
           }
         ]
       },
@@ -154,10 +154,10 @@
         ],
         "metricValues": [
           {
-            "value": "8"
+            "value": "7"
           },
           {
-            "value": "8"
+            "value": "7"
           },
           {
             "value": "2"
@@ -211,7 +211,7 @@
         ],
         "metricValues": [
           {
-            "value": "960"
+            "value": "961"
           }
         ]
       },
@@ -223,7 +223,7 @@
         ],
         "metricValues": [
           {
-            "value": "807"
+            "value": "808"
           }
         ]
       },
@@ -235,7 +235,7 @@
         ],
         "metricValues": [
           {
-            "value": "730"
+            "value": "731"
           }
         ]
       },
@@ -259,7 +259,7 @@
         ],
         "metricValues": [
           {
-            "value": "288"
+            "value": "289"
           }
         ]
       },

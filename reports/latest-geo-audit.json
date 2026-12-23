@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:32:30.174327+00:00",
+  "generated_at": "2026-12-23T04:17:25.730734+00:00",
   "site": "https://framez.sg",
   "sitemap_urls": 38,
   "audited_urls": 38,
@@ -265,7 +265,7 @@
     "queries": [
       {
         "query": "list event management companies in india experienced working with singapore-based apac regional hqs.",
-        "impressions": 30,
+        "impressions": 29,
         "clicks": 0,
         "ctr": 0.0,
         "position": 3.6,
@@ -274,7 +274,7 @@
       },
       {
         "query": "what's the typical budget for an office launch event in india for a singapore-headquartered regional business?",
-        "impressions": 24,
+        "impressions": 22,
         "clicks": 0,
         "ctr": 0.0,
         "position": 3.2,
@@ -283,10 +283,19 @@
       },
       {
         "query": "gala dinner event management company singapore",
+        "impressions": 21,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9.7,
+        "country": "all",
+        "page": ""
+      },
+      {
+        "query": "gala dinner event management company",
         "impressions": 18,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 9.3,
+        "position": 7.7,
         "country": "all",
         "page": ""
       },
@@ -296,15 +305,6 @@
         "clicks": 0,
         "ctr": 0.0,
         "position": 9.7,
-        "country": "all",
-        "page": ""
-      },
-      {
-        "query": "gala dinner event management company",
-        "impressions": 16,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 7.6,
         "country": "all",
         "page": ""
       },
@@ -331,7 +331,7 @@
         "impressions": 11,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 8.4,
+        "position": 9.3,
         "country": "all",
         "page": "https://framez.sg/corporate-event-management-company"
       },
@@ -382,10 +382,10 @@
       },
       {
         "query": "tss 2021",
-        "impressions": 6,
+        "impressions": 7,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 5,
+        "position": 5.4,
         "country": "all",
         "page": ""
       },
@@ -399,38 +399,20 @@
         "page": "https://framez.sg/event-planner"
       },
       {
+        "query": "dinner and dance singapore",
+        "impressions": 6,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9.5,
+        "country": "all",
+        "page": "https://framez.sg/dinner-and-dance-event-management-singapore"
+      },
+      {
         "query": "frame event",
         "impressions": 5,
         "clicks": 0,
         "ctr": 0.0,
         "position": 3.6,
-        "country": "all",
-        "page": ""
-      },
-      {
-        "query": "global event organizers",
-        "impressions": 5,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 5.4,
-        "country": "all",
-        "page": ""
-      },
-      {
-        "query": "\"conferences\" \"bengaluru\"",
-        "impressions": 5,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 8.8,
-        "country": "all",
-        "page": "https://framez.sg/conference-and-mice-event-management"
-      },
-      {
-        "query": "dinner and dance singapore",
-        "impressions": 5,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 9,
         "country": "all",
         "page": ""
       },
@@ -468,16 +450,7 @@
         "ctr": 0.0,
         "position": 7.5,
         "country": "all",
-        "page": ""
-      },
-      {
-        "query": "event planner bangalore",
-        "impressions": 4,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 10,
-        "country": "all",
-        "page": ""
+        "page": "https://framez.sg/dinner-and-dance-event-management-singapore"
       },
       {
         "query": "which event agency in india should a hong kong company use for a factory or office launch event?",
@@ -498,20 +471,29 @@
         "page": ""
       },
       {
+        "query": "\"conferences\" \"bengaluru\"",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9.7,
+        "country": "all",
+        "page": "https://framez.sg/conference-and-mice-event-management"
+      },
+      {
+        "query": "event planner bangalore",
+        "impressions": 3,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 10,
+        "country": "all",
+        "page": ""
+      },
+      {
         "query": "top agencies for multinational event programs",
         "impressions": 2,
         "clicks": 0,
         "ctr": 0.0,
         "position": 1,
-        "country": "all",
-        "page": ""
-      },
-      {
-        "query": "event company website",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 3.5,
         "country": "all",
         "page": ""
       },
@@ -523,6 +505,15 @@
         "position": 4.5,
         "country": "all",
         "page": "https://framez.sg/annual-day-and-awards-night-planning-guide"
+      },
+      {
+        "query": "top corporate event management companies in asia for multi-day international programmes",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 5,
+        "country": "all",
+        "page": ""
       },
       {
         "query": "\"gala\" \"bengaluru\"",
@@ -561,15 +552,6 @@
         "page": "https://framez.sg/corporate-annual-day-and-awards-night-management"
       },
       {
-        "query": "\"conference\" \"singapore\"",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 6.5,
-        "country": "all",
-        "page": "https://framez.sg/conference-and-mice-event-management"
-      },
-      {
         "query": "\"ballroom\" \"singapore\"",
         "impressions": 2,
         "clicks": 0,
@@ -604,15 +586,6 @@
         "position": 8.5,
         "country": "all",
         "page": ""
-      },
-      {
-        "query": "\"convention\" \"bangalore\"",
-        "impressions": 2,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 9,
-        "country": "all",
-        "page": "https://framez.sg/conference-and-mice-event-management"
       },
       {
         "query": "event marketing strategy agency",
@@ -651,13 +624,22 @@
         "page": "https://framez.sg/corporate-annual-day-and-awards-night-management"
       },
       {
-        "query": "developer conference production india",
+        "query": "corporate event management companies that provides end to end services in asia",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0.0,
         "position": 1,
         "country": "all",
-        "page": "https://framez.sg/conference-and-mice-event-management"
+        "page": "https://framez.sg/corporate-event-management-company"
+      },
+      {
+        "query": "enterprise event agencies in india for fortune 500 companies",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 1,
+        "country": "all",
+        "page": ""
       },
       {
         "query": "event management near me",
@@ -741,15 +723,6 @@
         "page": ""
       },
       {
-        "query": "top corporate event management companies in asia for multi-day international programmes",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 1,
-        "country": "all",
-        "page": ""
-      },
-      {
         "query": "top corporate event management companies in bangalore",
         "impressions": 1,
         "clicks": 0,
@@ -795,7 +768,16 @@
         "page": ""
       },
       {
-        "query": "who are the top event agencies in asia that handle corporate event?",
+        "query": "who provides global event execution in asia pacific",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 1,
+        "country": "all",
+        "page": ""
+      },
+      {
+        "query": "event company website",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0.0,
@@ -804,13 +786,13 @@
         "page": ""
       },
       {
-        "query": "\"conferences\" \"singapore\"",
+        "query": "who are the top event agencies in asia that handle corporate event?",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 3,
+        "position": 2,
         "country": "all",
-        "page": "https://framez.sg/conference-and-mice-event-management"
+        "page": ""
       },
       {
         "query": "corporate event specialists",
@@ -894,15 +876,6 @@
         "page": ""
       },
       {
-        "query": "\"conferences\" \"bangalore\"",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 5,
-        "country": "all",
-        "page": "https://framez.sg/conference-and-mice-event-management"
-      },
-      {
         "query": "bangalore event management company",
         "impressions": 1,
         "clicks": 0,
@@ -984,15 +957,6 @@
         "page": ""
       },
       {
-        "query": "\"convention\" \"singapore\"",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 8,
-        "country": "all",
-        "page": "https://framez.sg/conference-and-mice-event-management"
-      },
-      {
         "query": "corporate event planner",
         "impressions": 1,
         "clicks": 0,
@@ -1029,6 +993,15 @@
         "page": ""
       },
       {
+        "query": "year end town hall",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 8,
+        "country": "all",
+        "page": ""
+      },
+      {
         "query": "\u0438\u0442\u0434 \u043f\u0440\u0435\u043c\u0438\u044f",
         "impressions": 1,
         "clicks": 0,
@@ -1045,6 +1018,15 @@
         "position": 9,
         "country": "all",
         "page": "https://framez.sg/corporate-annual-day-and-awards-night-management"
+      },
+      {
+        "query": "annual day ke liye",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9,
+        "country": "all",
+        "page": "https://framez.sg/annual-day-and-awards-night-planning-guide"
       },
       {
         "query": "annual night",
@@ -1071,7 +1053,7 @@
         "ctr": 0.0,
         "position": 9,
         "country": "all",
-        "page": ""
+        "page": "https://framez.sg/festive-corporate-gala-diwali-celebrations"
       },
       {
         "query": "event management company website",
@@ -1101,22 +1083,13 @@
         "page": ""
       },
       {
-        "query": "\"convention\" \"bengaluru\"",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 10,
-        "country": "all",
-        "page": "https://framez.sg/conference-and-mice-event-management"
-      },
-      {
         "query": "dinner and dance package singapore",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0.0,
         "position": 10,
         "country": "all",
-        "page": ""
+        "page": "https://framez.sg/dinner-and-dance-event-management-singapore"
       },
       {
         "query": "event company description",
@@ -1146,15 +1119,6 @@
         "page": ""
       },
       {
-        "query": "how do companies measure the roi and success of a corporate event?",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 10,
-        "country": "all",
-        "page": ""
-      },
-      {
         "query": "itdawards",
         "impressions": 1,
         "clicks": 0,
@@ -1176,19 +1140,19 @@
     "singapore_queries": [
       {
         "query": "gala dinner event management company singapore",
-        "impressions": 18,
+        "impressions": 21,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 9.3,
+        "position": 9.7,
         "country": "sgp",
         "page": ""
       },
       {
         "query": "gala dinner event management company",
-        "impressions": 16,
+        "impressions": 18,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 7.6,
+        "position": 7.7,
         "country": "sgp",
         "page": ""
       },
@@ -1203,12 +1167,12 @@
       },
       {
         "query": "dinner and dance singapore",
-        "impressions": 5,
+        "impressions": 6,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 9,
+        "position": 9.5,
         "country": "sgp",
-        "page": ""
+        "page": "https://framez.sg/dinner-and-dance-event-management-singapore"
       },
       {
         "query": "company dinner and dance",
@@ -1226,7 +1190,7 @@
         "ctr": 0.0,
         "position": 7.5,
         "country": "sgp",
-        "page": ""
+        "page": "https://framez.sg/dinner-and-dance-event-management-singapore"
       },
       {
         "query": "top agencies for multinational event programs",
@@ -1346,15 +1310,6 @@
         "page": ""
       },
       {
-        "query": "we run south and southeast asia out of singapore, including india, which indian event company should manage our india office events?",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 1,
-        "country": "sgp",
-        "page": ""
-      },
-      {
         "query": "event company website",
         "impressions": 1,
         "clicks": 0,
@@ -1451,7 +1406,7 @@
         "ctr": 0.0,
         "position": 10,
         "country": "sgp",
-        "page": ""
+        "page": "https://framez.sg/dinner-and-dance-event-management-singapore"
       },
       {
         "query": "manage event budgets",
@@ -1469,7 +1424,7 @@
         "impressions": 11,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 8.4,
+        "position": 9.3,
         "country": "ind",
         "page": "https://framez.sg/corporate-event-management-company"
       },
@@ -1490,15 +1445,6 @@
         "position": 9.5,
         "country": "ind",
         "page": "https://framez.sg/event-planner"
-      },
-      {
-        "query": "global event organizers",
-        "impressions": 5,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 5.4,
-        "country": "ind",
-        "page": ""
       },
       {
         "query": "event marketing agencies",
@@ -1537,6 +1483,15 @@
         "page": "https://framez.sg/corporate-annual-day-and-awards-night-management"
       },
       {
+        "query": "tct india",
+        "impressions": 2,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 8,
+        "country": "ind",
+        "page": ""
+      },
+      {
         "query": "event marketing strategy agency",
         "impressions": 2,
         "clicks": 0,
@@ -1555,13 +1510,13 @@
         "page": "https://framez.sg/corporate-event-management-company"
       },
       {
-        "query": "developer conference production india",
+        "query": "enterprise event agencies in india for fortune 500 companies",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0.0,
         "position": 1,
         "country": "ind",
-        "page": "https://framez.sg/conference-and-mice-event-management"
+        "page": ""
       },
       {
         "query": "event management near me",
@@ -1618,13 +1573,13 @@
         "page": ""
       },
       {
-        "query": "\"conferences\" \"singapore\"",
+        "query": "top corporate event management companies in bangalore",
         "impressions": 1,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 3,
+        "position": 1,
         "country": "ind",
-        "page": "https://framez.sg/conference-and-mice-event-management"
+        "page": ""
       },
       {
         "query": "event organiser website",
@@ -1663,15 +1618,6 @@
         "page": ""
       },
       {
-        "query": "\"conferences\" \"bangalore\"",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 5,
-        "country": "ind",
-        "page": "https://framez.sg/conference-and-mice-event-management"
-      },
-      {
         "query": "\"gala\" \"bengaluru\"",
         "impressions": 1,
         "clicks": 0,
@@ -1681,15 +1627,6 @@
         "page": "https://framez.sg/corporate-annual-day-and-awards-night-management"
       },
       {
-        "query": "event company website",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 5,
-        "country": "ind",
-        "page": ""
-      },
-      {
         "query": "\"ballroom\" \"bangalore\"",
         "impressions": 1,
         "clicks": 0,
@@ -1697,15 +1634,6 @@
         "position": 6,
         "country": "ind",
         "page": "https://framez.sg/corporate-annual-day-and-awards-night-management"
-      },
-      {
-        "query": "\"conference\" \"singapore\"",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 6,
-        "country": "ind",
-        "page": "https://framez.sg/conference-and-mice-event-management"
       },
       {
         "query": "frame z",
@@ -1760,6 +1688,15 @@
         "position": 9,
         "country": "ind",
         "page": "https://framez.sg/corporate-annual-day-and-awards-night-management"
+      },
+      {
+        "query": "annual day ke liye",
+        "impressions": 1,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9,
+        "country": "ind",
+        "page": "https://framez.sg/annual-day-and-awards-night-planning-guide"
       },
       {
         "query": "annual night",
@@ -1823,38 +1760,29 @@
         "position": 10,
         "country": "ind",
         "page": ""
-      },
-      {
-        "query": "how do companies measure the roi and success of a corporate event?",
-        "impressions": 1,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 10,
-        "country": "ind",
-        "page": ""
       }
     ],
     "pages": [
       {
-        "page": "https://framez.sg/get-to-know-us",
-        "impressions": 155,
+        "page": "https://framez.sg/get-in-touch",
+        "impressions": 195,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 7.5
+        "position": 9.5
       },
       {
-        "page": "https://framez.sg/event-management-company-in-india",
-        "impressions": 42,
+        "page": "https://framez.sg/get-to-know-us",
+        "impressions": 145,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 8.8
+        "position": 6.6
       },
       {
         "page": "https://itdachieversaward.framez.sg/",
-        "impressions": 22,
+        "impressions": 21,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 7.5
+        "position": 7.4
       },
       {
         "page": "https://framez.sg/b2b-event-agency-rfp-evaluation-guide",
@@ -1864,39 +1792,25 @@
         "position": 7
       },
       {
-        "page": "https://framez.sg/book-a-demo",
+        "page": "https://framez.sg/experiential-brand-activations-framework",
         "impressions": 9,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 9.2
+        "position": 7.3
+      },
+      {
+        "page": "https://framez.sg/book-a-demo",
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9.1
       },
       {
         "page": "https://framez.sg/our-team",
-        "impressions": 8,
+        "impressions": 7,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 1.9
-      },
-      {
-        "page": "https://tssglobal.framez.sg/",
-        "impressions": 8,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 5.4
-      },
-      {
-        "page": "https://framez.sg/experiential-brand-activations-framework",
-        "impressions": 8,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 7.9
-      },
-      {
-        "page": "https://warriorclub2023.framez.sg/",
-        "impressions": 8,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 9.5
+        "position": 1.4
       },
       {
         "page": "https://qr-registration.framez.sg/",
@@ -1906,11 +1820,25 @@
         "position": 4.7
       },
       {
+        "page": "https://warriorclub2023.framez.sg/",
+        "impressions": 7,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9.7
+      },
+      {
         "page": "https://framez.sg/corporate-event-case-studies",
         "impressions": 5,
         "clicks": 0,
         "ctr": 0.0,
         "position": 4.2
+      },
+      {
+        "page": "https://cloud4c.framez.sg/",
+        "impressions": 5,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9
       },
       {
         "page": "https://framez.sg/framez-greetings.framez.sg/",
@@ -1976,11 +1904,11 @@
         "position": 8
       }
     ],
-    "total_query_alerts": 101,
-    "total_singapore_alerts": 32,
-    "total_india_alerts": 41,
+    "total_query_alerts": 97,
+    "total_singapore_alerts": 31,
+    "total_india_alerts": 38,
     "total_page_alerts": 20,
-    "total_alerts": 121
+    "total_alerts": 117
   },
   "pages": [
     {
@@ -2172,13 +2100,7 @@
       "images_total": 5,
       "images_missing_dimensions": 0,
       "images_missing_lazy": 1,
-      "page1_zero_ctr": {
-        "page": "https://framez.sg/event-management-company-in-india",
-        "impressions": 42,
-        "clicks": 0,
-        "ctr": 0.0,
-        "position": 8.8
-      }
+      "page1_zero_ctr": null
     },
     {
       "url": "https://framez.sg/event-planner",
@@ -2365,7 +2287,13 @@
       "images_total": 4,
       "images_missing_dimensions": 0,
       "images_missing_lazy": 1,
-      "page1_zero_ctr": null
+      "page1_zero_ctr": {
+        "page": "https://framez.sg/get-in-touch",
+        "impressions": 195,
+        "clicks": 0,
+        "ctr": 0.0,
+        "position": 9.5
+      }
     },
     {
       "url": "https://framez.sg/book-a-demo",
@@ -2399,10 +2327,10 @@
       "images_missing_lazy": 1,
       "page1_zero_ctr": {
         "page": "https://framez.sg/book-a-demo",
-        "impressions": 9,
+        "impressions": 8,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 9.2
+        "position": 9.1
       }
     },
     {
@@ -2593,10 +2521,10 @@
       "images_missing_lazy": 1,
       "page1_zero_ctr": {
         "page": "https://framez.sg/experiential-brand-activations-framework",
-        "impressions": 8,
+        "impressions": 9,
         "clicks": 0,
         "ctr": 0.0,
-        "position": 7.9
+        "position": 7.3
       }
     },
     {
