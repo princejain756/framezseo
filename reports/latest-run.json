@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:33:33.890597+00:00",
+  "generated_at": "2026-12-24T04:18:34.408524+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": "https://framez.sg/llms.txt",
     "status": "ok",
     "message": "Synced llms.txt & llms-full.txt against 38 sitemap URLs and pinged IndexNow.",
-    "timestamp": "2026-12-23T19:30:06.678377+00:00",
+    "timestamp": "2026-12-24T04:15:06.121499+00:00",
     "target_urls": [
       "https://framez.sg/llms.txt",
       "https://framez.sg/llms-full.txt"
@@ -71,14 +71,14 @@
     "images_total": 326,
     "images_missing_dimensions": 1,
     "images_missing_lazy": 39,
-    "page1_zero_ctr_query_alerts": 97,
-    "page1_zero_ctr_page_alerts": 20,
-    "page1_zero_ctr_sgp_alerts": 31,
-    "page1_zero_ctr_ind_alerts": 38
+    "page1_zero_ctr_query_alerts": 94,
+    "page1_zero_ctr_page_alerts": 21,
+    "page1_zero_ctr_sgp_alerts": 30,
+    "page1_zero_ctr_ind_alerts": 39
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-23T19:31:38.976083+00:00",
+    "generated_at": "2026-12-24T04:16:34.302402+00:00",
     "total_urls": 38,
     "core_urls": 20,
     "guide_urls": 18,
@@ -103,14 +103,10 @@
   "gsc": "ok",
   "ga4": "ok",
   "deepseek": "ok",
-  "deepseek_latency": 58.56,
-  "deepseek_summary": "Singapore shows 5,689 impressions and 8 clicks at 0.0014 CTR and position 49.1, while India shows 2,645 impressions and 70 clicks at 0.0265 CTR and position 25.4. GEO/AEO readiness is 89.1, but Page-1 CTR hygiene scores 0.0, so today's priority is converting Singapore zero-click virtual event and Dinner and Dance impressions with title, meta, FAQ and internal link fixes.",
+  "deepseek_latency": 66.81,
+  "deepseek_summary": "Singapore shows 5617 impressions, 8 clicks, 0.0014 CTR, and average position 48.2, while India shows 2614 impressions, 69 clicks, 0.0264 CTR, and average position 25.1. GEO readiness is 89.1 with page-1 CTR hygiene at 0.0, so today's priority is fixing page-1 zero-CTR titles and meta for Singapore dinner and dance and Bangalore event planner queries.",
   "leads": {
     "verified_total": 10,
     "spam_blocked_total": 433
-  },
-  "git_sync": {
-    "status": "pushed",
-    "commit": "SEO daily automated sync: 2026-12-23 (ok)"
   }
 }
