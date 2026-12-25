@@ -1,77 +1,64 @@
 # DeepSeek v4.1 Flash Daily SEO & GEO Intelligence Summary
 **Date:** 2026-12-25 (Singapore Time)  
 **Provider / Model:** `commandcode` / `deepseek/deepseek-v4.1-flash`  
-**Generated:** 2026-12-24T19:34:01.928490+00:00  
+**Generated:** 2026-12-25T04:19:10.189865+00:00  
 
 ## Executive Summary
-Singapore shows 5,617 impressions and 8 clicks at 0.0014 CTR and position 48.2, while India shows 2,614 impressions and 69 clicks at 0.0264 CTR and position 25.1. GEO readiness is 89.1 with page1 CTR hygiene at 0.0, so today's priority is fixing zero-CTR page-1 titles and meta plus lazy-loading 39 images.
+Singapore shows 5,596 impressions and 8 clicks at 0.0014 CTR and position 47.7, while India shows 2,536 impressions and 57 clicks at 0.0225 CTR and position 24.7. GEO readiness is 89.1 with page-1 CTR hygiene at 0.0, so today's priority is fixing zero-CTR page-1 landing pages and Singapore virtual event and Dinner and Dance queries.
 
 ## Top Search Opportunities & CTR Enhancements
 1. **Query:** `virtual event company`
-   * **Current Metric:** 715 impressions, 0 clicks, 0.0 CTR, position 76.2 in Singapore
-   * **Target Page:** `/our-events-and-services`
-   * **Optimization:** Create a Singapore-specific virtual event service section with title tag 'Virtual Event Company Singapore | Framez', FAQ answers on hybrid event production, and internal links from /our-events-and-services to /get-in-touch.
+   * **Current Metric:** 701 impressions, 0 clicks, 0.0 CTR, position 76.0 (SGP)
+   * **Target Page:** `/event-management-company-in-singapore`
+   * **Optimization:** Rewrite title and meta to lead with Virtual Event Company Singapore, add FAQPage answers on hybrid and virtual event production, and inject internal links from /event-management-company-in-singapore and /corporate-event-management-company.
 2. **Query:** `dinner and dance event company singapore`
-   * **Current Metric:** 179 impressions, 0 clicks, 0.0 CTR, position 18.6 in Singapore
+   * **Current Metric:** 187 impressions, 0 clicks, 0.0 CTR, position 18.1 (SGP)
    * **Target Page:** `/dinner-and-dance-event-management-singapore`
-   * **Optimization:** Rewrite title and meta around 'Dinner and Dance event company Singapore', add FAQPage answers on emcee, AV and lucky draw, and link to /dinner-and-dance-event-management-singapore from /event-management-company-in-singapore.
-3. **Query:** `conference management company`
-   * **Current Metric:** 90 impressions, 0 clicks, 0.0 CTR, position 42.6 in Singapore
-   * **Target Page:** `/corporate-event-management-company`
-   * **Optimization:** Add a conference management H2 and FAQ block on /corporate-event-management-company with Singapore venue and AV proof points; link to /get-in-touch.
-4. **Query:** `event management companies in bangalore`
-   * **Current Metric:** 54 impressions, 0 clicks, 0.0 CTR, position 19.8 in India
+   * **Optimization:** Add exact-match H2 and FAQ, rewrite title and meta for Singapore Dinner and Dance buyers, and link from /event-management-company-in-singapore and /corporate-annual-day-and-awards-night-management.
+3. **Query:** `event management companies in bangalore`
+   * **Current Metric:** 54 impressions, 0 clicks, 0.0 CTR, position 19.8 (IND)
    * **Target Page:** `/event-planner`
-   * **Optimization:** Add Bangalore-specific title and meta plus FAQ on corporate event management companies in Bangalore; link from /event-planner to /get-in-touch.
-5. **Query:** `tech company event agency bangalore`
-   * **Current Metric:** 52 impressions, 0 clicks, 0.0 CTR, position 33.3 in India
-   * **Target Page:** `/corporate-event-management-company`
-   * **Optimization:** Add a tech company event agency Bangalore section with case-study style proof points and FAQ; internal link to /corporate-event-management-company.
-6. **Query:** `gala dinner event management company singapore`
-   * **Current Metric:** 24 impressions, 0 clicks, 0.0 CTR, position 9.4 in Singapore and global
-   * **Target Page:** `/dinner-and-dance-event-management-singapore`
-   * **Optimization:** Add gala dinner FAQ and title/meta variant on /dinner-and-dance-event-management-singapore; add internal link from /corporate-annual-day-and-awards-night-management.
-7. **Query:** `what's the typical budget for an office launch event in india for a singapore-headquartered regional business?`
-   * **Current Metric:** 21 impressions, 0 clicks, 0.0 CTR, position 3.1 globally
+   * **Optimization:** Add Bangalore-specific H2 and FAQ, include Koramangala address and tech office event scope, and link from /corporate-event-management-company.
+4. **Query:** `gala dinner event management company singapore`
+   * **Current Metric:** 28 impressions, 0 clicks, 0.0 CTR, position 9.7 (SGP)
+   * **Target Page:** `/corporate-annual-day-and-awards-night-management`
+   * **Optimization:** Rewrite title and meta to Gala Dinner Event Management Singapore, add FAQ on ballroom AV and awards night flow, and link to /dinner-and-dance-event-management-singapore.
+5. **Query:** `what's the typical budget for an office launch event in india for a singapore-headquartered regional business?`
+   * **Current Metric:** 20 impressions, 0 clicks, 0.0 CTR, position 3.0 (all)
    * **Target Page:** `/b2b-event-agency-rfp-evaluation-guide`
-   * **Optimization:** Add an answer-first FAQ explaining budget drivers without fixed figures, plus an internal link to /b2b-event-agency-rfp-evaluation-guide.
+   * **Optimization:** Add a structured FAQ answer covering cost drivers, RFP scope, and Singapore to India coordination without invented figures, then link to /event-planner.
+6. **Query:** `best event agencies in bangalore for tech companies`
+   * **Current Metric:** 10 impressions, 0 clicks, 0.0 CTR, position 9.5 (IND)
+   * **Target Page:** `/corporate-event-management-company`
+   * **Optimization:** Add H2 and FAQ for Bangalore tech company events, reference Koramangala HQ, and link to /event-planner.
 
 ## Generative Engine & AEO Citation Strategy
 * **Focus Engines:** ChatGPT Search, Perplexity AI, Google AI Overviews
 * **Recommended Schema:** `ProfessionalService and FAQPage`
-* **Citation Hook:** "Framez Events & Productions is a corporate event management and production company with a Singapore office at Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712, and an India headquarters in Koramangala, Bangalore."
-* **Target Entities:** Prudential Tower Singapore, Marina Bay Sands Expo, Singapore Tourism Board MICE, Koramangala Bangalore, Suntec Singapore Convention & Exhibition Centre
+* **Citation Hook:** "Framez Events & Productions is a B2B corporate event management and production company with a Singapore office at Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712, and an India headquarters in Koramangala, Bangalore."
+* **Target Entities:** Prudential Tower Singapore, Marina Bay Sands Expo, Singapore Tourism Board MICE, Koramangala Bangalore
 
 ## GEO Technical Remediations
-* **page1_ctr_hygiene_max10 scored 0.0 despite page-1 zero-CTR pages and queries.** (/get-in-touch, /get-to-know-us, /corporate-annual-day-and-awards-night-management, /corporate-event-case-studies, /b2b-event-agency-rfp-evaluation-guide, /experiential-brand-activations-framework, /corporate-product-launch-event-architecture): Rewrite title tags and meta descriptions with Singapore or Bangalore buyer intent and a direct inquiry CTA; add internal links from zero-CTR pages to /get-in-touch.
-* **images_missing_lazy: 39 images lack loading='lazy'.** (sitewide): Add loading='lazy' to the 39 below-fold images and keep above-fold hero images eager.
-* **images_missing_dimensions: 1 image lacks width and height attributes.** (sitewide): Add explicit width and height attributes to the single image missing dimensions to reduce layout shift.
-* **Page-1 zero-CTR queries at positions 3.1 to 9.7 need answer-first snippets.** (/event-planner, /dinner-and-dance-event-management-singapore, /corporate-event-management-company, /b2b-event-agency-rfp-evaluation-guide): Add concise FAQ answers and comparison tables for the exact zero-CTR queries, then link each answer block to /get-in-touch.
+* **page1_ctr_hygiene_max10 scored 0.0 with 12 page-1 zero-CTR landing pages** (/get-in-touch, /get-to-know-us, /corporate-annual-day-and-awards-night-management, /book-a-demo, /corporate-event-case-studies, /b2b-event-agency-rfp-evaluation-guide, /experiential-brand-activations-framework, /corporate-product-launch-event-architecture, https://itdachieversaward.framez.sg/, https://tssglobal.framez.sg/, https://qr-registration.framez.sg/, https://warriorclub2023.framez.sg/): Rewrite title tags and meta descriptions with clear Singapore or India service intent, add above-fold CTA and FAQ block, and add internal links from /event-management-company-in-singapore and /event-planner.
+* **images_missing_lazy 39 images across live pages** (sitewide): Add loading=lazy to below-fold images and keep hero images eager; verify no LCP image is lazy loaded.
+* **images_missing_dimensions 1 image** (sitewide): Add explicit width and height attributes or CSS aspect-ratio to the single image missing dimensions.
 
 ## Page Micro-Optimizations
 ### Target: `/event-management-company-in-singapore`
 * **Title:** `Corporate Event Management Singapore | Framez`
-* **Meta:** `Framez plans corporate events in Singapore from Prudential Tower. Request a proposal for conferences, D&D and launches.`
-* **Content Hook:** Add H2 'Corporate event management in Singapore for regional headquarters' with FAQ on venue AV, showcaller and Dinner and Dance production.
+* **Meta:** `Plan corporate events in Singapore with Framez. Venue sourcing, AV, emcee, and showcaller support. Contact our Prudential Tower office.`
+* **Content Hook:** Add H2 Corporate Event Management Singapore: Venue, AV and Showcaller Scope plus a paragraph naming Prudential Tower and Marina Bay Sands Expo.
 ### Target: `/dinner-and-dance-event-management-singapore`
 * **Title:** `Dinner and Dance Event Management Singapore | Framez`
-* **Meta:** `Plan a Singapore Dinner and Dance with Framez: emcee, AV, ballroom staging and lucky draw tech. Request a proposal.`
-* **Content Hook:** Add H2 'Dinner and Dance event company in Singapore: emcee and AV checklist' with FAQ on ballroom rigging, showcaller scripts and lucky draw flow.
+* **Meta:** `Plan a Singapore Dinner and Dance with emcee briefing, ballroom AV, lucky draw tech, and stage lighting. Request a Framez proposal.`
+* **Content Hook:** Add H2 Singapore Dinner and Dance Emcee and AV Checklist with showcaller cue timing, ballroom AV, and lucky draw tech.
 ### Target: `/event-planner`
 * **Title:** `Event Planner Bangalore | Corporate Event Agency | Framez`
-* **Meta:** `Framez is a corporate event planner in Bangalore and Singapore. Request a proposal for conferences, launches and annual days.`
-* **Content Hook:** Add H2 'Event planning process for Bangalore corporate teams' with FAQ on RFP scope, vendor selection and India office events.
-### Target: `/corporate-event-management-company`
-* **Title:** `Corporate Event Management Company | Framez`
-* **Meta:** `Framez delivers corporate event management in Singapore and Bangalore. Request a proposal for conferences, awards nights and product launches.`
-* **Content Hook:** Add H2 'Conference management company for Singapore and Bangalore buyers' with FAQ on conference AV, speaker management and venue sourcing.
-### Target: `/blog`
-* **Title:** `Event Agency Selection Guide | Framez Blog`
-* **Meta:** `Use the Framez blog to choose an event agency in Singapore or Bangalore. Read RFP, AV and Dinner and Dance planning guides.`
-* **Content Hook:** Add H2 'How to choose an event agency: Singapore and Bangalore checklist' with internal links to /b2b-event-agency-rfp-evaluation-guide and /get-in-touch.
+* **Meta:** `Framez plans corporate events in Bangalore from Koramangala. RFP support, venue sourcing, production, and on-ground delivery. Contact our India team.`
+* **Content Hook:** Add H2 Event Management Company in Bangalore for Tech and GCC Offices with Koramangala HQ details and RFP evaluation steps.
 
 ## Pre-Flight Guidance for Upcoming Wave
 **Target:** wave8_2026_12_28: singapore-dinner-and-dance-emcee-and-av-guide (Release Date: 2026-12-28)  
-* **Recommended H2 Topics:** Singapore Dinner and Dance emcee briefing checklist, Showcaller scripts and run-of-show for ballroom events, Ballroom AV and stage lighting specs for Singapore venues, Lucky draw technology and registration flow, Venue power, rigging and STP checks for Singapore ballrooms
-* **Local Entities:** Marina Bay Sands Expo, Suntec Singapore Convention & Exhibition Centre, Singapore Tourism Board MICE, Resorts World Sentosa, Singapore Expo
-* **Commercial CTA:** Request a Singapore Dinner and Dance production proposal with emcee, AV and showcaller scope.
+* **Recommended H2 Topics:** Singapore Dinner and Dance Emcee Briefing Checklist, Showcaller Scripts for Ballroom AV and Cue Timing, Lucky Draw Tech and Stage Lighting Specs for Singapore Ballrooms
+* **Local Entities:** Marina Bay Sands Expo, Singapore Tourism Board MICE, Suntec Singapore Convention & Exhibition Centre, Resorts World Sentosa
+* **Commercial CTA:** Request a Framez Dinner and Dance production review for your Singapore ballroom event.

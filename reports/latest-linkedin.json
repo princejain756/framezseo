@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-24T03:00:47.538143+00:00",
+  "generated_at": "2026-12-25T03:00:47.086685+00:00",
   "company_id": "31036893",
   "company_name": "Frame Events & Productions",
-  "followers_total": 4651,
+  "followers_total": 4652,
   "sources": {
     "content": {
       "type": "xls",
-      "file": "content__frame-events-productions_content_1798081216211.xls",
+      "file": "content__frame-events-productions_content_1798167616287.xls",
       "rows": 90,
       "posts": 7
     },
     "visitors": {
       "type": "xls",
-      "file": "visitors__frame-events-productions_visitors_1798081229770.xls",
+      "file": "visitors__frame-events-productions_visitors_1798167629526.xls",
       "rows": 90
     },
     "followers": {
       "type": "xls",
-      "file": "followers__frame-events-productions_followers_1798081242486.xls",
+      "file": "followers__frame-events-productions_followers_1798167642353.xls",
       "rows": 90
     }
   },
@@ -57,86 +57,86 @@
       "engagement_rate_pct": 5.73,
       "ctr_pct": 5.22,
       "data_range_available": {
-        "content_min": "2026-09-24",
-        "content_max": "2026-12-22"
+        "content_min": "2026-09-25",
+        "content_max": "2026-12-23"
       }
     },
     "last_30d": {
-      "start": "2026-11-25",
-      "end": "2026-12-24",
+      "start": "2026-11-26",
+      "end": "2026-12-25",
       "content": {
         "days_count": 28,
-        "start": "2026-11-25",
-        "end": "2026-12-24",
-        "impressions_organic": 3320,
+        "start": "2026-11-26",
+        "end": "2026-12-25",
+        "impressions_organic": 3346,
         "impressions_sponsored": 0,
-        "impressions_total": 3320,
-        "clicks_organic": 106,
+        "impressions_total": 3346,
+        "clicks_organic": 107,
         "clicks_sponsored": 0,
-        "clicks_total": 106,
-        "reactions_total": 12,
+        "clicks_total": 107,
+        "reactions_total": 13,
         "comments_total": 1,
         "reposts_total": -1
       },
       "visitors": {
         "days_count": 28,
-        "start": "2026-11-25",
-        "end": "2026-12-24",
-        "page_views_total": 380,
-        "unique_visitors_total": 137
+        "start": "2026-11-26",
+        "end": "2026-12-25",
+        "page_views_total": 393,
+        "unique_visitors_total": 138
       },
       "followers": {
         "days_count": 28,
-        "start": "2026-11-25",
-        "end": "2026-12-24",
-        "followers_organic": 69,
+        "start": "2026-11-26",
+        "end": "2026-12-25",
+        "followers_organic": 70,
         "followers_sponsored": 0,
-        "followers_total_new": 69
+        "followers_total_new": 70
       },
-      "engagement_rate_pct": 3.55,
-      "ctr_pct": 3.19,
+      "engagement_rate_pct": 3.59,
+      "ctr_pct": 3.2,
       "data_range_available": {
-        "content_min": "2026-09-24",
-        "content_max": "2026-12-22"
+        "content_min": "2026-09-25",
+        "content_max": "2026-12-23"
       }
     },
     "active_cycle": {
       "start": "2026-12-15",
       "end": "2027-01-15",
       "content": {
-        "days_count": 8,
+        "days_count": 9,
         "start": "2026-12-15",
         "end": "2027-01-15",
-        "impressions_organic": 476,
+        "impressions_organic": 552,
         "impressions_sponsored": 0,
-        "impressions_total": 476,
-        "clicks_organic": 17,
+        "impressions_total": 552,
+        "clicks_organic": 18,
         "clicks_sponsored": 0,
-        "clicks_total": 17,
-        "reactions_total": 0,
+        "clicks_total": 18,
+        "reactions_total": 1,
         "comments_total": 0,
         "reposts_total": 0
       },
       "visitors": {
-        "days_count": 8,
+        "days_count": 9,
         "start": "2026-12-15",
         "end": "2027-01-15",
-        "page_views_total": 96,
-        "unique_visitors_total": 34
+        "page_views_total": 119,
+        "unique_visitors_total": 42
       },
       "followers": {
-        "days_count": 8,
+        "days_count": 9,
         "start": "2026-12-15",
         "end": "2027-01-15",
-        "followers_organic": 20,
+        "followers_organic": 21,
         "followers_sponsored": 0,
-        "followers_total_new": 20
+        "followers_total_new": 21
       },
-      "engagement_rate_pct": 3.57,
-      "ctr_pct": 3.57,
+      "engagement_rate_pct": 3.44,
+      "ctr_pct": 3.26,
       "data_range_available": {
-        "content_min": "2026-09-24",
-        "content_max": "2026-12-22"
+        "content_min": "2026-09-25",
+        "content_max": "2026-12-23"
       }
     }
   },
@@ -145,13 +145,13 @@
       "created_date": "2026-12-11",
       "title": "𝑾𝒆'𝒓𝒆 𝑯𝒊𝒓𝒊𝒏𝒈! | 𝑺𝒆𝒏𝒊𝒐𝒓 2𝑫 𝑫𝒆𝒔𝒊𝒈𝒏𝒆𝒓 𝑳𝒐𝒄𝒂𝒕𝒊𝒐𝒏: 𝑩𝒆𝒏𝒈𝒂𝒍𝒖𝒓𝒖 𝑬𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒄𝒆: 5+ 𝒀𝒆𝒂𝒓𝒔 𝑰𝒏𝒅𝒖𝒔𝒕𝒓𝒚: 𝑬𝒗𝒆𝒏𝒕𝒔 & 𝑬𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒕𝒊𝒂𝒍 𝑴𝒂𝒓𝒌𝒆𝒕𝒊𝒏𝒈 𝐅𝐫𝐚𝐦𝐞 𝐄𝐯𝐞𝐧𝐭𝐬 & 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧𝐬 is looking for ",
       "post_type": "Organic",
-      "impressions": 2409,
-      "clicks": 54,
+      "impressions": 2452,
+      "clicks": 55,
       "ctr": 0.0224,
-      "reactions": 11,
+      "reactions": 12,
       "comments": 1,
       "reposts": 3,
-      "engagement_rate": 0.0286,
+      "engagement_rate": 0.029,
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7537114072262127616"
     }
   ],
@@ -173,26 +173,26 @@
       "created_date": "2026-10-29",
       "title": "𝐇𝐢𝐫𝐢𝐧𝐠: 𝐂𝐥𝐢𝐞𝐧𝐭 𝐒𝐞𝐫𝐯𝐢𝐜𝐢𝐧𝐠 𝐄𝐱𝐞𝐜𝐮𝐭𝐢𝐯𝐞 - 𝐄𝐯𝐞𝐧𝐭𝐬 📍 𝐁𝐚𝐧𝐠𝐚𝐥𝐨𝐫𝐞 | 1-4 𝐘𝐞𝐚𝐫𝐬 𝐨𝐟 𝐄𝐱𝐩𝐞𝐫𝐢𝐞𝐧𝐜𝐞 We are looking for a proactive and client-focused professional from the events",
       "post_type": "Organic",
-      "impressions": 2726,
-      "clicks": 112,
-      "ctr": 0.0411,
+      "impressions": 2731,
+      "clicks": 113,
+      "ctr": 0.0414,
       "reactions": 10,
       "comments": 7,
       "reposts": 2,
-      "engagement_rate": 0.0481,
+      "engagement_rate": 0.0483,
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7521549967963127808"
     },
     {
       "created_date": "2026-12-11",
       "title": "𝑾𝒆'𝒓𝒆 𝑯𝒊𝒓𝒊𝒏𝒈! | 𝑺𝒆𝒏𝒊𝒐𝒓 2𝑫 𝑫𝒆𝒔𝒊𝒈𝒏𝒆𝒓 𝑳𝒐𝒄𝒂𝒕𝒊𝒐𝒏: 𝑩𝒆𝒏𝒈𝒂𝒍𝒖𝒓𝒖 𝑬𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒄𝒆: 5+ 𝒀𝒆𝒂𝒓𝒔 𝑰𝒏𝒅𝒖𝒔𝒕𝒓𝒚: 𝑬𝒗𝒆𝒏𝒕𝒔 & 𝑬𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒕𝒊𝒂𝒍 𝑴𝒂𝒓𝒌𝒆𝒕𝒊𝒏𝒈 𝐅𝐫𝐚𝐦𝐞 𝐄𝐯𝐞𝐧𝐭𝐬 & 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧𝐬 is looking for ",
       "post_type": "Organic",
-      "impressions": 2409,
-      "clicks": 54,
+      "impressions": 2452,
+      "clicks": 55,
       "ctr": 0.0224,
-      "reactions": 11,
+      "reactions": 12,
       "comments": 1,
       "reposts": 3,
-      "engagement_rate": 0.0286,
+      "engagement_rate": 0.029,
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7537114072262127616"
     },
     {

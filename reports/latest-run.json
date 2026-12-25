@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:34:01.929094+00:00",
+  "generated_at": "2026-12-25T04:19:10.190235+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": null,
     "status": "ok",
     "message": "CWV & asset bloat audit saved for 38 URLs (0 legacy bloat hits).",
-    "timestamp": "2026-12-24T19:30:45.800082+00:00",
+    "timestamp": "2026-12-25T04:15:43.898796+00:00",
     "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/cwv-asset-audit.json",
     "urls_audited": 38,
     "legacy_bloat_hits_total": 0
@@ -44,14 +44,14 @@
     "images_total": 326,
     "images_missing_dimensions": 1,
     "images_missing_lazy": 39,
-    "page1_zero_ctr_query_alerts": 94,
-    "page1_zero_ctr_page_alerts": 21,
-    "page1_zero_ctr_sgp_alerts": 30,
-    "page1_zero_ctr_ind_alerts": 39
+    "page1_zero_ctr_query_alerts": 91,
+    "page1_zero_ctr_page_alerts": 22,
+    "page1_zero_ctr_sgp_alerts": 29,
+    "page1_zero_ctr_ind_alerts": 38
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-24T19:32:12.629136+00:00",
+    "generated_at": "2026-12-25T04:17:10.353490+00:00",
     "total_urls": 38,
     "core_urls": 20,
     "guide_urls": 18,
@@ -75,8 +75,8 @@
   "gsc": "ok",
   "ga4": "ok",
   "deepseek": "ok",
-  "deepseek_latency": 55.93,
-  "deepseek_summary": "Singapore shows 5,617 impressions and 8 clicks at 0.0014 CTR and position 48.2, while India shows 2,614 impressions and 69 clicks at 0.0264 CTR and position 25.1. GEO readiness is 89.1 with page1 CTR hygiene at 0.0, so today's priority is fixing zero-CTR page-1 titles and meta plus lazy-loading 39 images.",
+  "deepseek_latency": 65.28,
+  "deepseek_summary": "Singapore shows 5,596 impressions and 8 clicks at 0.0014 CTR and position 47.7, while India shows 2,536 impressions and 57 clicks at 0.0225 CTR and position 24.7. GEO readiness is 89.1 with page-1 CTR hygiene at 0.0, so today's priority is fixing zero-CTR page-1 landing pages and Singapore virtual event and Dinner and Dance queries.",
   "leads": {
     "verified_total": 10,
     "spam_blocked_total": 433

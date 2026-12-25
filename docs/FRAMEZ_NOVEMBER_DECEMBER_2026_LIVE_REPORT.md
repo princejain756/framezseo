@@ -16,9 +16,9 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 ### Headline Results
 - **Search Inventory:** **37 verified canonical pages** at cycle close on 14 December (up from 26 at end of October; **38 live today**), with **0 broken links** and **38/38** live pages tracked in Google Analytics 4.
 - **GEO & AEO Readiness Score:** **89.1 / 100**, with **100%** structured data compliance (`102/102` role checks), **0** render-blocking scripts, **0** images missing explicit dimensions, and full 37-page AI search directory alignment.
-- **Google Search Console (`2026-11-25 to 2026-12-22`):** **89 clicks** and **9,687 impressions** across search (Singapore up to **7 clicks / 6,304 impressions**; India at **69 clicks / 2,925 impressions** with average position improved to **26.5**).
-- **Website Traffic & Inquiries (GA4, 28 Days):** **765** active users, **819** sessions, **953** page views, **39** inquiry CTA clicks, and **10** tracked form lead events (plus **3** active users arriving from AI Assistants).
-- **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **4,651** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
+- **Google Search Console (`2026-11-26 to 2026-12-23`):** **77 clicks** and **9,569 impressions** across search (Singapore up to **7 clicks / 6,304 impressions**; India at **69 clicks / 2,925 impressions** with average position improved to **26.5**).
+- **Website Traffic & Inquiries (GA4, 28 Days):** **766** active users, **820** sessions, **954** page views, **39** inquiry CTA clicks, and **10** tracked form lead events (plus **3** active users arriving from AI Assistants).
+- **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **4,652** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
 - **Lead Pipeline & Security:** **7** verified corporate form inquiries received this cycle (**10** cumulative), with **433** spam bot submissions blocked.
 
 ---
@@ -47,26 +47,26 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 
 ---
 
-## 3. Google Search Console Performance (`2026-11-25 to 2026-12-22`)
+## 3. Google Search Console Performance (`2026-11-26 to 2026-12-23`)
 
 | Metric (28-Day Window) | Value |
 | --- | ---: |
-| **Total Organic Clicks** | **89** |
-| **Total Search Impressions** | **9,687** |
-| **Average CTR** | **0.92%** |
-| **Average Position** | **38.6** |
+| **Total Organic Clicks** | **77** |
+| **Total Search Impressions** | **9,569** |
+| **Average CTR** | **0.80%** |
+| **Average Position** | **38.3** |
 
 *Note:* Search Console reflects the latest verified 28-day window reported by Google (Google Search Console lags by approximately 2 days).
 
 ### 3.1 Geographic Breakdown (28 Days)
 | Market Code | Clicks | Impressions | CTR | Avg Position |
 | --- | ---: | ---: | ---: | ---: |
-| `IND` | 69 | 2,614 | 2.64% | 25.1 |
-| `SGP` | 8 | 5,617 | 0.14% | 48.2 |
-| `CAN` | 2 | 20 | 10.00% | 8.2 |
+| `IND` | 57 | 2,536 | 2.25% | 24.7 |
+| `SGP` | 8 | 5,596 | 0.14% | 47.7 |
+| `CAN` | 2 | 17 | 11.76% | 8.8 |
 | `PHL` | 2 | 25 | 8.00% | 10.8 |
 | `BGD` | 1 | 15 | 6.67% | 39.1 |
-| `DEU` | 1 | 44 | 2.27% | 27.5 |
+| `DEU` | 1 | 48 | 2.08% | 25.6 |
 | `IDN` | 1 | 24 | 4.17% | 15.1 |
 | `JPN` | 1 | 11 | 9.09% | 22.5 |
 | `KHM` | 1 | 2 | 50.00% | 1.0 |
@@ -75,32 +75,32 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 ### 3.2 Top Landing Pages in Google Search (28 Days)
 | Landing Page | Clicks | Impressions | CTR | Avg Position |
 | --- | ---: | ---: | ---: | ---: |
-| `https://framez.sg/` | 56 | 775 | 7.23% | 10.9 |
-| `https://framez.sg/our-events-and-services` | 8 | 1,406 | 0.57% | 73.8 |
-| `https://framez.sg/event-planner` | 6 | 1,473 | 0.41% | 23.4 |
-| `https://framez.sg/corporate-event-management-company` | 5 | 3,087 | 0.16% | 46.4 |
-| `https://framez.sg/about-us` | 2 | 251 | 0.80% | 11.3 |
-| `https://framez.sg/corporate-event-budget-planning-guide` | 2 | 94 | 2.13% | 9.5 |
-| `https://framez.sg/event-management-company-in-singapore` | 2 | 468 | 0.43% | 44.3 |
-| `https://framez.sg/singapore-corporate-event-planning-checklist` | 2 | 155 | 1.29% | 28.2 |
-| `https://framez.sg/annual-day-and-awards-night-planning-guide` | 1 | 167 | 0.60% | 13.3 |
+| `https://framez.sg/` | 51 | 759 | 6.72% | 11.1 |
+| `https://framez.sg/event-planner` | 6 | 1,419 | 0.42% | 22.6 |
+| `https://framez.sg/our-events-and-services` | 4 | 1,350 | 0.30% | 73.6 |
+| `https://framez.sg/corporate-event-management-company` | 3 | 3,047 | 0.10% | 46.6 |
+| `https://framez.sg/about-us` | 2 | 256 | 0.78% | 11.1 |
+| `https://framez.sg/corporate-event-budget-planning-guide` | 2 | 93 | 2.15% | 9.5 |
+| `https://framez.sg/event-management-company-in-singapore` | 2 | 468 | 0.43% | 44.7 |
+| `https://framez.sg/singapore-corporate-event-planning-checklist` | 2 | 153 | 1.31% | 28.9 |
 | `https://framez.sg/corporate-event-trends-singapore` | 1 | 8 | 12.50% | 5.8 |
+| `https://framez.sg/corporate-family-day-carnival-safety-logistics` | 1 | 14 | 7.14% | 25.4 |
 
 ### 3.3 Top Search Queries (28 Days)
 | Search Query | Clicks | Impressions | CTR | Avg Position |
 | --- | ---: | ---: | ---: | ---: |
-| `frame events and productions` | 19 | 131 | 14.50% | 3.0 |
-| `virtual event services india` | 5 | 5 | 100.00% | 48.8 |
-| `event management company in bangalore` | 3 | 42 | 7.14% | 16.2 |
-| `frame events` | 3 | 33 | 9.09% | 3.7 |
+| `frame events and productions` | 17 | 127 | 13.39% | 2.9 |
+| `event management company in bangalore` | 3 | 41 | 7.32% | 15.8 |
+| `frame events` | 3 | 33 | 9.09% | 3.9 |
 | `frames event management` | 3 | 17 | 17.65% | 1.0 |
-| `framez events` | 3 | 22 | 13.64% | 1.0 |
-| `online event hosting india` | 3 | 4 | 75.00% | 16.2 |
-| `framez` | 2 | 49 | 4.08% | 8.4 |
+| `framez` | 2 | 53 | 3.77% | 8.2 |
+| `framez events` | 2 | 21 | 9.52% | 1.0 |
+| `online event hosting india` | 2 | 3 | 66.67% | 16.3 |
+| `virtual event services india` | 2 | 2 | 100.00% | 54.5 |
 | `corporate event planners in bangalore` | 1 | 17 | 5.88% | 18.1 |
 | `corporate family day specialist` | 1 | 1 | 100.00% | 1.0 |
 | `digital event solutions india` | 1 | 1 | 100.00% | 15.0 |
-| `dinner and dance event management` | 1 | 13 | 7.69% | 9.2 |
+| `dinner and dance event management` | 1 | 16 | 6.25% | 8.9 |
 
 ---
 
@@ -108,56 +108,56 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 
 | Market | Clicks | Click Share | Impressions | Impression Share | CTR | Avg Position |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| **Singapore** | 8 | 9.0% | 5,617 | 58.0% | 0.14% | 48.2 |
-| **India** | 69 | 77.5% | 2,614 | 27.0% | 2.64% | 25.1 |
+| **Singapore** | 8 | 10.4% | 5,596 | 58.5% | 0.14% | 47.7 |
+| **India** | 57 | 74.0% | 2,536 | 26.5% | 2.25% | 24.7 |
 
 ### 4.1 Top Singapore Search Queries (28 Days)
 | Search Query | Clicks | Impressions | CTR | Avg Position | Ranking Page |
 | --- | ---: | ---: | ---: | ---: | --- |
-| `dinner and dance event management` | 1 | 12 | 8.33% | 9.8 | `https://framez.sg/dinner-and-dance-event-management-singapore` |
+| `dinner and dance event management` | 1 | 15 | 6.67% | 9.3 | `https://framez.sg/dinner-and-dance-event-management-singapore` |
 | `"gobusiness.co.nz" -site:gobusiness.co.nz -site:mbie.govt.nz -site:facebook.com -site:instagram.com -site:threads.com -site:threads.net -site:linkedin.com -site:x.com -site:twitter.com -site:tiktok.com -site:youtube.com -site:youtu.be -site:reddit.com -site:t.me -site:telegram.me -site:telegram.org -site:pinterest.com -site:vimeo.com` | 0 | 1 | 0.00% | 4.0 | `https://framez.sg/event-management-company-in-singapore` |
 | `3rd party meeting planning companies` | 0 | 2 | 0.00% | 26.0 | `https://framez.sg/corporate-event-management-company` |
 | `annual day` | 0 | 2 | 0.00% | 4.5 | `https://framez.sg/annual-day-and-awards-night-planning-guide` |
-| `award activities` | 0 | 8 | 0.00% | 34.1 | `https://framez.sg/annual-day-and-awards-night-planning-guide` |
+| `award activities` | 0 | 9 | 0.00% | 34.1 | `https://framez.sg/annual-day-and-awards-night-planning-guide` |
 | `award show planning` | 0 | 1 | 0.00% | 24.0 | `https://framez.sg/annual-day-and-awards-night-planning-guide` |
-| `award things to do` | 0 | 9 | 0.00% | 38.6 | `https://framez.sg/annual-day-and-awards-night-planning-guide` |
+| `award things to do` | 0 | 10 | 0.00% | 38.2 | `https://framez.sg/annual-day-and-awards-night-planning-guide` |
 | `awarding night` | 0 | 1 | 0.00% | 6.0 | `https://framez.sg/annual-day-and-awards-night-planning-guide` |
-| `awards and special events` | 0 | 1 | 0.00% | 39.0 | `https://framez.sg/annual-day-and-awards-night-planning-guide` |
-| `b2b event companies` | 0 | 3 | 0.00% | 31.7 | `https://framez.sg/event-management-company-in-singapore` |
+| `awards and special events` | 0 | 2 | 0.00% | 41.0 | `https://framez.sg/annual-day-and-awards-night-planning-guide` |
+| `b2b event companies` | 0 | 4 | 0.00% | 28.2 | `https://framez.sg/event-management-company-in-singapore` |
 | `b2b event management` | 0 | 4 | 0.00% | 61.8 | `https://framez.sg/blog` |
-| `b2b events agency` | 0 | 23 | 0.00% | 46.8 | `https://framez.sg/blog` |
+| `b2b events agency` | 0 | 25 | 0.00% | 47.4 | `https://framez.sg/blog` |
 
 ### 4.2 Top India Search Queries (28 Days)
 | Search Query | Clicks | Impressions | CTR | Avg Position | Ranking Page |
 | --- | ---: | ---: | ---: | ---: | --- |
-| `frame events and productions` | 18 | 116 | 15.52% | 1.0 | `https://framez.sg/` |
-| `virtual event services india` | 4 | 4 | 100.00% | 42.5 | `https://framez.sg/our-events-and-services` |
+| `frame events and productions` | 16 | 114 | 14.04% | 1.0 | `https://framez.sg/` |
 | `frames event management` | 3 | 16 | 18.75% | 1.0 | `https://framez.sg/` |
-| `framez events` | 3 | 19 | 15.79% | 1.0 | `https://framez.sg/` |
-| `online event hosting india` | 3 | 3 | 100.00% | 16.3 | `https://framez.sg/our-events-and-services` |
-| `event management company in bangalore` | 2 | 37 | 5.41% | 17.4 | `https://framez.sg/event-planner` |
+| `event management company in bangalore` | 2 | 36 | 5.56% | 16.9 | `https://framez.sg/event-planner` |
 | `frame events` | 2 | 10 | 20.00% | 1.0 | `https://framez.sg/` |
-| `framez` | 2 | 49 | 4.08% | 8.4 | `https://framez.sg/` |
+| `framez` | 2 | 53 | 3.77% | 8.2 | `https://framez.sg/` |
+| `framez events` | 2 | 18 | 11.11% | 1.0 | `https://framez.sg/` |
+| `online event hosting india` | 2 | 2 | 100.00% | 16.5 | `https://framez.sg/our-events-and-services` |
 | `corporate event planners in bangalore` | 1 | 17 | 5.88% | 18.1 | `https://framez.sg/event-planner` |
 | `event company in bangalore` | 1 | 2 | 50.00% | 10.0 | `https://framez.sg/event-planner` |
 | `event management companies in bangalore list` | 1 | 9 | 11.11% | 52.1 | `https://framez.sg/` |
-| `virtual event management india` | 1 | 1 | 100.00% | 37.0 | `https://framez.sg/corporate-event-management-company` |
+| `virtual event services india` | 1 | 1 | 100.00% | 35.0 | `https://framez.sg/corporate-event-management-company` |
+| `"ballroom" "bangalore"` | 0 | 1 | 0.00% | 6.0 | `https://framez.sg/corporate-annual-day-and-awards-night-management` |
 
 ### 4.3 High-Intent Page-1 Opportunities (Next Optimization Priority)
 These queries already rank on page 1 (position 10 or better) and represent immediate click-capture upside through sharpened headlines, answer-first copy, and structured FAQ snippets:
 
 | Search Query | Impressions | Avg Position |
 | --- | ---: | ---: |
-| `list event management companies in india experienced working with singapore-based apac regional hqs.` | 28 | 3.5 |
-| `gala dinner event management company singapore` | 24 | 9.4 |
-| `gala dinner event management company` | 23 | 8.0 |
-| `what's the typical budget for an office launch event in india for a singapore-headquartered regional business?` | 21 | 3.1 |
+| `gala dinner event management company singapore` | 28 | 9.7 |
+| `list event management companies in india experienced working with singapore-based apac regional hqs.` | 27 | 3.4 |
+| `gala dinner event management company` | 25 | 8.1 |
+| `what's the typical budget for an office launch event in india for a singapore-headquartered regional business?` | 20 | 3.0 |
 | `top event management companies in bangalore` | 17 | 9.7 |
 | `we run south and southeast asia out of singapore, including india, which indian event company should manage our india office events?` | 14 | 6.8 |
-| `what should i check when a venue claims full stp support?` | 12 | 6.0 |
+| `what should i check when a venue claims full stp support?` | 11 | 5.9 |
 | `best event agencies in bangalore for tech companies` | 10 | 9.5 |
-| `corporate event planner in bangalore` | 10 | 7.5 |
 | `"streaming targów" or "transmisja z targów" or "live stream exhibition"` | 9 | 6.1 |
+| `tss 2021` | 9 | 5.1 |
 
 ---
 
@@ -165,10 +165,10 @@ These queries already rank on page 1 (position 10 or better) and represent immed
 
 | GA4 Metric (Last 28 Days) | Value |
 | --- | ---: |
-| **Active Users** | **765** |
-| **New Users** | **747** |
-| **Total Sessions** | **819** |
-| **Page Views** | **953** |
+| **Active Users** | **766** |
+| **New Users** | **748** |
+| **Total Sessions** | **820** |
+| **Page Views** | **954** |
 | **Tracked Key Events (Lead Submissions)** | **10** |
 | **Inquiry CTA Clicks** | **39** |
 | **WhatsApp Clicks** | **1** |
@@ -177,7 +177,7 @@ These queries already rank on page 1 (position 10 or better) and represent immed
 ### 5.1 Traffic Acquisition Channels (28 Days)
 | Channel Group | Active Users | Sessions | Page Views |
 | --- | ---: | ---: | ---: |
-| Direct | 672 | 685 | 752 |
+| Direct | 673 | 686 | 753 |
 | Organic Search | 63 | 93 | 154 |
 | Organic Social | 16 | 16 | 23 |
 | Unassigned | 11 | 12 | 3 |
@@ -224,7 +224,7 @@ Overall live website readiness score: **89.1 / 100** across **38** verified cano
 
 Sourced from official LinkedIn Page Analytics for Frame Events & Productions (**2026-11-14 to 2026-12-14**, full 31-day window, 100% organic with zero paid spend).
 
-- **Total Page Followers:** **4,651** (**+89** new organic followers this cycle)
+- **Total Page Followers:** **4,652** (**+89** new organic followers this cycle)
 
 | LinkedIn Metric | 14 Nov to 14 Dec 2026 | Context |
 | --- | ---: | --- |
@@ -241,7 +241,7 @@ Sourced from official LinkedIn Page Analytics for Frame Events & Productions (**
 ### 7.1 Top LinkedIn Post Published in Cycle
 | Date | Post Summary | Type | Impressions | Clicks | Reactions | Comments | Reposts | Eng. Rate |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-11 | We're Hiring! / Senior 2D Designer Location: Bengaluru Experience: 5+ Years Industry: Events... | Organic | 2,409 | 54 | 11 | 1 | 3 | 2.86% |
+| 2026-12-11 | We're Hiring! / Senior 2D Designer Location: Bengaluru Experience: 5+ Years Industry: Events... | Organic | 2,452 | 55 | 12 | 1 | 3 | 2.90% |
 
 ---
 

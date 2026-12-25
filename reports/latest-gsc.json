@@ -1,6 +1,6 @@
 {
   "status": "ok",
-  "generated_at": "2026-12-24T19:32:12.746933+00:00",
+  "generated_at": "2026-12-25T04:17:10.514042+00:00",
   "property": "sc-domain:framez.sg",
   "sitemaps": [
     {
@@ -33,30 +33,30 @@
     }
   ],
   "window_7d": {
-    "start": "2026-12-16",
-    "end": "2026-12-22",
+    "start": "2026-12-17",
+    "end": "2026-12-23",
     "totals": {
       "rows": [
         {
-          "clicks": 11,
-          "impressions": 1380,
-          "ctr": 0.007971014492753623,
-          "position": 27.28768115942029
+          "clicks": 12,
+          "impressions": 1488,
+          "ctr": 0.008064516129032258,
+          "position": 29.065188172043012
         }
       ],
       "responseAggregationType": "byProperty"
     }
   },
   "window_28d": {
-    "start": "2026-11-25",
-    "end": "2026-12-22",
+    "start": "2026-11-26",
+    "end": "2026-12-23",
     "totals": {
       "rows": [
         {
-          "clicks": 89,
-          "impressions": 9687,
-          "ctr": 0.009187570971404976,
-          "position": 38.58346237225147
+          "clicks": 77,
+          "impressions": 9569,
+          "ctr": 0.008046817849305048,
+          "position": 38.29229804577281
         }
       ],
       "responseAggregationType": "byProperty"
@@ -67,28 +67,28 @@
           "keys": [
             "ind"
           ],
-          "clicks": 69,
-          "impressions": 2614,
-          "ctr": 0.026396327467482786,
-          "position": 25.126243305279264
+          "clicks": 57,
+          "impressions": 2536,
+          "ctr": 0.022476340694006308,
+          "position": 24.71608832807571
         },
         {
           "keys": [
             "sgp"
           ],
           "clicks": 8,
-          "impressions": 5617,
-          "ctr": 0.001424247819120527,
-          "position": 48.15915969378672
+          "impressions": 5596,
+          "ctr": 0.0014295925661186562,
+          "position": 47.69317369549678
         },
         {
           "keys": [
             "can"
           ],
           "clicks": 2,
-          "impressions": 20,
-          "ctr": 0.1,
-          "position": 8.15
+          "impressions": 17,
+          "ctr": 0.11764705882352941,
+          "position": 8.764705882352942
         },
         {
           "keys": [
@@ -113,9 +113,9 @@
             "deu"
           ],
           "clicks": 1,
-          "impressions": 44,
-          "ctr": 0.022727272727272728,
-          "position": 27.5
+          "impressions": 48,
+          "ctr": 0.020833333333333332,
+          "position": 25.625
         },
         {
           "keys": [
@@ -167,9 +167,9 @@
             "usa"
           ],
           "clicks": 1,
-          "impressions": 584,
-          "ctr": 0.0017123287671232876,
-          "position": 20.34417808219178
+          "impressions": 574,
+          "ctr": 0.0017421602787456446,
+          "position": 20
         },
         {
           "keys": [
@@ -194,9 +194,9 @@
             "are"
           ],
           "clicks": 0,
-          "impressions": 48,
+          "impressions": 46,
           "ctr": 0,
-          "position": 18.520833333333332
+          "position": 18.847826086956523
         },
         {
           "keys": [
@@ -221,9 +221,9 @@
             "aus"
           ],
           "clicks": 0,
-          "impressions": 40,
+          "impressions": 41,
           "ctr": 0,
-          "position": 23.925
+          "position": 24.414634146341463
         },
         {
           "keys": [
@@ -342,28 +342,19 @@
           "keys": [
             "frame events and productions"
           ],
-          "clicks": 19,
-          "impressions": 131,
-          "ctr": 0.1450381679389313,
-          "position": 3.0076335877862594
-        },
-        {
-          "keys": [
-            "virtual event services india"
-          ],
-          "clicks": 5,
-          "impressions": 5,
-          "ctr": 1,
-          "position": 48.8
+          "clicks": 17,
+          "impressions": 127,
+          "ctr": 0.13385826771653545,
+          "position": 2.9133858267716537
         },
         {
           "keys": [
             "event management company in bangalore"
           ],
           "clicks": 3,
-          "impressions": 42,
-          "ctr": 0.07142857142857142,
-          "position": 16.214285714285715
+          "impressions": 41,
+          "ctr": 0.07317073170731707,
+          "position": 15.75609756097561
         },
         {
           "keys": [
@@ -372,7 +363,7 @@
           "clicks": 3,
           "impressions": 33,
           "ctr": 0.09090909090909091,
-          "position": 3.727272727272727
+          "position": 3.9393939393939394
         },
         {
           "keys": [
@@ -385,30 +376,39 @@
         },
         {
           "keys": [
+            "framez"
+          ],
+          "clicks": 2,
+          "impressions": 53,
+          "ctr": 0.03773584905660377,
+          "position": 8.226415094339622
+        },
+        {
+          "keys": [
             "framez events"
           ],
-          "clicks": 3,
-          "impressions": 22,
-          "ctr": 0.13636363636363635,
+          "clicks": 2,
+          "impressions": 21,
+          "ctr": 0.09523809523809523,
           "position": 1
         },
         {
           "keys": [
             "online event hosting india"
           ],
-          "clicks": 3,
-          "impressions": 4,
-          "ctr": 0.75,
-          "position": 16.25
+          "clicks": 2,
+          "impressions": 3,
+          "ctr": 0.6666666666666666,
+          "position": 16.333333333333336
         },
         {
           "keys": [
-            "framez"
+            "virtual event services india"
           ],
           "clicks": 2,
-          "impressions": 49,
-          "ctr": 0.04081632653061224,
-          "position": 8.408163265306122
+          "impressions": 2,
+          "ctr": 1,
+          "position": 54.5
         },
         {
           "keys": [
@@ -442,9 +442,9 @@
             "dinner and dance event management"
           ],
           "clicks": 1,
-          "impressions": 13,
-          "ctr": 0.07692307692307693,
-          "position": 9.23076923076923
+          "impressions": 16,
+          "ctr": 0.0625,
+          "position": 8.9375
         },
         {
           "keys": [
@@ -463,24 +463,6 @@
           "impressions": 9,
           "ctr": 0.1111111111111111,
           "position": 52.111111111111114
-        },
-        {
-          "keys": [
-            "virtual event management india"
-          ],
-          "clicks": 1,
-          "impressions": 1,
-          "ctr": 1,
-          "position": 37
-        },
-        {
-          "keys": [
-            "virtual events platform india"
-          ],
-          "clicks": 1,
-          "impressions": 1,
-          "ctr": 1,
-          "position": 49
         },
         {
           "keys": [
@@ -577,9 +559,18 @@
             "4d event planning process agency"
           ],
           "clicks": 0,
-          "impressions": 26,
+          "impressions": 24,
           "ctr": 0,
-          "position": 28.807692307692307
+          "position": 27.5
+        },
+        {
+          "keys": [
+            "activations & experiential marketing technology hire"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 44
         },
         {
           "keys": [
@@ -613,9 +604,9 @@
             "award activities"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 9,
           "ctr": 0,
-          "position": 34.125
+          "position": 34.111111111111114
         },
         {
           "keys": [
@@ -631,9 +622,9 @@
             "award things to do"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 10,
           "ctr": 0,
-          "position": 38.55555555555556
+          "position": 38.2
         },
         {
           "keys": [
@@ -649,27 +640,18 @@
             "awards and special events"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 39
+          "position": 41
         },
         {
           "keys": [
             "awards night event planner"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 4,
           "ctr": 0,
-          "position": 30.666666666666668
-        },
-        {
-          "keys": [
-            "awards night management"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 28
+          "position": 38.75
         },
         {
           "keys": [
@@ -685,9 +667,9 @@
             "b2b event companies"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 4,
           "ctr": 0,
-          "position": 31.666666666666668
+          "position": 28.25
         },
         {
           "keys": [
@@ -703,9 +685,9 @@
             "b2b events agency"
           ],
           "clicks": 0,
-          "impressions": 23,
+          "impressions": 25,
           "ctr": 0,
-          "position": 46.82608695652174
+          "position": 47.44
         },
         {
           "keys": [
@@ -910,9 +892,9 @@
             "companies in koramangala bangalore"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 102
+          "position": 105
         },
         {
           "keys": [
@@ -973,27 +955,27 @@
             "conference and event management services"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 11,
           "ctr": 0,
-          "position": 35.333333333333336
+          "position": 35.81818181818182
         },
         {
           "keys": [
             "conference event companies"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 6,
           "ctr": 0,
-          "position": 34
+          "position": 34.166666666666664
         },
         {
           "keys": [
             "conference event management companies"
           ],
           "clicks": 0,
-          "impressions": 32,
+          "impressions": 31,
           "ctr": 0,
-          "position": 36.6875
+          "position": 36.774193548387096
         },
         {
           "keys": [
@@ -1009,27 +991,27 @@
             "conference event planner"
           ],
           "clicks": 0,
-          "impressions": 23,
+          "impressions": 20,
           "ctr": 0,
-          "position": 47.130434782608695
+          "position": 49.55
         },
         {
           "keys": [
             "conference event planners"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 55.5
+          "position": 51.42857142857143
         },
         {
           "keys": [
             "conference event planning companies"
           ],
           "clicks": 0,
-          "impressions": 28,
+          "impressions": 26,
           "ctr": 0,
-          "position": 41
+          "position": 41.07692307692308
         },
         {
           "keys": [
@@ -1045,9 +1027,9 @@
             "conference management companies"
           ],
           "clicks": 0,
-          "impressions": 24,
+          "impressions": 26,
           "ctr": 0,
-          "position": 46.875
+          "position": 45.42307692307692
         },
         {
           "keys": [
@@ -1063,9 +1045,9 @@
             "conference management company"
           ],
           "clicks": 0,
-          "impressions": 90,
+          "impressions": 96,
           "ctr": 0,
-          "position": 42.6
+          "position": 42.822916666666664
         },
         {
           "keys": [
@@ -1081,9 +1063,9 @@
             "conference management services"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 10,
           "ctr": 0,
-          "position": 29.272727272727273
+          "position": 30.9
         },
         {
           "keys": [
@@ -1101,7 +1083,7 @@
           "clicks": 0,
           "impressions": 35,
           "ctr": 0,
-          "position": 53.114285714285714
+          "position": 52.628571428571426
         },
         {
           "keys": [
@@ -1135,9 +1117,9 @@
             "conference planning companies"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 29.625
+          "position": 29.857142857142858
         },
         {
           "keys": [
@@ -1153,18 +1135,18 @@
             "conference registration companies"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 27
+          "position": 26
         },
         {
           "keys": [
             "conference registration company"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 39.333333333333336
+          "position": 37.5
         },
         {
           "keys": [
@@ -1198,27 +1180,27 @@
             "corporate conference agency"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 6,
           "ctr": 0,
-          "position": 18
+          "position": 20.333333333333332
         },
         {
           "keys": [
             "corporate conference event management"
           ],
           "clicks": 0,
-          "impressions": 15,
+          "impressions": 14,
           "ctr": 0,
-          "position": 33.2
+          "position": 33.07142857142857
         },
         {
           "keys": [
             "corporate conference management"
           ],
           "clicks": 0,
-          "impressions": 27,
+          "impressions": 32,
           "ctr": 0,
-          "position": 47.81481481481482
+          "position": 47.78125
         },
         {
           "keys": [
@@ -1252,18 +1234,18 @@
             "corporate event agencies"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 4,
           "ctr": 0,
-          "position": 34.4
+          "position": 34.5
         },
         {
           "keys": [
             "corporate event agency"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 12,
           "ctr": 0,
-          "position": 39.714285714285715
+          "position": 40
         },
         {
           "keys": [
@@ -1279,18 +1261,18 @@
             "corporate event companies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 26
+          "position": 17.142857142857142
         },
         {
           "keys": [
             "corporate event company singapore"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 51.666666666666664
+          "position": 55.5
         },
         {
           "keys": [
@@ -1315,9 +1297,9 @@
             "corporate event management companies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 24,
+          "impressions": 22,
           "ctr": 0,
-          "position": 22.833333333333332
+          "position": 19.045454545454547
         },
         {
           "keys": [
@@ -1333,7 +1315,7 @@
             "corporate event management companies that provides end to end services in asia"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 4,
           "ctr": 0,
           "position": 1
         },
@@ -1342,9 +1324,9 @@
             "corporate event management company"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 9,
           "ctr": 0,
-          "position": 40.63636363636363
+          "position": 43.44444444444444
         },
         {
           "keys": [
@@ -1387,9 +1369,9 @@
             "corporate event management company in india for us companies"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 16,
           "ctr": 0,
-          "position": 12.785714285714286
+          "position": 12.0625
         },
         {
           "keys": [
@@ -1429,21 +1411,30 @@
         },
         {
           "keys": [
+            "corporate event management services"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 28
+        },
+        {
+          "keys": [
             "corporate event management singapore"
           ],
           "clicks": 0,
-          "impressions": 77,
+          "impressions": 74,
           "ctr": 0,
-          "position": 43
+          "position": 43.82432432432432
         },
         {
           "keys": [
             "corporate event management solutions"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 20
+          "position": 16
         },
         {
           "keys": [
@@ -1468,9 +1459,9 @@
             "corporate event organisers in bangalore"
           ],
           "clicks": 0,
-          "impressions": 30,
+          "impressions": 28,
           "ctr": 0,
-          "position": 26.5
+          "position": 26.357142857142858
         },
         {
           "keys": [
@@ -1513,36 +1504,36 @@
             "corporate event planner in bangalore"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 7,
           "ctr": 0,
-          "position": 7.5
+          "position": 7.714285714285714
         },
         {
           "keys": [
             "corporate event planning"
           ],
           "clicks": 0,
-          "impressions": 37,
+          "impressions": 35,
           "ctr": 0,
-          "position": 51.891891891891895
+          "position": 52.25714285714286
         },
         {
           "keys": [
             "corporate event planning and marketing services market"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 45.375
+          "position": 45.42857142857143
         },
         {
           "keys": [
             "corporate event planning company"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 30.75
+          "position": 30.571428571428573
         },
         {
           "keys": [
@@ -1558,18 +1549,18 @@
             "corporate event production"
           ],
           "clicks": 0,
-          "impressions": 21,
+          "impressions": 20,
           "ctr": 0,
-          "position": 46.666666666666664
+          "position": 47.75
         },
         {
           "keys": [
             "corporate event production quote"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 13.5
+          "position": 13.428571428571429
         },
         {
           "keys": [
@@ -1585,9 +1576,9 @@
             "corporate event roi strategies"
           ],
           "clicks": 0,
-          "impressions": 36,
+          "impressions": 34,
           "ctr": 0,
-          "position": 68.27777777777777
+          "position": 68.52941176470588
         },
         {
           "keys": [
@@ -1605,7 +1596,7 @@
           "clicks": 0,
           "impressions": 3,
           "ctr": 0,
-          "position": 19
+          "position": 21.333333333333332
         },
         {
           "keys": [
@@ -1630,9 +1621,9 @@
             "corporate events agency"
           ],
           "clicks": 0,
-          "impressions": 81,
+          "impressions": 76,
           "ctr": 0,
-          "position": 54.5679012345679
+          "position": 54.078947368421055
         },
         {
           "keys": [
@@ -1654,21 +1645,12 @@
         },
         {
           "keys": [
-            "corporate events management company"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 29
-        },
-        {
-          "keys": [
             "corporate events market"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "position": 41
+          "position": 41.833333333333336
         },
         {
           "keys": [
@@ -1702,9 +1684,9 @@
             "corporate luxury event market"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 40
+          "position": 40.57142857142857
         },
         {
           "keys": [
@@ -1720,9 +1702,9 @@
             "corporate meeting planning checklist"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 4,
           "ctr": 0,
-          "position": 15.8
+          "position": 15
         },
         {
           "keys": [
@@ -1747,9 +1729,9 @@
             "counting the attendance at your special event is a measurement of"
           ],
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 13,
           "ctr": 0,
-          "position": 45.5
+          "position": 45.38461538461539
         },
         {
           "keys": [
@@ -1774,7 +1756,7 @@
             "customizable event planning packages"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
           "position": 70
         },
@@ -1792,9 +1774,9 @@
             "d&d event company singapore"
           ],
           "clicks": 0,
-          "impressions": 63,
+          "impressions": 64,
           "ctr": 0,
-          "position": 37.84126984126984
+          "position": 37.46875
         },
         {
           "keys": [
@@ -1819,18 +1801,18 @@
             "digital event company"
           ],
           "clicks": 0,
-          "impressions": 35,
+          "impressions": 34,
           "ctr": 0,
-          "position": 49.714285714285715
+          "position": 51.76470588235294
         },
         {
           "keys": [
             "digital event production company"
           ],
           "clicks": 0,
-          "impressions": 17,
+          "impressions": 16,
           "ctr": 0,
-          "position": 30.647058823529413
+          "position": 30.75
         },
         {
           "keys": [
@@ -1846,18 +1828,18 @@
             "dinner and dance event company"
           ],
           "clicks": 0,
-          "impressions": 162,
+          "impressions": 169,
           "ctr": 0,
-          "position": 16.790123456790123
+          "position": 16.449704142011832
         },
         {
           "keys": [
             "dinner and dance event company singapore"
           ],
           "clicks": 0,
-          "impressions": 194,
+          "impressions": 202,
           "ctr": 0,
-          "position": 18.737113402061855
+          "position": 18.306930693069308
         },
         {
           "keys": [
@@ -1873,54 +1855,54 @@
             "dinner and dance event organiser"
           ],
           "clicks": 0,
-          "impressions": 35,
+          "impressions": 38,
           "ctr": 0,
-          "position": 11.82857142857143
+          "position": 11.236842105263158
         },
         {
           "keys": [
             "dinner and dance event organizer"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 17,
           "ctr": 0,
-          "position": 12.214285714285714
+          "position": 12.176470588235293
         },
         {
           "keys": [
             "dinner and dance event planner"
           ],
           "clicks": 0,
-          "impressions": 72,
+          "impressions": 77,
           "ctr": 0,
-          "position": 17.805555555555557
+          "position": 17.493506493506494
         },
         {
           "keys": [
             "dinner and dance event planner singapore"
           ],
           "clicks": 0,
-          "impressions": 121,
+          "impressions": 129,
           "ctr": 0,
-          "position": 19.793388429752067
+          "position": 19.147286821705425
         },
         {
           "keys": [
             "dinner and dance organiser"
           ],
           "clicks": 0,
-          "impressions": 53,
+          "impressions": 55,
           "ctr": 0,
-          "position": 22.264150943396228
+          "position": 22.30909090909091
         },
         {
           "keys": [
             "dinner and dance organiser singapore"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 20,
           "ctr": 0,
-          "position": 14.68421052631579
+          "position": 14.35
         },
         {
           "keys": [
@@ -1954,36 +1936,36 @@
             "dinner and dance planning service"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 11,
           "ctr": 0,
-          "position": 16.88888888888889
+          "position": 15.181818181818182
         },
         {
           "keys": [
             "dinner and dance singapore"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 7,
           "ctr": 0,
-          "position": 9.5
+          "position": 9.571428571428571
         },
         {
           "keys": [
             "dinner and dance venue"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 6,
           "ctr": 0,
-          "position": 7.5
+          "position": 8
         },
         {
           "keys": [
             "dinner and dance venue singapore"
           ],
           "clicks": 0,
-          "impressions": 15,
+          "impressions": 17,
           "ctr": 0,
-          "position": 18.466666666666665
+          "position": 19.41176470588235
         },
         {
           "keys": [
@@ -2002,15 +1984,6 @@
           "impressions": 1,
           "ctr": 0,
           "position": 31
-        },
-        {
-          "keys": [
-            "dreamz productions events management sdn bhd"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 54
         },
         {
           "keys": [
@@ -2044,9 +2017,9 @@
             "end to end event production india"
           ],
           "clicks": 0,
-          "impressions": 16,
+          "impressions": 15,
           "ctr": 0,
-          "position": 40.25
+          "position": 40.6
         },
         {
           "keys": [
@@ -2089,9 +2062,9 @@
             "event agency"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 9,
           "ctr": 0,
-          "position": 48
+          "position": 49.666666666666664
         },
         {
           "keys": [
@@ -2152,9 +2125,9 @@
             "event companies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 19,
           "ctr": 0,
-          "position": 23.75
+          "position": 24.94736842105263
         },
         {
           "keys": [
@@ -2179,9 +2152,9 @@
             "event company for dinner and dance"
           ],
           "clicks": 0,
-          "impressions": 57,
+          "impressions": 61,
           "ctr": 0,
-          "position": 23.614035087719298
+          "position": 22.65573770491803
         },
         {
           "keys": [
@@ -2260,9 +2233,9 @@
             "event management agencies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 3,
           "ctr": 0,
-          "position": 32
+          "position": 15.666666666666666
         },
         {
           "keys": [
@@ -2278,9 +2251,9 @@
             "event management agency"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 71
+          "position": 61
         },
         {
           "keys": [
@@ -2314,9 +2287,9 @@
             "event management bangalore"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 20.05263157894737
+          "position": 21.11111111111111
         },
         {
           "keys": [
@@ -2365,15 +2338,6 @@
         },
         {
           "keys": [
-            "event management companies in india"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 81
-        },
-        {
-          "keys": [
             "event management companies in singapore"
           ],
           "clicks": 0,
@@ -2413,9 +2377,9 @@
             "event management company in india"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 40.5
+          "position": 34.714285714285715
         },
         {
           "keys": [
@@ -2428,21 +2392,21 @@
         },
         {
           "keys": [
+            "event management company in india for singapore companies"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "keys": [
             "event management company in india for us companies"
           ],
           "clicks": 0,
           "impressions": 10,
           "ctr": 0,
           "position": 12.7
-        },
-        {
-          "keys": [
-            "event management company in singapore"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 26
         },
         {
           "keys": [
@@ -2548,27 +2512,18 @@
             "event management website"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 9,
           "ctr": 0,
-          "position": 37.63636363636363
+          "position": 38.111111111111114
         },
         {
           "keys": [
             "event management websites"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 3,
           "ctr": 0,
-          "position": 16
-        },
-        {
-          "keys": [
-            "event marketing agencies"
-          ],
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 5.5
+          "position": 11.333333333333334
         },
         {
           "keys": [
@@ -2611,27 +2566,27 @@
             "event marketing companies in india"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 30.36842105263158
+          "position": 30.666666666666668
         },
         {
           "keys": [
             "event marketing companies india"
           ],
           "clicks": 0,
-          "impressions": 21,
+          "impressions": 19,
           "ctr": 0,
-          "position": 34.666666666666664
+          "position": 34.89473684210526
         },
         {
           "keys": [
             "event marketing company"
           ],
           "clicks": 0,
-          "impressions": 26,
+          "impressions": 25,
           "ctr": 0,
-          "position": 36.30769230769231
+          "position": 36.68
         },
         {
           "keys": [
@@ -2665,9 +2620,9 @@
             "event marketing solution"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 4,
           "ctr": 0,
-          "position": 42.6
+          "position": 40.75
         },
         {
           "keys": [
@@ -2701,9 +2656,9 @@
             "event measurement"
           ],
           "clicks": 0,
-          "impressions": 38,
+          "impressions": 39,
           "ctr": 0,
-          "position": 48.81578947368421
+          "position": 48.94871794871795
         },
         {
           "keys": [
@@ -2734,12 +2689,12 @@
         },
         {
           "keys": [
-            "event organisers website"
+            "event organisers sg"
           ],
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 56
+          "position": 12
         },
         {
           "keys": [
@@ -2785,15 +2740,6 @@
           "impressions": 1,
           "ctr": 0,
           "position": 28
-        },
-        {
-          "keys": [
-            "event planner"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 1
         },
         {
           "keys": [
@@ -2854,9 +2800,9 @@
             "event planning agency"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 9,
           "ctr": 0,
-          "position": 24.7
+          "position": 25
         },
         {
           "keys": [
@@ -2941,6 +2887,15 @@
         },
         {
           "keys": [
+            "event production companies"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "keys": [
             "event production companies in bangalore"
           ],
           "clicks": 0,
@@ -2971,9 +2926,9 @@
             "event resources"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 4,
           "ctr": 0,
-          "position": 62.5
+          "position": 65.5
         },
         {
           "keys": [
@@ -3022,12 +2977,21 @@
         },
         {
           "keys": [
+            "event software companies"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 65
+        },
+        {
+          "keys": [
             "event strategy and creative agency"
           ],
           "clicks": 0,
-          "impressions": 16,
+          "impressions": 15,
           "ctr": 0,
-          "position": 51.9375
+          "position": 52.333333333333336
         },
         {
           "keys": [
@@ -3036,16 +3000,16 @@
           "clicks": 0,
           "impressions": 47,
           "ctr": 0,
-          "position": 43.87234042553192
+          "position": 44.723404255319146
         },
         {
           "keys": [
             "event technology company"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 29
+          "position": 28.944444444444443
         },
         {
           "keys": [
@@ -3115,9 +3079,9 @@
             "events marketing agency"
           ],
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 19,
           "ctr": 0,
-          "position": 44.5
+          "position": 44.63157894736842
         },
         {
           "keys": [
@@ -3133,9 +3097,9 @@
             "events marketing company"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 35.421052631578945
+          "position": 35.833333333333336
         },
         {
           "keys": [
@@ -3178,9 +3142,9 @@
             "exhibition management"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 10,
           "ctr": 0,
-          "position": 66
+          "position": 67.6
         },
         {
           "keys": [
@@ -3198,7 +3162,7 @@
           "clicks": 0,
           "impressions": 23,
           "ctr": 0,
-          "position": 44.869565217391305
+          "position": 45.82608695652174
         },
         {
           "keys": [
@@ -3448,45 +3412,45 @@
             "gala dinner event company"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 11,
           "ctr": 0,
-          "position": 11.75
+          "position": 12
         },
         {
           "keys": [
             "gala dinner event company singapore"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 8.5
+          "position": 9
         },
         {
           "keys": [
             "gala dinner event management company"
           ],
           "clicks": 0,
-          "impressions": 23,
+          "impressions": 25,
           "ctr": 0,
-          "position": 8
+          "position": 8.08
         },
         {
           "keys": [
             "gala dinner event management company singapore"
           ],
           "clicks": 0,
-          "impressions": 24,
+          "impressions": 28,
           "ctr": 0,
-          "position": 9.416666666666666
+          "position": 9.678571428571429
         },
         {
           "keys": [
             "gala dinner event planner singapore"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 7,
           "ctr": 0,
-          "position": 13.166666666666666
+          "position": 12.714285714285714
         },
         {
           "keys": [
@@ -3513,25 +3477,25 @@
           "clicks": 0,
           "impressions": 28,
           "ctr": 0,
-          "position": 39.5
+          "position": 38.892857142857146
         },
         {
           "keys": [
             "global event agencies in india"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "position": 51.57142857142857
+          "position": 44.5
         },
         {
           "keys": [
             "global event agency"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 9,
           "ctr": 0,
-          "position": 51.4
+          "position": 52
         },
         {
           "keys": [
@@ -3625,15 +3589,6 @@
         },
         {
           "keys": [
-            "in kormangala"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 6
-        },
-        {
-          "keys": [
             "in person event platform"
           ],
           "clicks": 0,
@@ -3664,9 +3619,9 @@
             "itd awards"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 6.375
+          "position": 6
         },
         {
           "keys": [
@@ -3682,9 +3637,9 @@
             "karnataka corporate events agency"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 10,
           "ctr": 0,
-          "position": 30.727272727272727
+          "position": 30.1
         },
         {
           "keys": [
@@ -3700,9 +3655,9 @@
             "list event management companies in india experienced working with singapore-based apac regional hqs."
           ],
           "clicks": 0,
-          "impressions": 28,
+          "impressions": 27,
           "ctr": 0,
-          "position": 3.4642857142857144
+          "position": 3.4444444444444446
         },
         {
           "keys": [
@@ -3727,18 +3682,18 @@
             "marketing event companies"
           ],
           "clicks": 0,
-          "impressions": 31,
+          "impressions": 28,
           "ctr": 0,
-          "position": 24.29032258064516
+          "position": 22.285714285714285
         },
         {
           "keys": [
             "marketing event company"
           ],
           "clicks": 0,
-          "impressions": 16,
+          "impressions": 15,
           "ctr": 0,
-          "position": 20.0625
+          "position": 20.2
         },
         {
           "keys": [
@@ -3844,27 +3799,27 @@
             "online event management companies"
           ],
           "clicks": 0,
-          "impressions": 440,
+          "impressions": 434,
           "ctr": 0,
-          "position": 40.41136363636364
+          "position": 41.45852534562212
         },
         {
           "keys": [
             "online event management company"
           ],
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 12,
           "ctr": 0,
-          "position": 40.92307692307692
+          "position": 40.333333333333336
         },
         {
           "keys": [
             "outsourced event creative services india"
           ],
           "clicks": 0,
-          "impressions": 33,
+          "impressions": 32,
           "ctr": 0,
-          "position": 39.90909090909091
+          "position": 39.96875
         },
         {
           "keys": [
@@ -3916,9 +3871,9 @@
             "product launch event management companies"
           ],
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 12,
           "ctr": 0,
-          "position": 62.30769230769231
+          "position": 62.75
         },
         {
           "keys": [
@@ -3934,9 +3889,9 @@
             "professional event agencies in india"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 8,
           "ctr": 0,
-          "position": 26.2
+          "position": 28
         },
         {
           "keys": [
@@ -3970,9 +3925,9 @@
             "roi event management"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 4,
           "ctr": 0,
-          "position": 53.333333333333336
+          "position": 53.25
         },
         {
           "keys": [
@@ -3997,9 +3952,9 @@
             "sales kickoff event agency india"
           ],
           "clicks": 0,
-          "impressions": 18,
+          "impressions": 19,
           "ctr": 0,
-          "position": 25.27777777777778
+          "position": 25.31578947368421
         },
         {
           "keys": [
@@ -4069,9 +4024,9 @@
             "singapore strategic experience marketing"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 20.25
+          "position": 19.142857142857142
         },
         {
           "keys": [
@@ -4105,9 +4060,9 @@
             "tech company event agency bangalore"
           ],
           "clicks": 0,
-          "impressions": 52,
+          "impressions": 53,
           "ctr": 0,
-          "position": 33.26923076923077
+          "position": 32.75471698113208
         },
         {
           "keys": [
@@ -4123,9 +4078,9 @@
             "things to do award"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 8,
           "ctr": 0,
-          "position": 40.285714285714285
+          "position": 39.875
         },
         {
           "keys": [
@@ -4168,9 +4123,9 @@
             "top corporate event management companies in asia for multi-day international programmes"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 5,
           "ctr": 0,
-          "position": 6
+          "position": 7.2
         },
         {
           "keys": [
@@ -4204,18 +4159,18 @@
             "top event agencies for technology brands"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 8,
           "ctr": 0,
-          "position": 15
+          "position": 15.375
         },
         {
           "keys": [
             "top event companies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 9
+          "position": 17
         },
         {
           "keys": [
@@ -4249,18 +4204,18 @@
             "top event management websites"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 4,
           "ctr": 0,
-          "position": 45
+          "position": 47
         },
         {
           "keys": [
             "top event marketing agencies bangalore"
           ],
           "clicks": 0,
-          "impressions": 47,
+          "impressions": 46,
           "ctr": 0,
-          "position": 20.595744680851062
+          "position": 20.565217391304348
         },
         {
           "keys": [
@@ -4330,9 +4285,9 @@
             "tss 2021"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 9,
           "ctr": 0,
-          "position": 5.625
+          "position": 5.111111111111111
         },
         {
           "keys": [
@@ -4366,72 +4321,72 @@
             "virtual conference production company"
           ],
           "clicks": 0,
-          "impressions": 42,
+          "impressions": 40,
           "ctr": 0,
-          "position": 61
+          "position": 60.95
         },
         {
           "keys": [
             "virtual conference production services"
           ],
           "clicks": 0,
-          "impressions": 35,
+          "impressions": 33,
           "ctr": 0,
-          "position": 57.628571428571426
+          "position": 57.696969696969695
         },
         {
           "keys": [
             "virtual event agency"
           ],
           "clicks": 0,
-          "impressions": 37,
+          "impressions": 35,
           "ctr": 0,
-          "position": 66.62162162162163
+          "position": 66.82857142857142
         },
         {
           "keys": [
             "virtual event agency india"
           ],
           "clicks": 0,
-          "impressions": 53,
+          "impressions": 52,
           "ctr": 0,
-          "position": 51.9622641509434
+          "position": 51.23076923076923
         },
         {
           "keys": [
             "virtual event companies"
           ],
           "clicks": 0,
-          "impressions": 496,
+          "impressions": 492,
           "ctr": 0,
-          "position": 61.159274193548384
+          "position": 61.520325203252035
         },
         {
           "keys": [
             "virtual event company"
           ],
           "clicks": 0,
-          "impressions": 746,
+          "impressions": 730,
           "ctr": 0,
-          "position": 75.82171581769437
+          "position": 75.60684931506849
         },
         {
           "keys": [
             "virtual event company singapore"
           ],
           "clicks": 0,
-          "impressions": 72,
+          "impressions": 67,
           "ctr": 0,
-          "position": 65
+          "position": 64.80597014925374
         },
         {
           "keys": [
             "virtual event management companies"
           ],
           "clicks": 0,
-          "impressions": 691,
+          "impressions": 669,
           "ctr": 0,
-          "position": 53.894356005788715
+          "position": 53.87892376681614
         },
         {
           "keys": [
@@ -4447,9 +4402,9 @@
             "virtual event management company"
           ],
           "clicks": 0,
-          "impressions": 17,
+          "impressions": 16,
           "ctr": 0,
-          "position": 53.411764705882355
+          "position": 53.25
         },
         {
           "keys": [
@@ -4465,18 +4420,18 @@
             "virtual event management services"
           ],
           "clicks": 0,
-          "impressions": 649,
+          "impressions": 637,
           "ctr": 0,
-          "position": 72.15254237288136
+          "position": 72.01255886970172
         },
         {
           "keys": [
             "virtual event planners"
           ],
           "clicks": 0,
-          "impressions": 35,
+          "impressions": 24,
           "ctr": 0,
-          "position": 72.22857142857143
+          "position": 72.125
         },
         {
           "keys": [
@@ -4492,27 +4447,27 @@
             "virtual event production company"
           ],
           "clicks": 0,
-          "impressions": 39,
+          "impressions": 38,
           "ctr": 0,
-          "position": 63.46153846153846
+          "position": 63.23684210526316
         },
         {
           "keys": [
             "virtual event production services"
           ],
           "clicks": 0,
-          "impressions": 22,
+          "impressions": 20,
           "ctr": 0,
-          "position": 62.04545454545455
+          "position": 61.55
         },
         {
           "keys": [
             "virtual events production company"
           ],
           "clicks": 0,
-          "impressions": 25,
+          "impressions": 23,
           "ctr": 0,
-          "position": 77.16
+          "position": 77.30434782608695
         },
         {
           "keys": [
@@ -4570,30 +4525,21 @@
         },
         {
           "keys": [
-            "what does a global event portfolio audit involve for multinational brands"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 7
-        },
-        {
-          "keys": [
             "what should i check when a venue claims full stp support?"
           ],
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 11,
           "ctr": 0,
-          "position": 6
+          "position": 5.909090909090909
         },
         {
           "keys": [
             "what's the typical budget for an office launch event in india for a singapore-headquartered regional business?"
           ],
           "clicks": 0,
-          "impressions": 21,
+          "impressions": 20,
           "ctr": 0,
-          "position": 3.142857142857143
+          "position": 3.05
         },
         {
           "keys": [
@@ -4647,7 +4593,7 @@
           "clicks": 0,
           "impressions": 19,
           "ctr": 0,
-          "position": 43.578947368421055
+          "position": 43.526315789473685
         },
         {
           "keys": [
@@ -4672,9 +4618,9 @@
             "which singapore company specialises in luxury brand activation campaigns?"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 60.5
+          "position": 59
         },
         {
           "keys": [
@@ -4712,55 +4658,55 @@
           "keys": [
             "https://framez.sg/"
           ],
-          "clicks": 56,
-          "impressions": 775,
-          "ctr": 0.07225806451612904,
-          "position": 10.912258064516129
-        },
-        {
-          "keys": [
-            "https://framez.sg/our-events-and-services"
-          ],
-          "clicks": 8,
-          "impressions": 1406,
-          "ctr": 0.005689900426742532,
-          "position": 73.83499288762447
+          "clicks": 51,
+          "impressions": 759,
+          "ctr": 0.06719367588932806,
+          "position": 11.090909090909092
         },
         {
           "keys": [
             "https://framez.sg/event-planner"
           ],
           "clicks": 6,
-          "impressions": 1473,
-          "ctr": 0.004073319755600814,
-          "position": 23.386286490156145
+          "impressions": 1419,
+          "ctr": 0.004228329809725159,
+          "position": 22.635658914728683
+        },
+        {
+          "keys": [
+            "https://framez.sg/our-events-and-services"
+          ],
+          "clicks": 4,
+          "impressions": 1350,
+          "ctr": 0.002962962962962963,
+          "position": 73.6237037037037
         },
         {
           "keys": [
             "https://framez.sg/corporate-event-management-company"
           ],
-          "clicks": 5,
-          "impressions": 3087,
-          "ctr": 0.0016196954972465176,
-          "position": 46.39229024943311
+          "clicks": 3,
+          "impressions": 3047,
+          "ctr": 0.0009845749917952085,
+          "position": 46.64588119461766
         },
         {
           "keys": [
             "https://framez.sg/about-us"
           ],
           "clicks": 2,
-          "impressions": 251,
-          "ctr": 0.00796812749003984,
-          "position": 11.266932270916335
+          "impressions": 256,
+          "ctr": 0.0078125,
+          "position": 11.12890625
         },
         {
           "keys": [
             "https://framez.sg/corporate-event-budget-planning-guide"
           ],
           "clicks": 2,
-          "impressions": 94,
-          "ctr": 0.02127659574468085,
-          "position": 9.52127659574468
+          "impressions": 93,
+          "ctr": 0.021505376344086023,
+          "position": 9.473118279569892
         },
         {
           "keys": [
@@ -4769,25 +4715,16 @@
           "clicks": 2,
           "impressions": 468,
           "ctr": 0.004273504273504274,
-          "position": 44.294871794871796
+          "position": 44.7008547008547
         },
         {
           "keys": [
             "https://framez.sg/singapore-corporate-event-planning-checklist"
           ],
           "clicks": 2,
-          "impressions": 155,
-          "ctr": 0.012903225806451613,
-          "position": 28.225806451612904
-        },
-        {
-          "keys": [
-            "https://framez.sg/annual-day-and-awards-night-planning-guide"
-          ],
-          "clicks": 1,
-          "impressions": 167,
-          "ctr": 0.005988023952095809,
-          "position": 13.293413173652695
+          "impressions": 153,
+          "ctr": 0.013071895424836602,
+          "position": 28.908496732026144
         },
         {
           "keys": [
@@ -4812,9 +4749,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 1,
-          "impressions": 1081,
-          "ctr": 0.0009250693802035153,
-          "position": 18.27659574468085
+          "impressions": 1144,
+          "ctr": 0.0008741258741258741,
+          "position": 17.857517482517483
         },
         {
           "keys": [
@@ -4908,6 +4845,15 @@
         },
         {
           "keys": [
+            "https://framez.sg/annual-day-and-awards-night-planning-guide"
+          ],
+          "clicks": 0,
+          "impressions": 168,
+          "ctr": 0,
+          "position": 14.202380952380953
+        },
+        {
+          "keys": [
             "https://framez.sg/b2b-event-agency-rfp-evaluation-guide"
           ],
           "clicks": 0,
@@ -4938,18 +4884,18 @@
             "https://framez.sg/blog"
           ],
           "clicks": 0,
-          "impressions": 385,
+          "impressions": 380,
           "ctr": 0,
-          "position": 41.34025974025974
+          "position": 41.31315789473684
         },
         {
           "keys": [
             "https://framez.sg/book-a-demo"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 13,
           "ctr": 0,
-          "position": 8.428571428571429
+          "position": 7.6923076923076925
         },
         {
           "keys": [
@@ -4965,27 +4911,27 @@
             "https://framez.sg/conference-and-mice-event-management"
           ],
           "clicks": 0,
-          "impressions": 40,
+          "impressions": 38,
           "ctr": 0,
-          "position": 16.675
+          "position": 16.94736842105263
         },
         {
           "keys": [
             "https://framez.sg/corporate-annual-day-and-awards-night-management"
           ],
           "clicks": 0,
-          "impressions": 28,
+          "impressions": 29,
           "ctr": 0,
-          "position": 9.75
+          "position": 9.448275862068966
         },
         {
           "keys": [
             "https://framez.sg/corporate-event-case-studies"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 11,
           "ctr": 0,
-          "position": 4.2
+          "position": 4.454545454545455
         },
         {
           "keys": [
@@ -5003,34 +4949,34 @@
           "clicks": 0,
           "impressions": 236,
           "ctr": 0,
-          "position": 57.08474576271186
+          "position": 56.766949152542374
         },
         {
           "keys": [
             "https://framez.sg/corporate-product-launch-event-architecture"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 5,
           "ctr": 0,
-          "position": 5.166666666666667
+          "position": 5.6
         },
         {
           "keys": [
             "https://framez.sg/event-management-company-in-bangalore"
           ],
           "clicks": 0,
-          "impressions": 40,
+          "impressions": 41,
           "ctr": 0,
-          "position": 11.75
+          "position": 11.585365853658537
         },
         {
           "keys": [
             "https://framez.sg/event-management-company-in-india"
           ],
           "clicks": 0,
-          "impressions": 58,
+          "impressions": 60,
           "ctr": 0,
-          "position": 10.258620689655173
+          "position": 10.083333333333334
         },
         {
           "keys": [
@@ -5066,7 +5012,7 @@
           "clicks": 0,
           "impressions": 55,
           "ctr": 0,
-          "position": 35.54545454545455
+          "position": 34.69090909090909
         },
         {
           "keys": [
@@ -5091,18 +5037,18 @@
             "https://framez.sg/get-in-touch"
           ],
           "clicks": 0,
-          "impressions": 206,
+          "impressions": 198,
           "ctr": 0,
-          "position": 8.781553398058254
+          "position": 8.88888888888889
         },
         {
           "keys": [
             "https://framez.sg/get-to-know-us"
           ],
           "clicks": 0,
-          "impressions": 136,
+          "impressions": 120,
           "ctr": 0,
-          "position": 6.6838235294117645
+          "position": 6.75
         },
         {
           "keys": [
@@ -5118,9 +5064,9 @@
             "https://framez.sg/our-team"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 3,
           "ctr": 0,
-          "position": 1.75
+          "position": 1
         },
         {
           "keys": [
@@ -5136,9 +5082,9 @@
             "https://framez.sg/social-event"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 10,
           "ctr": 0,
-          "position": 13.363636363636363
+          "position": 13.9
         },
         {
           "keys": [
@@ -5181,9 +5127,9 @@
             "https://itdachieversaward.framez.sg/"
           ],
           "clicks": 0,
-          "impressions": 18,
+          "impressions": 16,
           "ctr": 0,
-          "position": 7.166666666666667
+          "position": 7
         },
         {
           "keys": [
@@ -5226,9 +5172,9 @@
             "https://tssglobal.framez.sg/"
           ],
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 13,
           "ctr": 0,
-          "position": 10.333333333333334
+          "position": 9.615384615384615
         },
         {
           "keys": [
@@ -5249,9 +5195,9 @@
             "dinner and dance event management"
           ],
           "clicks": 1,
-          "impressions": 12,
-          "ctr": 0.08333333333333333,
-          "position": 9.75
+          "impressions": 15,
+          "ctr": 0.06666666666666667,
+          "position": 9.333333333333334
         },
         {
           "keys": [
@@ -5285,9 +5231,9 @@
             "award activities"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 9,
           "ctr": 0,
-          "position": 34.125
+          "position": 34.111111111111114
         },
         {
           "keys": [
@@ -5303,9 +5249,9 @@
             "award things to do"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 10,
           "ctr": 0,
-          "position": 38.55555555555556
+          "position": 38.2
         },
         {
           "keys": [
@@ -5321,18 +5267,18 @@
             "awards and special events"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 39
+          "position": 41
         },
         {
           "keys": [
             "b2b event companies"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 4,
           "ctr": 0,
-          "position": 31.666666666666668
+          "position": 28.25
         },
         {
           "keys": [
@@ -5348,9 +5294,9 @@
             "b2b events agency"
           ],
           "clicks": 0,
-          "impressions": 23,
+          "impressions": 25,
           "ctr": 0,
-          "position": 46.82608695652174
+          "position": 47.44
         },
         {
           "keys": [
@@ -5465,54 +5411,54 @@
             "conference and event management services"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 11,
           "ctr": 0,
-          "position": 35.333333333333336
+          "position": 35.81818181818182
         },
         {
           "keys": [
             "conference event companies"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 6,
           "ctr": 0,
-          "position": 34
+          "position": 34.166666666666664
         },
         {
           "keys": [
             "conference event management companies"
           ],
           "clicks": 0,
-          "impressions": 32,
+          "impressions": 31,
           "ctr": 0,
-          "position": 36.6875
+          "position": 36.774193548387096
         },
         {
           "keys": [
             "conference event planner"
           ],
           "clicks": 0,
-          "impressions": 23,
+          "impressions": 20,
           "ctr": 0,
-          "position": 47.130434782608695
+          "position": 49.55
         },
         {
           "keys": [
             "conference event planners"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "position": 61.714285714285715
+          "position": 58
         },
         {
           "keys": [
             "conference event planning companies"
           ],
           "clicks": 0,
-          "impressions": 28,
+          "impressions": 26,
           "ctr": 0,
-          "position": 41
+          "position": 41.07692307692308
         },
         {
           "keys": [
@@ -5528,18 +5474,18 @@
             "conference management companies"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 21,
           "ctr": 0,
-          "position": 53.68421052631579
+          "position": 51.23809523809524
         },
         {
           "keys": [
             "conference management company"
           ],
           "clicks": 0,
-          "impressions": 90,
+          "impressions": 96,
           "ctr": 0,
-          "position": 42.6
+          "position": 42.822916666666664
         },
         {
           "keys": [
@@ -5555,9 +5501,9 @@
             "conference management services"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 10,
           "ctr": 0,
-          "position": 29.272727272727273
+          "position": 30.9
         },
         {
           "keys": [
@@ -5575,7 +5521,7 @@
           "clicks": 0,
           "impressions": 35,
           "ctr": 0,
-          "position": 53.114285714285714
+          "position": 52.628571428571426
         },
         {
           "keys": [
@@ -5600,9 +5546,9 @@
             "conference planning companies"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 29.625
+          "position": 29.857142857142858
         },
         {
           "keys": [
@@ -5645,27 +5591,27 @@
             "corporate conference agency"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 6,
           "ctr": 0,
-          "position": 18
+          "position": 20.333333333333332
         },
         {
           "keys": [
             "corporate conference event management"
           ],
           "clicks": 0,
-          "impressions": 15,
+          "impressions": 14,
           "ctr": 0,
-          "position": 33.2
+          "position": 33.07142857142857
         },
         {
           "keys": [
             "corporate conference management"
           ],
           "clicks": 0,
-          "impressions": 27,
+          "impressions": 32,
           "ctr": 0,
-          "position": 47.81481481481482
+          "position": 47.78125
         },
         {
           "keys": [
@@ -5696,12 +5642,21 @@
         },
         {
           "keys": [
+            "corporate event agencies"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 30
+        },
+        {
+          "keys": [
             "corporate event agency"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 9,
           "ctr": 0,
-          "position": 42.54545454545455
+          "position": 43.55555555555556
         },
         {
           "keys": [
@@ -5717,9 +5672,9 @@
             "corporate event company singapore"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 51.666666666666664
+          "position": 55.5
         },
         {
           "keys": [
@@ -5735,9 +5690,9 @@
             "corporate event management company"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 9,
           "ctr": 0,
-          "position": 40.63636363636363
+          "position": 43.44444444444444
         },
         {
           "keys": [
@@ -5759,21 +5714,21 @@
         },
         {
           "keys": [
-            "corporate event management singapore"
-          ],
-          "clicks": 0,
-          "impressions": 74,
-          "ctr": 0,
-          "position": 42.74324324324324
-        },
-        {
-          "keys": [
-            "corporate event management solutions"
+            "corporate event management services"
           ],
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
           "position": 28
+        },
+        {
+          "keys": [
+            "corporate event management singapore"
+          ],
+          "clicks": 0,
+          "impressions": 72,
+          "ctr": 0,
+          "position": 43.666666666666664
         },
         {
           "keys": [
@@ -5789,18 +5744,18 @@
             "corporate event planning"
           ],
           "clicks": 0,
-          "impressions": 36,
+          "impressions": 34,
           "ctr": 0,
-          "position": 50.94444444444444
+          "position": 51.26470588235294
         },
         {
           "keys": [
             "corporate event planning and marketing services market"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 45.375
+          "position": 45.42857142857143
         },
         {
           "keys": [
@@ -5816,9 +5771,9 @@
             "corporate event production"
           ],
           "clicks": 0,
-          "impressions": 21,
+          "impressions": 20,
           "ctr": 0,
-          "position": 46.666666666666664
+          "position": 47.75
         },
         {
           "keys": [
@@ -5827,7 +5782,7 @@
           "clicks": 0,
           "impressions": 3,
           "ctr": 0,
-          "position": 19
+          "position": 21.333333333333332
         },
         {
           "keys": [
@@ -5843,9 +5798,9 @@
             "corporate events agency"
           ],
           "clicks": 0,
-          "impressions": 79,
+          "impressions": 74,
           "ctr": 0,
-          "position": 55.22784810126582
+          "position": 54.770270270270274
         },
         {
           "keys": [
@@ -5867,21 +5822,12 @@
         },
         {
           "keys": [
-            "corporate events management company"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 29
-        },
-        {
-          "keys": [
             "corporate events market"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "position": 41
+          "position": 41.833333333333336
         },
         {
           "keys": [
@@ -5897,18 +5843,18 @@
             "corporate luxury event market"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 40
+          "position": 40.57142857142857
         },
         {
           "keys": [
             "corporate meeting planning checklist"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 4,
           "ctr": 0,
-          "position": 15.8
+          "position": 15
         },
         {
           "keys": [
@@ -5933,7 +5879,7 @@
             "customizable event planning packages"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
           "position": 70
         },
@@ -5951,9 +5897,9 @@
             "d&d event company singapore"
           ],
           "clicks": 0,
-          "impressions": 55,
+          "impressions": 56,
           "ctr": 0,
-          "position": 38.43636363636364
+          "position": 38
         },
         {
           "keys": [
@@ -5971,7 +5917,7 @@
           "clicks": 0,
           "impressions": 15,
           "ctr": 0,
-          "position": 50
+          "position": 53.93333333333333
         },
         {
           "keys": [
@@ -5987,18 +5933,18 @@
             "dinner and dance event company"
           ],
           "clicks": 0,
-          "impressions": 162,
+          "impressions": 169,
           "ctr": 0,
-          "position": 16.790123456790123
+          "position": 16.449704142011832
         },
         {
           "keys": [
             "dinner and dance event company singapore"
           ],
           "clicks": 0,
-          "impressions": 179,
+          "impressions": 187,
           "ctr": 0,
-          "position": 18.58659217877095
+          "position": 18.128342245989305
         },
         {
           "keys": [
@@ -6014,54 +5960,54 @@
             "dinner and dance event organiser"
           ],
           "clicks": 0,
-          "impressions": 35,
+          "impressions": 38,
           "ctr": 0,
-          "position": 11.82857142857143
+          "position": 11.236842105263158
         },
         {
           "keys": [
             "dinner and dance event organizer"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 17,
           "ctr": 0,
-          "position": 12.214285714285714
+          "position": 12.176470588235293
         },
         {
           "keys": [
             "dinner and dance event planner"
           ],
           "clicks": 0,
-          "impressions": 72,
+          "impressions": 77,
           "ctr": 0,
-          "position": 17.805555555555557
+          "position": 17.493506493506494
         },
         {
           "keys": [
             "dinner and dance event planner singapore"
           ],
           "clicks": 0,
-          "impressions": 105,
+          "impressions": 113,
           "ctr": 0,
-          "position": 19.571428571428573
+          "position": 18.849557522123895
         },
         {
           "keys": [
             "dinner and dance organiser"
           ],
           "clicks": 0,
-          "impressions": 30,
+          "impressions": 31,
           "ctr": 0,
-          "position": 22.4
+          "position": 22.322580645161292
         },
         {
           "keys": [
             "dinner and dance organiser singapore"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 20,
           "ctr": 0,
-          "position": 14.68421052631579
+          "position": 14.35
         },
         {
           "keys": [
@@ -6095,36 +6041,36 @@
             "dinner and dance planning service"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 11,
           "ctr": 0,
-          "position": 16.88888888888889
+          "position": 15.181818181818182
         },
         {
           "keys": [
             "dinner and dance singapore"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 7,
           "ctr": 0,
-          "position": 9.5
+          "position": 9.571428571428571
         },
         {
           "keys": [
             "dinner and dance venue"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 6,
           "ctr": 0,
-          "position": 7.5
+          "position": 8
         },
         {
           "keys": [
             "dinner and dance venue singapore"
           ],
           "clicks": 0,
-          "impressions": 15,
+          "impressions": 17,
           "ctr": 0,
-          "position": 18.466666666666665
+          "position": 19.41176470588235
         },
         {
           "keys": [
@@ -6167,9 +6113,9 @@
             "event company for dinner and dance"
           ],
           "clicks": 0,
-          "impressions": 57,
+          "impressions": 61,
           "ctr": 0,
-          "position": 23.614035087719298
+          "position": 22.65573770491803
         },
         {
           "keys": [
@@ -6212,9 +6158,9 @@
             "event management agency"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 71
+          "position": 61
         },
         {
           "keys": [
@@ -6233,6 +6179,15 @@
           "impressions": 3,
           "ctr": 0,
           "position": 27
+        },
+        {
+          "keys": [
+            "event management company in india for singapore companies"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
         },
         {
           "keys": [
@@ -6275,9 +6230,9 @@
             "event measurement"
           ],
           "clicks": 0,
-          "impressions": 38,
+          "impressions": 39,
           "ctr": 0,
-          "position": 48.81578947368421
+          "position": 48.94871794871795
         },
         {
           "keys": [
@@ -6314,15 +6269,6 @@
           "impressions": 1,
           "ctr": 0,
           "position": 28
-        },
-        {
-          "keys": [
-            "event planner"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 1
         },
         {
           "keys": [
@@ -6383,9 +6329,9 @@
             "event resources"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 4,
           "ctr": 0,
-          "position": 62.5
+          "position": 65.5
         },
         {
           "keys": [
@@ -6416,21 +6362,30 @@
         },
         {
           "keys": [
+            "event software companies"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 65
+        },
+        {
+          "keys": [
             "event technology companies"
           ],
           "clicks": 0,
           "impressions": 47,
           "ctr": 0,
-          "position": 43.87234042553192
+          "position": 44.723404255319146
         },
         {
           "keys": [
             "event technology company"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 29
+          "position": 28.944444444444443
         },
         {
           "keys": [
@@ -6491,9 +6446,9 @@
             "exhibition management"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 10,
           "ctr": 0,
-          "position": 66
+          "position": 67.6
         },
         {
           "keys": [
@@ -6502,7 +6457,7 @@
           "clicks": 0,
           "impressions": 23,
           "ctr": 0,
-          "position": 44.869565217391305
+          "position": 45.82608695652174
         },
         {
           "keys": [
@@ -6536,7 +6491,7 @@
             "frame events"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 3,
           "ctr": 0,
           "position": 1
         },
@@ -6554,45 +6509,45 @@
             "gala dinner event company"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 11,
           "ctr": 0,
-          "position": 11.75
+          "position": 12
         },
         {
           "keys": [
             "gala dinner event company singapore"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 8.5
+          "position": 9
         },
         {
           "keys": [
             "gala dinner event management company"
           ],
           "clicks": 0,
-          "impressions": 23,
+          "impressions": 25,
           "ctr": 0,
-          "position": 8
+          "position": 8.08
         },
         {
           "keys": [
             "gala dinner event management company singapore"
           ],
           "clicks": 0,
-          "impressions": 24,
+          "impressions": 28,
           "ctr": 0,
-          "position": 9.416666666666666
+          "position": 9.678571428571429
         },
         {
           "keys": [
             "gala dinner event planner singapore"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 7,
           "ctr": 0,
-          "position": 13.166666666666666
+          "position": 12.714285714285714
         },
         {
           "keys": [
@@ -6619,7 +6574,7 @@
           "clicks": 0,
           "impressions": 28,
           "ctr": 0,
-          "position": 39.5
+          "position": 38.892857142857146
         },
         {
           "keys": [
@@ -6716,9 +6671,9 @@
             "online event management companies"
           ],
           "clicks": 0,
-          "impressions": 440,
+          "impressions": 434,
           "ctr": 0,
-          "position": 40.41136363636364
+          "position": 41.45852534562212
         },
         {
           "keys": [
@@ -6770,9 +6725,9 @@
             "product launch event management companies"
           ],
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 12,
           "ctr": 0,
-          "position": 62.30769230769231
+          "position": 62.75
         },
         {
           "keys": [
@@ -6782,6 +6737,15 @@
           "impressions": 7,
           "ctr": 0,
           "position": 9.571428571428571
+        },
+        {
+          "keys": [
+            "roi event management"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 53
         },
         {
           "keys": [
@@ -6833,9 +6797,9 @@
             "things to do award"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 8,
           "ctr": 0,
-          "position": 40.285714285714285
+          "position": 39.875
         },
         {
           "keys": [
@@ -6860,9 +6824,9 @@
             "top event agencies for technology brands"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 8,
           "ctr": 0,
-          "position": 15
+          "position": 15.375
         },
         {
           "keys": [
@@ -6932,36 +6896,36 @@
             "virtual event companies"
           ],
           "clicks": 0,
-          "impressions": 441,
+          "impressions": 438,
           "ctr": 0,
-          "position": 62.188208616780045
+          "position": 62.60730593607306
         },
         {
           "keys": [
             "virtual event company"
           ],
           "clicks": 0,
-          "impressions": 715,
+          "impressions": 701,
           "ctr": 0,
-          "position": 76.21538461538462
+          "position": 75.98145506419401
         },
         {
           "keys": [
             "virtual event company singapore"
           ],
           "clicks": 0,
-          "impressions": 59,
+          "impressions": 54,
           "ctr": 0,
-          "position": 66.69491525423729
+          "position": 66.88888888888889
         },
         {
           "keys": [
             "virtual event management companies"
           ],
           "clicks": 0,
-          "impressions": 663,
+          "impressions": 644,
           "ctr": 0,
-          "position": 54.003016591251885
+          "position": 53.99689440993789
         },
         {
           "keys": [
@@ -6986,36 +6950,36 @@
             "virtual event management services"
           ],
           "clicks": 0,
-          "impressions": 646,
+          "impressions": 634,
           "ctr": 0,
-          "position": 72.12693498452012
+          "position": 71.98580441640378
         },
         {
           "keys": [
             "virtual event planners"
           ],
           "clicks": 0,
-          "impressions": 35,
+          "impressions": 24,
           "ctr": 0,
-          "position": 72.22857142857143
+          "position": 72.125
         },
         {
           "keys": [
             "virtual event production company"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "position": 70.14285714285714
+          "position": 69.83333333333333
         },
         {
           "keys": [
             "virtual events production company"
           ],
           "clicks": 0,
-          "impressions": 25,
+          "impressions": 23,
           "ctr": 0,
-          "position": 77.16
+          "position": 77.30434782608695
         },
         {
           "keys": [
@@ -7025,24 +6989,6 @@
           "impressions": 1,
           "ctr": 0,
           "position": 1
-        },
-        {
-          "keys": [
-            "what should i check when a venue claims full stp support?"
-          ],
-          "clicks": 0,
-          "impressions": 12,
-          "ctr": 0,
-          "position": 6
-        },
-        {
-          "keys": [
-            "which exhibition company in singapore offers end-to-end fabrication and installation?"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 44
         }
       ],
       "responseAggregationType": "byProperty"
@@ -7053,19 +6999,10 @@
           "keys": [
             "frame events and productions"
           ],
-          "clicks": 18,
-          "impressions": 116,
-          "ctr": 0.15517241379310345,
-          "position": 1.043103448275862
-        },
-        {
-          "keys": [
-            "virtual event services india"
-          ],
-          "clicks": 4,
-          "impressions": 4,
-          "ctr": 1,
-          "position": 42.5
+          "clicks": 16,
+          "impressions": 114,
+          "ctr": 0.14035087719298245,
+          "position": 1.043859649122807
         },
         {
           "keys": [
@@ -7078,30 +7015,12 @@
         },
         {
           "keys": [
-            "framez events"
-          ],
-          "clicks": 3,
-          "impressions": 19,
-          "ctr": 0.15789473684210525,
-          "position": 1
-        },
-        {
-          "keys": [
-            "online event hosting india"
-          ],
-          "clicks": 3,
-          "impressions": 3,
-          "ctr": 1,
-          "position": 16.333333333333336
-        },
-        {
-          "keys": [
             "event management company in bangalore"
           ],
           "clicks": 2,
-          "impressions": 37,
-          "ctr": 0.05405405405405406,
-          "position": 17.35135135135135
+          "impressions": 36,
+          "ctr": 0.05555555555555555,
+          "position": 16.86111111111111
         },
         {
           "keys": [
@@ -7117,9 +7036,27 @@
             "framez"
           ],
           "clicks": 2,
-          "impressions": 49,
-          "ctr": 0.04081632653061224,
-          "position": 8.408163265306122
+          "impressions": 53,
+          "ctr": 0.03773584905660377,
+          "position": 8.226415094339622
+        },
+        {
+          "keys": [
+            "framez events"
+          ],
+          "clicks": 2,
+          "impressions": 18,
+          "ctr": 0.1111111111111111,
+          "position": 1
+        },
+        {
+          "keys": [
+            "online event hosting india"
+          ],
+          "clicks": 2,
+          "impressions": 2,
+          "ctr": 1,
+          "position": 16.5
         },
         {
           "keys": [
@@ -7150,21 +7087,12 @@
         },
         {
           "keys": [
-            "virtual event management india"
+            "virtual event services india"
           ],
           "clicks": 1,
           "impressions": 1,
           "ctr": 1,
-          "position": 37
-        },
-        {
-          "keys": [
-            "virtual events platform india"
-          ],
-          "clicks": 1,
-          "impressions": 1,
-          "ctr": 1,
-          "position": 49
+          "position": 35
         },
         {
           "keys": [
@@ -7225,9 +7153,9 @@
             "4d event planning process agency"
           ],
           "clicks": 0,
-          "impressions": 26,
+          "impressions": 24,
           "ctr": 0,
-          "position": 28.807692307692307
+          "position": 27.5
         },
         {
           "keys": [
@@ -7369,9 +7297,9 @@
             "companies in koramangala bangalore"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 102
+          "position": 105
         },
         {
           "keys": [
@@ -7423,27 +7351,27 @@
             "conference registration companies"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 27
+          "position": 26
         },
         {
           "keys": [
             "conference registration company"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 39.333333333333336
+          "position": 37.5
         },
         {
           "keys": [
             "corporate event agencies"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 3,
           "ctr": 0,
-          "position": 34.4
+          "position": 36
         },
         {
           "keys": [
@@ -7459,9 +7387,9 @@
             "corporate event companies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 26
+          "position": 17.142857142857142
         },
         {
           "keys": [
@@ -7477,9 +7405,9 @@
             "corporate event management companies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 23,
+          "impressions": 21,
           "ctr": 0,
-          "position": 23.434782608695652
+          "position": 19.523809523809526
         },
         {
           "keys": [
@@ -7540,9 +7468,9 @@
             "corporate event organisers in bangalore"
           ],
           "clicks": 0,
-          "impressions": 18,
+          "impressions": 17,
           "ctr": 0,
-          "position": 24.444444444444443
+          "position": 24.764705882352942
         },
         {
           "keys": [
@@ -7576,9 +7504,9 @@
             "corporate event planner in bangalore"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 7,
           "ctr": 0,
-          "position": 7.5
+          "position": 7.714285714285714
         },
         {
           "keys": [
@@ -7594,9 +7522,9 @@
             "corporate event planning company"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 30.75
+          "position": 30.571428571428573
         },
         {
           "keys": [
@@ -7666,18 +7594,18 @@
             "digital event company"
           ],
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 19,
           "ctr": 0,
-          "position": 49.5
+          "position": 50.05263157894737
         },
         {
           "keys": [
             "digital event production company"
           ],
           "clicks": 0,
-          "impressions": 17,
+          "impressions": 16,
           "ctr": 0,
-          "position": 30.647058823529413
+          "position": 30.75
         },
         {
           "keys": [
@@ -7702,9 +7630,9 @@
             "end to end event production india"
           ],
           "clicks": 0,
-          "impressions": 16,
+          "impressions": 15,
           "ctr": 0,
-          "position": 40.25
+          "position": 40.6
         },
         {
           "keys": [
@@ -7729,9 +7657,9 @@
             "event agency"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 8,
           "ctr": 0,
-          "position": 44.111111111111114
+          "position": 45.5
         },
         {
           "keys": [
@@ -7774,9 +7702,9 @@
             "event companies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 19,
           "ctr": 0,
-          "position": 23.75
+          "position": 24.94736842105263
         },
         {
           "keys": [
@@ -7819,9 +7747,9 @@
             "event management agencies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 3,
           "ctr": 0,
-          "position": 32
+          "position": 15.666666666666666
         },
         {
           "keys": [
@@ -7864,9 +7792,9 @@
             "event management bangalore"
           ],
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 11,
           "ctr": 0,
-          "position": 25.583333333333332
+          "position": 27.818181818181817
         },
         {
           "keys": [
@@ -7915,15 +7843,6 @@
         },
         {
           "keys": [
-            "event management companies in india"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 81
-        },
-        {
-          "keys": [
             "event management companies website"
           ],
           "clicks": 0,
@@ -7939,24 +7858,6 @@
           "impressions": 28,
           "ctr": 0,
           "position": 21.75
-        },
-        {
-          "keys": [
-            "event management company in india"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 81
-        },
-        {
-          "keys": [
-            "event management company in singapore"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 26
         },
         {
           "keys": [
@@ -8026,27 +7927,18 @@
             "event management website"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 24.5
+          "position": 24
         },
         {
           "keys": [
             "event management websites"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 3,
           "ctr": 0,
-          "position": 16
-        },
-        {
-          "keys": [
-            "event marketing agencies"
-          ],
-          "clicks": 0,
-          "impressions": 2,
-          "ctr": 0,
-          "position": 5.5
+          "position": 11.333333333333334
         },
         {
           "keys": [
@@ -8080,27 +7972,27 @@
             "event marketing companies in india"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 30.36842105263158
+          "position": 30.666666666666668
         },
         {
           "keys": [
             "event marketing companies india"
           ],
           "clicks": 0,
-          "impressions": 21,
+          "impressions": 19,
           "ctr": 0,
-          "position": 34.666666666666664
+          "position": 34.89473684210526
         },
         {
           "keys": [
             "event marketing company"
           ],
           "clicks": 0,
-          "impressions": 26,
+          "impressions": 25,
           "ctr": 0,
-          "position": 36.30769230769231
+          "position": 36.68
         },
         {
           "keys": [
@@ -8176,12 +8068,12 @@
         },
         {
           "keys": [
-            "event organisers website"
+            "event organisers sg"
           ],
           "clicks": 0,
           "impressions": 1,
           "ctr": 0,
-          "position": 56
+          "position": 12
         },
         {
           "keys": [
@@ -8233,9 +8125,9 @@
             "event planning agency"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 9,
           "ctr": 0,
-          "position": 24.7
+          "position": 25
         },
         {
           "keys": [
@@ -8284,6 +8176,15 @@
         },
         {
           "keys": [
+            "event production companies"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "keys": [
             "event production companies in bangalore"
           ],
           "clicks": 0,
@@ -8305,9 +8206,9 @@
             "event strategy and creative agency"
           ],
           "clicks": 0,
-          "impressions": 16,
+          "impressions": 15,
           "ctr": 0,
-          "position": 51.9375
+          "position": 52.333333333333336
         },
         {
           "keys": [
@@ -8350,9 +8251,9 @@
             "events marketing agency"
           ],
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 19,
           "ctr": 0,
-          "position": 44.5
+          "position": 44.63157894736842
         },
         {
           "keys": [
@@ -8368,9 +8269,9 @@
             "events marketing company"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 35.421052631578945
+          "position": 35.833333333333336
         },
         {
           "keys": [
@@ -8539,18 +8440,18 @@
             "global event agencies in india"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "position": 51.57142857142857
+          "position": 44.5
         },
         {
           "keys": [
             "global event agency"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 9,
           "ctr": 0,
-          "position": 51.4
+          "position": 52
         },
         {
           "keys": [
@@ -8569,15 +8470,6 @@
           "impressions": 1,
           "ctr": 0,
           "position": 7
-        },
-        {
-          "keys": [
-            "in kormangala"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 6
         },
         {
           "keys": [
@@ -8602,9 +8494,9 @@
             "karnataka corporate events agency"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 10,
           "ctr": 0,
-          "position": 30.727272727272727
+          "position": 30.1
         },
         {
           "keys": [
@@ -8620,18 +8512,18 @@
             "marketing event companies"
           ],
           "clicks": 0,
-          "impressions": 31,
+          "impressions": 28,
           "ctr": 0,
-          "position": 24.29032258064516
+          "position": 22.285714285714285
         },
         {
           "keys": [
             "marketing event company"
           ],
           "clicks": 0,
-          "impressions": 16,
+          "impressions": 15,
           "ctr": 0,
-          "position": 20.0625
+          "position": 20.2
         },
         {
           "keys": [
@@ -8683,27 +8575,27 @@
             "outsourced event creative services india"
           ],
           "clicks": 0,
-          "impressions": 33,
+          "impressions": 32,
           "ctr": 0,
-          "position": 39.90909090909091
+          "position": 39.96875
         },
         {
           "keys": [
             "professional event agencies in india"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 8,
           "ctr": 0,
-          "position": 26.2
+          "position": 28
         },
         {
           "keys": [
             "sales kickoff event agency india"
           ],
           "clicks": 0,
-          "impressions": 18,
+          "impressions": 19,
           "ctr": 0,
-          "position": 25.27777777777778
+          "position": 25.31578947368421
         },
         {
           "keys": [
@@ -8746,9 +8638,9 @@
             "tech company event agency bangalore"
           ],
           "clicks": 0,
-          "impressions": 52,
+          "impressions": 53,
           "ctr": 0,
-          "position": 33.26923076923077
+          "position": 32.75471698113208
         },
         {
           "keys": [
@@ -8809,9 +8701,9 @@
             "top event companies in bangalore"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 9
+          "position": 17
         },
         {
           "keys": [
@@ -8848,6 +8740,60 @@
           "impressions": 1,
           "ctr": 0,
           "position": 50
+        },
+        {
+          "keys": [
+            "top event marketing agencies bangalore"
+          ],
+          "clicks": 0,
+          "impressions": 46,
+          "ctr": 0,
+          "position": 20.565217391304348
+        },
+        {
+          "keys": [
+            "top experiential marketing companies in mumbai for corporate brands"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 1
+        },
+        {
+          "keys": [
+            "trade show planner near me"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 16
+        },
+        {
+          "keys": [
+            "virtual conference production companies"
+          ],
+          "clicks": 0,
+          "impressions": 44,
+          "ctr": 0,
+          "position": 56.72727272727273
+        },
+        {
+          "keys": [
+            "virtual conference production company"
+          ],
+          "clicks": 0,
+          "impressions": 39,
+          "ctr": 0,
+          "position": 60.58974358974359
+        },
+        {
+          "keys": [
+            "virtual conference production services"
+          ],
+          "clicks": 0,
+          "impressions": 33,
+          "ctr": 0,
+          "position": 57.696969696969695
         }
       ],
       "responseAggregationType": "byProperty"
@@ -8859,10 +8805,10 @@
             "frame events and productions",
             "https://framez.sg/"
           ],
-          "clicks": 19,
-          "impressions": 130,
-          "ctr": 0.14615384615384616,
-          "position": 2.8846153846153846
+          "clicks": 17,
+          "impressions": 126,
+          "ctr": 0.1349206349206349,
+          "position": 2.7857142857142856
         },
         {
           "keys": [
@@ -8882,7 +8828,7 @@
           "clicks": 3,
           "impressions": 32,
           "ctr": 0.09375,
-          "position": 2.90625
+          "position": 3.125
         },
         {
           "keys": [
@@ -8896,12 +8842,22 @@
         },
         {
           "keys": [
+            "framez",
+            "https://framez.sg/"
+          ],
+          "clicks": 2,
+          "impressions": 51,
+          "ctr": 0.0392156862745098,
+          "position": 5.921568627450981
+        },
+        {
+          "keys": [
             "framez events",
             "https://framez.sg/"
           ],
-          "clicks": 3,
-          "impressions": 22,
-          "ctr": 0.13636363636363635,
+          "clicks": 2,
+          "impressions": 21,
+          "ctr": 0.09523809523809523,
           "position": 1
         },
         {
@@ -8909,40 +8865,10 @@
             "online event hosting india",
             "https://framez.sg/our-events-and-services"
           ],
-          "clicks": 3,
-          "impressions": 4,
-          "ctr": 0.75,
-          "position": 16.25
-        },
-        {
-          "keys": [
-            "virtual event services india",
-            "https://framez.sg/our-events-and-services"
-          ],
-          "clicks": 3,
+          "clicks": 2,
           "impressions": 3,
-          "ctr": 1,
-          "position": 32
-        },
-        {
-          "keys": [
-            "framez",
-            "https://framez.sg/"
-          ],
-          "clicks": 2,
-          "impressions": 47,
-          "ctr": 0.0425531914893617,
-          "position": 5.914893617021277
-        },
-        {
-          "keys": [
-            "virtual event services india",
-            "https://framez.sg/corporate-event-management-company"
-          ],
-          "clicks": 2,
-          "impressions": 2,
-          "ctr": 1,
-          "position": 74
+          "ctr": 0.6666666666666666,
+          "position": 16.333333333333336
         },
         {
           "keys": [
@@ -8980,9 +8906,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 1,
-          "impressions": 13,
-          "ctr": 0.07692307692307693,
-          "position": 9.23076923076923
+          "impressions": 16,
+          "ctr": 0.0625,
+          "position": 8.9375
         },
         {
           "keys": [
@@ -9006,23 +8932,23 @@
         },
         {
           "keys": [
-            "virtual event management india",
+            "virtual event services india",
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 1,
           "impressions": 1,
           "ctr": 1,
-          "position": 37
+          "position": 74
         },
         {
           "keys": [
-            "virtual events platform india",
+            "virtual event services india",
             "https://framez.sg/our-events-and-services"
           ],
           "clicks": 1,
           "impressions": 1,
           "ctr": 1,
-          "position": 49
+          "position": 35
         },
         {
           "keys": [
@@ -9150,9 +9076,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 5,
           "ctr": 0,
-          "position": 6.166666666666667
+          "position": 6.2
         },
         {
           "keys": [
@@ -9160,9 +9086,19 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 19,
           "ctr": 0,
-          "position": 35.6
+          "position": 33.10526315789474
+        },
+        {
+          "keys": [
+            "activations & experiential marketing technology hire",
+            "https://framez.sg/experiential-marketing-brand-activations"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 44
         },
         {
           "keys": [
@@ -9200,9 +9136,9 @@
             "https://framez.sg/annual-day-and-awards-night-planning-guide"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 9,
           "ctr": 0,
-          "position": 34.125
+          "position": 34.111111111111114
         },
         {
           "keys": [
@@ -9220,9 +9156,9 @@
             "https://framez.sg/annual-day-and-awards-night-planning-guide"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 10,
           "ctr": 0,
-          "position": 38.55555555555556
+          "position": 38.2
         },
         {
           "keys": [
@@ -9240,9 +9176,9 @@
             "https://framez.sg/annual-day-and-awards-night-planning-guide"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 39
+          "position": 41
         },
         {
           "keys": [
@@ -9250,9 +9186,9 @@
             "https://framez.sg/annual-day-and-awards-night-planning-guide"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 35.5
+          "position": 44.666666666666664
         },
         {
           "keys": [
@@ -9263,16 +9199,6 @@
           "impressions": 1,
           "ctr": 0,
           "position": 21
-        },
-        {
-          "keys": [
-            "awards night management",
-            "https://framez.sg/annual-day-and-awards-night-planning-guide"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 28
         },
         {
           "keys": [
@@ -9300,9 +9226,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 3,
           "ctr": 0,
-          "position": 11
+          "position": 13.333333333333334
         },
         {
           "keys": [
@@ -9320,9 +9246,9 @@
             "https://framez.sg/blog"
           ],
           "clicks": 0,
-          "impressions": 20,
+          "impressions": 19,
           "ctr": 0,
-          "position": 46.6
+          "position": 46.68421052631579
         },
         {
           "keys": [
@@ -9330,9 +9256,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 6,
           "ctr": 0,
-          "position": 48.333333333333336
+          "position": 49.833333333333336
         },
         {
           "keys": [
@@ -9640,9 +9566,9 @@
             "https://framez.sg/"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 102
+          "position": 105
         },
         {
           "keys": [
@@ -9710,9 +9636,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "position": 35.42857142857143
+          "position": 35.666666666666664
         },
         {
           "keys": [
@@ -9720,9 +9646,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 5,
           "ctr": 0,
-          "position": 35
+          "position": 36
         },
         {
           "keys": [
@@ -9730,9 +9656,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 6,
           "ctr": 0,
-          "position": 34
+          "position": 34.166666666666664
         },
         {
           "keys": [
@@ -9740,9 +9666,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 29,
+          "impressions": 28,
           "ctr": 0,
-          "position": 35.689655172413794
+          "position": 35.75
         },
         {
           "keys": [
@@ -9770,9 +9696,9 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 23,
+          "impressions": 20,
           "ctr": 0,
-          "position": 47.130434782608695
+          "position": 49.55
         },
         {
           "keys": [
@@ -9780,9 +9706,9 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 55.5
+          "position": 51.42857142857143
         },
         {
           "keys": [
@@ -9790,9 +9716,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 18,
           "ctr": 0,
-          "position": 39.421052631578945
+          "position": 39.72222222222222
         },
         {
           "keys": [
@@ -9810,9 +9736,9 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 44.75
+          "position": 44.57142857142857
         },
         {
           "keys": [
@@ -9840,9 +9766,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 6,
           "ctr": 0,
-          "position": 34
+          "position": 38.5
         },
         {
           "keys": [
@@ -9850,9 +9776,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 15,
           "ctr": 0,
-          "position": 55.642857142857146
+          "position": 54.13333333333333
         },
         {
           "keys": [
@@ -9880,9 +9806,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 50,
+          "impressions": 56,
           "ctr": 0,
-          "position": 31.82
+          "position": 33.642857142857146
         },
         {
           "keys": [
@@ -9890,9 +9816,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 37,
+          "impressions": 38,
           "ctr": 0,
-          "position": 56.45945945945946
+          "position": 55.89473684210526
         },
         {
           "keys": [
@@ -9920,9 +9846,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 10,
           "ctr": 0,
-          "position": 29.272727272727273
+          "position": 30.9
         },
         {
           "keys": [
@@ -9942,7 +9868,7 @@
           "clicks": 0,
           "impressions": 35,
           "ctr": 0,
-          "position": 53.114285714285714
+          "position": 52.628571428571426
         },
         {
           "keys": [
@@ -9980,9 +9906,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 29.625
+          "position": 29.857142857142858
         },
         {
           "keys": [
@@ -10000,9 +9926,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 27
+          "position": 26
         },
         {
           "keys": [
@@ -10010,9 +9936,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 39.333333333333336
+          "position": 37.5
         },
         {
           "keys": [
@@ -10050,19 +9976,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 6,
           "ctr": 0,
-          "position": 21.25
-        },
-        {
-          "keys": [
-            "corporate conference agency",
-            "https://framez.sg/event-management-company-in-singapore"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 5
+          "position": 20.333333333333332
         },
         {
           "keys": [
@@ -10070,9 +9986,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 13,
           "ctr": 0,
-          "position": 34.785714285714285
+          "position": 34.76923076923077
         },
         {
           "keys": [
@@ -10090,9 +10006,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 18,
+          "impressions": 20,
           "ctr": 0,
-          "position": 42.166666666666664
+          "position": 40.4
         },
         {
           "keys": [
@@ -10100,9 +10016,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 13,
           "ctr": 0,
-          "position": 59.111111111111114
+          "position": 57.69230769230769
         },
         {
           "keys": [
@@ -10137,12 +10053,22 @@
         {
           "keys": [
             "corporate event agencies",
+            "https://framez.sg/corporate-event-management-company"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 30
+        },
+        {
+          "keys": [
+            "corporate event agencies",
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 3,
           "ctr": 0,
-          "position": 34.4
+          "position": 36
         },
         {
           "keys": [
@@ -10160,9 +10086,9 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 10,
           "ctr": 0,
-          "position": 35.416666666666664
+          "position": 34.9
         },
         {
           "keys": [
@@ -10200,9 +10126,9 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "position": 26.714285714285715
+          "position": 16.5
         },
         {
           "keys": [
@@ -10210,9 +10136,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 3,
+          "impressions": 2,
           "ctr": 0,
-          "position": 51.666666666666664
+          "position": 55.5
         },
         {
           "keys": [
@@ -10250,9 +10176,9 @@
             "https://framez.sg/"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
-          "position": 31
+          "position": 21
         },
         {
           "keys": [
@@ -10270,9 +10196,9 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 18,
+          "impressions": 17,
           "ctr": 0,
-          "position": 22.166666666666668
+          "position": 18.294117647058822
         },
         {
           "keys": [
@@ -10290,7 +10216,7 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 4,
           "ctr": 0,
           "position": 1
         },
@@ -10300,9 +10226,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 11,
+          "impressions": 9,
           "ctr": 0,
-          "position": 40.63636363636363
+          "position": 43.44444444444444
         },
         {
           "keys": [
@@ -10400,9 +10326,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 15,
           "ctr": 0,
-          "position": 10.23076923076923
+          "position": 9.8
         },
         {
           "keys": [
@@ -10516,6 +10442,16 @@
         },
         {
           "keys": [
+            "corporate event management services",
+            "https://framez.sg/corporate-event-management-company"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 28
+        },
+        {
+          "keys": [
             "corporate event management singapore",
             "https://framez.sg/corporate-event-management-company"
           ],
@@ -10530,19 +10466,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 76,
+          "impressions": 73,
           "ctr": 0,
-          "position": 43.36842105263158
-        },
-        {
-          "keys": [
-            "corporate event management solutions",
-            "https://framez.sg/corporate-event-management-company"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 28
+          "position": 44.21917808219178
         },
         {
           "keys": [
@@ -10580,9 +10506,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 13,
+          "impressions": 11,
           "ctr": 0,
-          "position": 50.07692307692308
+          "position": 54
         },
         {
           "keys": [
@@ -10660,9 +10586,9 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 10,
+          "impressions": 7,
           "ctr": 0,
-          "position": 7.5
+          "position": 7.714285714285714
         },
         {
           "keys": [
@@ -10710,9 +10636,9 @@
             "https://framez.sg/singapore-corporate-event-planning-checklist"
           ],
           "clicks": 0,
-          "impressions": 36,
+          "impressions": 34,
           "ctr": 0,
-          "position": 50.94444444444444
+          "position": 51.26470588235294
         },
         {
           "keys": [
@@ -10720,9 +10646,9 @@
             "https://framez.sg/blog"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 45.375
+          "position": 45.42857142857143
         },
         {
           "keys": [
@@ -10730,9 +10656,9 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 30.75
+          "position": 30.571428571428573
         },
         {
           "keys": [
@@ -10760,9 +10686,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 5,
           "ctr": 0,
-          "position": 30.666666666666668
+          "position": 31.8
         },
         {
           "keys": [
@@ -10780,9 +10706,9 @@
             "https://framez.sg/corporate-event-budget-planning-guide"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 13.5
+          "position": 13.428571428571429
         },
         {
           "keys": [
@@ -10800,9 +10726,9 @@
             "https://framez.sg/corporate-event-roi-measurement-guide"
           ],
           "clicks": 0,
-          "impressions": 36,
+          "impressions": 34,
           "ctr": 0,
-          "position": 68.27777777777777
+          "position": 68.52941176470588
         },
         {
           "keys": [
@@ -10820,9 +10746,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 2,
           "ctr": 0,
-          "position": 31
+          "position": 25.5
         },
         {
           "keys": [
@@ -10830,7 +10756,7 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
           "position": 13
         },
@@ -10870,9 +10796,9 @@
             "https://framez.sg/event-management-company-in-singapore"
           ],
           "clicks": 0,
-          "impressions": 54,
+          "impressions": 51,
           "ctr": 0,
-          "position": 61.074074074074076
+          "position": 60.03921568627451
         },
         {
           "keys": [
@@ -10880,9 +10806,9 @@
             "https://framez.sg/event-planner"
           ],
           "clicks": 0,
-          "impressions": 24,
+          "impressions": 22,
           "ctr": 0,
-          "position": 39.083333333333336
+          "position": 39.27272727272727
         },
         {
           "keys": [
@@ -10916,23 +10842,13 @@
         },
         {
           "keys": [
-            "corporate events management company",
-            "https://framez.sg/corporate-event-management-company"
-          ],
-          "clicks": 0,
-          "impressions": 1,
-          "ctr": 0,
-          "position": 29
-        },
-        {
-          "keys": [
             "corporate events market",
             "https://framez.sg/blog"
           ],
           "clicks": 0,
-          "impressions": 7,
+          "impressions": 6,
           "ctr": 0,
-          "position": 41
+          "position": 41.833333333333336
         },
         {
           "keys": [
@@ -10970,9 +10886,9 @@
             "https://framez.sg/blog"
           ],
           "clicks": 0,
-          "impressions": 8,
+          "impressions": 7,
           "ctr": 0,
-          "position": 40
+          "position": 40.57142857142857
         },
         {
           "keys": [
@@ -10990,9 +10906,9 @@
             "https://framez.sg/singapore-corporate-event-planning-checklist"
           ],
           "clicks": 0,
-          "impressions": 5,
+          "impressions": 4,
           "ctr": 0,
-          "position": 15.8
+          "position": 15
         },
         {
           "keys": [
@@ -11020,9 +10936,9 @@
             "https://framez.sg/corporate-event-roi-measurement-guide"
           ],
           "clicks": 0,
-          "impressions": 12,
+          "impressions": 13,
           "ctr": 0,
-          "position": 45.5
+          "position": 45.38461538461539
         },
         {
           "keys": [
@@ -11050,7 +10966,7 @@
             "https://framez.sg/blog"
           ],
           "clicks": 0,
-          "impressions": 2,
+          "impressions": 1,
           "ctr": 0,
           "position": 70
         },
@@ -11080,9 +10996,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 62,
+          "impressions": 63,
           "ctr": 0,
-          "position": 38.483870967741936
+          "position": 38.095238095238095
         },
         {
           "keys": [
@@ -11110,9 +11026,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 28,
+          "impressions": 27,
           "ctr": 0,
-          "position": 49.464285714285715
+          "position": 52.03703703703704
         },
         {
           "keys": [
@@ -11130,9 +11046,9 @@
             "https://framez.sg/corporate-event-management-company"
           ],
           "clicks": 0,
-          "impressions": 17,
+          "impressions": 16,
           "ctr": 0,
-          "position": 30.647058823529413
+          "position": 30.75
         },
         {
           "keys": [
@@ -11160,9 +11076,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 162,
+          "impressions": 169,
           "ctr": 0,
-          "position": 16.808641975308642
+          "position": 16.467455621301774
         },
         {
           "keys": [
@@ -11180,9 +11096,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 194,
+          "impressions": 202,
           "ctr": 0,
-          "position": 18.737113402061855
+          "position": 18.306930693069308
         },
         {
           "keys": [
@@ -11200,9 +11116,9 @@
             "https://framez.sg/"
           ],
           "clicks": 0,
-          "impressions": 1,
+          "impressions": 3,
           "ctr": 0,
-          "position": 1
+          "position": 1.3333333333333333
         },
         {
           "keys": [
@@ -11210,9 +11126,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 35,
+          "impressions": 38,
           "ctr": 0,
-          "position": 12.085714285714285
+          "position": 11.868421052631579
         },
         {
           "keys": [
@@ -11220,9 +11136,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 14,
+          "impressions": 17,
           "ctr": 0,
-          "position": 12.214285714285714
+          "position": 12.176470588235293
         },
         {
           "keys": [
@@ -11230,9 +11146,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 72,
+          "impressions": 77,
           "ctr": 0,
-          "position": 17.805555555555557
+          "position": 17.493506493506494
         },
         {
           "keys": [
@@ -11250,9 +11166,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 121,
+          "impressions": 129,
           "ctr": 0,
-          "position": 19.834710743801654
+          "position": 19.186046511627907
         },
         {
           "keys": [
@@ -11260,9 +11176,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 53,
+          "impressions": 55,
           "ctr": 0,
-          "position": 22.264150943396228
+          "position": 22.30909090909091
         },
         {
           "keys": [
@@ -11280,9 +11196,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 19,
+          "impressions": 20,
           "ctr": 0,
-          "position": 14.68421052631579
+          "position": 14.35
         },
         {
           "keys": [
@@ -11320,9 +11236,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 9,
+          "impressions": 11,
           "ctr": 0,
-          "position": 16.88888888888889
+          "position": 15.181818181818182
         },
         {
           "keys": [
@@ -11330,9 +11246,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 6,
+          "impressions": 7,
           "ctr": 0,
-          "position": 9.5
+          "position": 9.571428571428571
         },
         {
           "keys": [
@@ -11340,9 +11256,9 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 4,
+          "impressions": 6,
           "ctr": 0,
-          "position": 7.5
+          "position": 8
         },
         {
           "keys": [
@@ -11350,9 +11266,39 @@
             "https://framez.sg/dinner-and-dance-event-management-singapore"
           ],
           "clicks": 0,
-          "impressions": 15,
+          "impressions": 17,
           "ctr": 0,
-          "position": 18.466666666666665
+          "position": 19.41176470588235
+        },
+        {
+          "keys": [
+            "diwali gala dinner",
+            "https://framez.sg/festive-corporate-gala-diwali-celebrations"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "keys": [
+            "dnd event company",
+            "https://framez.sg/dinner-and-dance-event-management-singapore"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 31
+        },
+        {
+          "keys": [
+            "dvcon",
+            "https://dvconindia.framez.sg/"
+          ],
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 73
         }
       ],
       "responseAggregationType": "byPage"
