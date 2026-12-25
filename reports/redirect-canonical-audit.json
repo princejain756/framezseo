@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T04:16:00.739979+00:00",
+  "generated_at": "2026-12-25T19:30:55.042226+00:00",
   "date_sgt": "2026-12-10",
-  "canonical_checked": 37,
+  "canonical_checked": 38,
   "canonical_issues_count": 0,
   "canonical_issues": [],
   "legacy_redirect_checks": [
@@ -422,6 +422,15 @@
       "hops": [],
       "hop_count": 0,
       "canonical": "https://framez.sg/sustainable-corporate-events-esg-guide-singapore-india",
+      "hygiene_ok": true
+    },
+    {
+      "initial_url": "https://framez.sg/sales-kickoff-and-dealer-meet-production-guide",
+      "final_url": "https://framez.sg/sales-kickoff-and-dealer-meet-production-guide",
+      "final_status": 200,
+      "hops": [],
+      "hop_count": 0,
+      "canonical": "https://framez.sg/sales-kickoff-and-dealer-meet-production-guide",
       "hygiene_ok": true
     }
   ]

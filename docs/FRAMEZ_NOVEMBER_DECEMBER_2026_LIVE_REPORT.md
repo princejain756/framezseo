@@ -5,7 +5,7 @@
 **Prepared by:** ADELEV8 Growth & Search Engineering (`https://adelev8.com`)  
 **Service Cycle:** 14 November 2026 to 14 December 2026  
 **Scope:** Technical SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Analytics, Lead Security & B2B LinkedIn Performance  
-**Report Date:** 25 December 2026  
+**Report Date:** 26 December 2026  
 
 ---
 
@@ -17,9 +17,9 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 - **Search Inventory:** **37 verified canonical pages** at cycle close on 14 December (up from 26 at end of October; **38 live today**), with **0 broken links** and **38/38** live pages tracked in Google Analytics 4.
 - **GEO & AEO Readiness Score:** **89.1 / 100**, with **100%** structured data compliance (`102/102` role checks), **0** render-blocking scripts, **0** images missing explicit dimensions, and full 37-page AI search directory alignment.
 - **Google Search Console (`2026-11-26 to 2026-12-23`):** **77 clicks** and **9,569 impressions** across search (Singapore up to **7 clicks / 6,304 impressions**; India at **69 clicks / 2,925 impressions** with average position improved to **26.5**).
-- **Website Traffic & Inquiries (GA4, 28 Days):** **766** active users, **820** sessions, **954** page views, **39** inquiry CTA clicks, and **10** tracked form lead events (plus **3** active users arriving from AI Assistants).
+- **Website Traffic & Inquiries (GA4, 28 Days):** **768** active users, **817** sessions, **947** page views, **37** inquiry CTA clicks, and **9** tracked form lead events (plus **3** active users arriving from AI Assistants).
 - **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **4,652** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
-- **Lead Pipeline & Security:** **7** verified corporate form inquiries received this cycle (**10** cumulative), with **433** spam bot submissions blocked.
+- **Lead Pipeline & Security:** **7** verified corporate form inquiries received this cycle (**10** cumulative), with **434** spam bot submissions blocked.
 
 ---
 
@@ -165,28 +165,28 @@ These queries already rank on page 1 (position 10 or better) and represent immed
 
 | GA4 Metric (Last 28 Days) | Value |
 | --- | ---: |
-| **Active Users** | **766** |
-| **New Users** | **748** |
-| **Total Sessions** | **820** |
-| **Page Views** | **954** |
-| **Tracked Key Events (Lead Submissions)** | **10** |
-| **Inquiry CTA Clicks** | **39** |
+| **Active Users** | **768** |
+| **New Users** | **751** |
+| **Total Sessions** | **817** |
+| **Page Views** | **947** |
+| **Tracked Key Events (Lead Submissions)** | **9** |
+| **Inquiry CTA Clicks** | **37** |
 | **WhatsApp Clicks** | **1** |
 | **Email Clicks** | **1** |
 
 ### 5.1 Traffic Acquisition Channels (28 Days)
 | Channel Group | Active Users | Sessions | Page Views |
 | --- | ---: | ---: | ---: |
-| Direct | 673 | 686 | 753 |
-| Organic Search | 63 | 93 | 154 |
-| Organic Social | 16 | 16 | 23 |
-| Unassigned | 11 | 12 | 3 |
-| Referral | 9 | 14 | 19 |
+| Direct | 675 | 690 | 753 |
+| Organic Search | 61 | 85 | 148 |
+| Organic Social | 18 | 18 | 25 |
+| Referral | 8 | 13 | 16 |
+| Unassigned | 8 | 9 | 3 |
 | AI Assistant | 1 | 1 | 2 |
 
 ### 5.2 Inquiry Pipeline & 7-Layer Spam Protection
 - **Verified Corporate Form Inquiries:** **7** during this cycle (**10** cumulative).
-- **Automated Spam Submissions Blocked:** **186** during this cycle (**433** cumulative).
+- **Automated Spam Submissions Blocked:** **187** during this cycle (**434** cumulative).
 
 ---
 
