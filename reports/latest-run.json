@@ -1,19 +1,18 @@
 {
-  "generated_at": "2026-12-26T04:18:57.275858+00:00",
+  "generated_at": "2026-12-26T19:33:16.091580+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
-    "date_sgt": "2026-12-26",
-    "action_id": "c5_redirect_canonical_audit_1",
-    "title": "301 Redirect & Canonical Header Audit",
-    "kind": "tech_audit",
-    "target_file": "reports/redirect-canonical-audit.json",
+    "date_sgt": "2026-12-27",
+    "action_id": "c5_wave8_preflight",
+    "title": "Wave 8 Pre-Flight: Singapore D&D Emcee & AV Guide",
+    "kind": "preflight",
+    "target_file": "singapore-dinner-and-dance-emcee-and-av-guide.php",
     "target_url": null,
     "status": "ok",
-    "message": "Redirect & canonical hygiene crawl finished (38 canonicals, 0 issues).",
-    "timestamp": "2026-12-26T04:15:54.972474+00:00",
-    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/redirect-canonical-audit.json",
-    "canonical_issues_count": 0
+    "message": "Preflight ready for wave8_2026_12_28.",
+    "timestamp": "2026-12-26T19:30:01.386626+00:00",
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/preflight-wave8_2026_12_28.json"
   },
   "audit": {
     "urls": 38,
@@ -50,7 +49,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-26T04:17:20.945742+00:00",
+    "generated_at": "2026-12-26T19:31:29.069081+00:00",
     "total_urls": 38,
     "core_urls": 20,
     "guide_urls": 18,
@@ -71,13 +70,13 @@
     "submitted": 0,
     "status": null
   },
-  "gsc": "ok",
-  "ga4": "ok",
+  "gsc": "reauth_required",
+  "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 42.93,
-  "deepseek_summary": "Singapore shows 5,549 impressions and 8 clicks at 0.0014 CTR and position 47.1, while India shows 2,457 impressions and 50 clicks at 0.0204 CTR and position 24.7. GEO readiness is 89.1 with page-1 CTR hygiene at 0.0, so today's priority is fixing page-1 zero-CTR titles and Singapore virtual and dinner and dance landing pages.",
+  "deepseek_latency": 61.5,
+  "deepseek_summary": "Singapore shows 5,549 impressions and 8 clicks at 0.0014 CTR and position 47.1, while India shows 2,457 impressions and 50 clicks at 0.0204 CTR and position 24.7. GEO readiness is 89.1 with page1 CTR hygiene at 0.0, so today's priority is rewriting page1 zero-CTR titles and meta and building the virtual event and Dinner and Dance citation clusters.",
   "leads": {
     "verified_total": 10,
-    "spam_blocked_total": 434
+    "spam_blocked_total": 435
   }
 }
