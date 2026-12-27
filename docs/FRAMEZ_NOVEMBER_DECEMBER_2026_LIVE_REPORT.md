@@ -5,7 +5,7 @@
 **Prepared by:** ADELEV8 Growth & Search Engineering (`https://adelev8.com`)  
 **Service Cycle:** 14 November 2026 to 14 December 2026  
 **Scope:** Technical SEO, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Analytics, Lead Security & B2B LinkedIn Performance  
-**Report Date:** 27 December 2026  
+**Report Date:** 28 December 2026  
 
 ---
 
@@ -14,8 +14,8 @@
 During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on turning Framez's technical foundation into commercial search visibility across **Singapore** and **Bangalore**, unifying analytics across every commercial page, launching 10 new commercial and planning pages within the cycle (plus 1 existing Health & Safety page added to the sitemap, bringing inventory from 26 to 37 as of 14 December), and raising live search and AI-readiness quality.
 
 ### Headline Results
-- **Search Inventory:** **37 verified canonical pages** at cycle close on 14 December (up from 26 at end of October; **38 live today**), with **0 broken links** and **38/38** live pages tracked in Google Analytics 4.
-- **GEO & AEO Readiness Score:** **89.1 / 100**, with **100%** structured data compliance (`102/102` role checks), **0** render-blocking scripts, **0** images missing explicit dimensions, and full 37-page AI search directory alignment.
+- **Search Inventory:** **37 verified canonical pages** at cycle close on 14 December (up from 26 at end of October; **39 live today**), with **0 broken links** and **39/39** live pages tracked in Google Analytics 4.
+- **GEO & AEO Readiness Score:** **89.0 / 100**, with **100%** structured data compliance (`102/102` role checks), **0** render-blocking scripts, **0** images missing explicit dimensions, and full 37-page AI search directory alignment.
 - **Google Search Console (`2026-11-27 to 2026-12-24`):** **69 clicks** and **9,403 impressions** across search (Singapore up to **7 clicks / 6,304 impressions**; India at **69 clicks / 2,925 impressions** with average position improved to **26.5**).
 - **Website Traffic & Inquiries (GA4, 28 Days):** **768** active users, **817** sessions, **947** page views, **37** inquiry CTA clicks, and **9** tracked form lead events (plus **3** active users arriving from AI Assistants).
 - **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **4,653** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
@@ -192,31 +192,31 @@ These queries already rank on page 1 (position 10 or better) and represent immed
 
 ## 6. Technical Health & GEO / AEO Readiness Scorecard
 
-Overall live website readiness score: **89.1 / 100** across **38** verified canonical pages (**0** broken links, **38/38** pages tracked in GA4).
+Overall live website readiness score: **89.0 / 100** across **39** verified canonical pages (**0** broken links, **39/39** pages tracked in GA4).
 
 | Readiness Pillar | Score | Max | Verified Outcome |
 | --- | ---: | ---: | --- |
-| **Structured Data (Schema)** | **25.0** | 25.0 | `105/105` expected page-role schema checks passing |
-| **AI Search Directory Parity** | **20.0** | 20.0 | Complete (38/38 live URLs aligned in `llms.txt` and `llms-full.txt`) |
+| **Structured Data (Schema)** | **25.0** | 25.0 | `108/108` expected page-role schema checks passing |
+| **AI Search Directory Parity** | **20.0** | 20.0 | Complete (39/39 live URLs aligned in `llms.txt` and `llms-full.txt`) |
 | **HTTPS & Mixed-Content Security** | **15.0** | 15.0 | `0` insecure assets or legacy map embeds across all pages |
 | **Script & Rendering Speed** | **15.0** | 15.0 | `0` render-blocking scripts, `0` duplicate library loads |
-| **Image Sizing & Lazy Loading** | **14.1** | 15.0 | `1` images missing dimensions, `39` above-the-fold logos loaded eagerly |
+| **Image Sizing & Lazy Loading** | **14.0** | 15.0 | `2` images missing dimensions, `40` above-the-fold logos loaded eagerly |
 | **Page-1 Zero-CTR Capture** | **0.0** | 10.0 | Primary focus for the upcoming cycle (titles, snippets & FAQ conversion) |
 
 ### 6.1 Structured Data Coverage Across Live Pages
 | Schema Type | Pages Covered | Coverage |
 | --- | ---: | ---: |
-| `Organization` | 38 / 38 | 100.0% |
-| `BreadcrumbList` | 37 / 38 | 97.4% |
-| `FAQPage` | 33 / 38 | 86.8% |
-| `Article` | 19 / 38 | 50.0% |
-| `SpeakableSpecification` | 17 / 38 | 44.7% |
-| `Service` | 13 / 38 | 34.2% |
-| `ProfessionalService` | 4 / 38 | 10.5% |
+| `Organization` | 39 / 39 | 100.0% |
+| `BreadcrumbList` | 38 / 39 | 97.4% |
+| `FAQPage` | 34 / 39 | 87.2% |
+| `Article` | 20 / 39 | 51.3% |
+| `SpeakableSpecification` | 18 / 39 | 46.2% |
+| `Service` | 13 / 39 | 33.3% |
+| `ProfessionalService` | 4 / 39 | 10.3% |
 
 ### 6.2 Entity & Brand Disambiguation Verification
-- **Dual-HQ & Credentials Verified:** Office details for Prudential Tower (Singapore) and Koramangala (Bengaluru), ISO 9001:2015 and ISO 27001:2013 certificate proofs, and consistent brand entity alignment are verified across all 38 live pages.
-- **Crawl Health:** 38 live URLs audited with 0 broken links and 0 critical technical issues.
+- **Dual-HQ & Credentials Verified:** Office details for Prudential Tower (Singapore) and Koramangala (Bengaluru), ISO 9001:2015 and ISO 27001:2013 certificate proofs, and consistent brand entity alignment are verified across all 39 live pages.
+- **Crawl Health:** 39 live URLs audited with 0 broken links and 0 critical technical issues.
 
 ---
 

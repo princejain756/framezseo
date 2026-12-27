@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T04:16:26.578240+00:00",
+  "generated_at": "2026-12-27T19:31:45.245144+00:00",
   "site": "https://framez.sg",
-  "sitemap_urls": 38,
-  "audited": 38,
+  "sitemap_urls": 39,
+  "audited": 39,
   "broken": [],
   "pages_with_issues": 0,
   "issue_counts": {},
@@ -10,7 +10,10 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/blog",
+    "https://framez.sg/singapore-dinner-and-dance-emcee-and-av-guide"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -291,9 +294,9 @@
     {
       "url": "https://framez.sg/blog",
       "status": 200,
-      "sha256": "c830a1fdf1aa7b45da64e2383d418b5d50930b5215ea5e5d94ad3a7770ae5d6a",
-      "content_length": 66951,
-      "sitemap_lastmod": "2026-12-21",
+      "sha256": "1ca62ab7f8cd174ffbba4ce82afd005e526a772b9dbe925a0e101b2a0b45c019",
+      "content_length": 67781,
+      "sitemap_lastmod": "2026-12-27",
       "issues": [],
       "title": "Corporate Event Planning Guides & Insights | Framez",
       "title_len": 51,
@@ -302,11 +305,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 982,
-      "images": 25,
+      "word_count": 1011,
+      "images": 26,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 62,
+      "internal_links": 63,
       "jsonld_types": [
         "CollectionPage",
         "BreadcrumbList",
@@ -1055,6 +1058,34 @@
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
       "internal_links": 44,
+      "jsonld_types": [
+        "WebPage",
+        "BreadcrumbList",
+        "Article",
+        "FAQPage",
+        "Organization",
+        "WebSite"
+      ]
+    },
+    {
+      "url": "https://framez.sg/singapore-dinner-and-dance-emcee-and-av-guide",
+      "status": 200,
+      "sha256": "6ec43d51b091c4d64ff2b26db022431101b60537e45059aef1e68032b1819605",
+      "content_length": 43701,
+      "sitemap_lastmod": "2026-12-27",
+      "issues": [],
+      "title": "Singapore D&D Emcee & AV Production Guide | Framez",
+      "title_len": 50,
+      "description_len": 132,
+      "canonical": "https://framez.sg/singapore-dinner-and-dance-emcee-and-av-guide",
+      "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+      "h1_count": 1,
+      "has_ga4": true,
+      "word_count": 608,
+      "images": 4,
+      "images_missing_alt": 0,
+      "images_duplicate_alt": 0,
+      "internal_links": 43,
       "jsonld_types": [
         "WebPage",
         "BreadcrumbList",
