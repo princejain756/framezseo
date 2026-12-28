@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T03:00:46.732462+00:00",
+  "generated_at": "2026-12-28T03:01:01.582376+00:00",
   "company_id": "31036893",
   "company_name": "Frame Events & Productions",
-  "followers_total": 4653,
+  "followers_total": null,
   "sources": {
     "content": {
       "type": "xls",
@@ -12,12 +12,12 @@
     },
     "visitors": {
       "type": "xls",
-      "file": "visitors__frame-events-productions_visitors_1798340429127.xls",
+      "file": "visitors__frame-events-productions_visitors_1798426832690.xls",
       "rows": 90
     },
     "followers": {
       "type": "xls",
-      "file": "followers__frame-events-productions_followers_1798340441869.xls",
+      "file": "followers__frame-events-productions_followers_1798426845477.xls",
       "rows": 90
     }
   },
@@ -62,39 +62,39 @@
       }
     },
     "last_30d": {
-      "start": "2026-11-28",
-      "end": "2026-12-27",
+      "start": "2026-11-29",
+      "end": "2026-12-28",
       "content": {
-        "days_count": 28,
-        "start": "2026-11-28",
-        "end": "2026-12-27",
-        "impressions_organic": 3461,
+        "days_count": 27,
+        "start": "2026-11-29",
+        "end": "2026-12-28",
+        "impressions_organic": 3447,
         "impressions_sponsored": 0,
-        "impressions_total": 3461,
-        "clicks_organic": 108,
+        "impressions_total": 3447,
+        "clicks_organic": 107,
         "clicks_sponsored": 0,
-        "clicks_total": 108,
+        "clicks_total": 107,
         "reactions_total": 16,
         "comments_total": 1,
         "reposts_total": 0
       },
       "visitors": {
         "days_count": 28,
-        "start": "2026-11-28",
-        "end": "2026-12-27",
-        "page_views_total": 431,
-        "unique_visitors_total": 146
+        "start": "2026-11-29",
+        "end": "2026-12-28",
+        "page_views_total": 467,
+        "unique_visitors_total": 148
       },
       "followers": {
         "days_count": 28,
-        "start": "2026-11-28",
-        "end": "2026-12-27",
-        "followers_organic": 67,
+        "start": "2026-11-29",
+        "end": "2026-12-28",
+        "followers_organic": 65,
         "followers_sponsored": 0,
-        "followers_total_new": 67
+        "followers_total_new": 65
       },
-      "engagement_rate_pct": 3.61,
-      "ctr_pct": 3.12,
+      "engagement_rate_pct": 3.6,
+      "ctr_pct": 3.1,
       "data_range_available": {
         "content_min": "2026-09-27",
         "content_max": "2026-12-25"
@@ -118,19 +118,19 @@
         "reposts_total": 0
       },
       "visitors": {
-        "days_count": 11,
+        "days_count": 12,
         "start": "2026-12-15",
         "end": "2027-01-15",
-        "page_views_total": 165,
-        "unique_visitors_total": 57
+        "page_views_total": 208,
+        "unique_visitors_total": 63
       },
       "followers": {
-        "days_count": 11,
+        "days_count": 12,
         "start": "2026-12-15",
         "end": "2027-01-15",
-        "followers_organic": 22,
+        "followers_organic": 24,
         "followers_sponsored": 0,
-        "followers_total_new": 22
+        "followers_total_new": 24
       },
       "engagement_rate_pct": 3.7,
       "ctr_pct": 2.99,

@@ -1,8 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:33:13.676684+00:00",
-  "waves_deployed_this_run": [
-    "https://framez.sg/singapore-dinner-and-dance-emcee-and-av-guide"
-  ],
+  "generated_at": "2026-12-28T04:18:18.862935+00:00",
+  "waves_deployed_this_run": [],
   "daily_action": {
     "status": "wave_release_day",
     "action": {
@@ -18,7 +16,7 @@
     "urls": 39,
     "issues": 0,
     "broken": 0,
-    "changed": 2,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -49,7 +47,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-27T19:31:47.793067+00:00",
+    "generated_at": "2026-12-28T04:16:31.439652+00:00",
     "total_urls": 39,
     "core_urls": 20,
     "guide_urls": 19,
@@ -62,24 +60,21 @@
   },
   "sitemap": {
     "urls": 39,
-    "added": [
-      "https://framez.sg/singapore-dinner-and-dance-emcee-and-av-guide"
-    ],
+    "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
-    "submitted": 2,
-    "status": 200,
-    "ok": true
+    "submitted": 0,
+    "status": null
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 37.85,
-  "deepseek_summary": "Singapore carries 5549 impressions but only 8 clicks at 0.0014 CTR and average position 47.1, while India delivers 50 clicks from 2457 impressions at 0.0204 CTR and position 24.7. GEO readiness is 89.0 with full schema and llms.txt parity, but page 1 CTR hygiene scores 0 of 10, so today's priority is converting page 1 zero CTR Singapore D&D and gala queries plus fixing lazy loading on 40 images.",
+  "deepseek_latency": 60.98,
+  "deepseek_summary": "Singapore shows 5549 impressions and 8 clicks at 0.0014 CTR and position 47.1, while India shows 2457 impressions and 50 clicks at 0.0204 CTR and position 24.7. GEO readiness is 89.0 with page1_ctr_hygiene at 0.0, so today's priority is fixing page-1 zero-CTR pages and the Singapore virtual event and dinner and dance clusters.",
   "leads": {
     "verified_total": 10,
-    "spam_blocked_total": 435
+    "spam_blocked_total": 436
   }
 }
