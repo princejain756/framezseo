@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T04:16:28.826873+00:00",
+  "generated_at": "2026-12-28T19:31:39.332071+00:00",
   "site": "https://framez.sg",
   "sitemap_urls": 39,
   "audited": 39,
@@ -10,7 +10,9 @@
     "titles": {},
     "descriptions": {}
   },
-  "changed_urls": [],
+  "changed_urls": [
+    "https://framez.sg/dinner-and-dance-event-management-singapore"
+  ],
   "pages": [
     {
       "url": "https://framez.sg/",
@@ -814,9 +816,9 @@
     {
       "url": "https://framez.sg/dinner-and-dance-event-management-singapore",
       "status": 200,
-      "sha256": "93facd1f2b1ed7850a5901dc52fe05b30a3a5ff8720e0f01444cdf53743c66b7",
-      "content_length": 49037,
-      "sitemap_lastmod": "2026-11-21",
+      "sha256": "52dce58ae64f027872bb80c24ef89f54371fc6bda2a807e221dc5f8e146d2856",
+      "content_length": 49562,
+      "sitemap_lastmod": "2026-12-28",
       "issues": [],
       "title": "Dinner & Dance Event Management Singapore | Framez",
       "title_len": 50,
@@ -825,11 +827,11 @@
       "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       "h1_count": 1,
       "has_ga4": true,
-      "word_count": 957,
+      "word_count": 981,
       "images": 5,
       "images_missing_alt": 0,
       "images_duplicate_alt": 0,
-      "internal_links": 45,
+      "internal_links": 46,
       "jsonld_types": [
         "WebPage",
         "BreadcrumbList",
