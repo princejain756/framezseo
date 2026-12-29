@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:35:27.873879+00:00",
+  "generated_at": "2026-12-29T04:18:33.213621+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -10,27 +10,15 @@
     "target_file": "dinner-and-dance-event-management-singapore.php",
     "target_url": "https://framez.sg/dinner-and-dance-event-management-singapore",
     "status": "ok",
-    "message": "Cross-link block fz-c5-dnd-emcee-link synced on dinner-and-dance-event-management-singapore.php.",
-    "timestamp": "2026-12-28T19:30:06.628235+00:00",
-    "changed_files": [
-      "dinner-and-dance-event-management-singapore.php"
-    ],
-    "receipt": {
-      "file": "dinner-and-dance-event-management-singapore.php",
-      "changed": true,
-      "bytes_before": 15899,
-      "bytes_after": 16424,
-      "sha256_before": "62b94e0d7d35142cecf92ab93ed9b7684224b7e61c2e5268ec4470a992dda425",
-      "sha256_after": "7a74e722df6f7e096c140b1b90dbc9b9110ac201526e8fd56308afc9566abf35",
-      "readback_sha256": "7a74e722df6f7e096c140b1b90dbc9b9110ac201526e8fd56308afc9566abf35",
-      "sha256_verified": true
-    }
+    "message": "dinner-and-dance-event-management-singapore.php already contains fz-c5-dnd-emcee-link",
+    "timestamp": "2026-12-29T04:15:03.288137+00:00",
+    "changed_files": []
   },
   "audit": {
     "urls": 39,
     "issues": 0,
     "broken": 0,
-    "changed": 1,
+    "changed": 0,
     "issue_counts": {}
   },
   "geo_audit": {
@@ -61,7 +49,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-28T19:31:42.025597+00:00",
+    "generated_at": "2026-12-29T04:16:32.757245+00:00",
     "total_urls": 39,
     "core_urls": 20,
     "guide_urls": 19,
@@ -76,7 +64,7 @@
     "urls": 39,
     "added": [],
     "removed": [],
-    "uploaded": true
+    "uploaded": false
   },
   "indexnow": {
     "submitted": 1,
@@ -86,8 +74,8 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 50.09,
-  "deepseek_summary": "Global GSC shows 69 clicks, 9,403 impressions, 0.73% CTR and position 38.0; India delivers 50 clicks at 2.04% CTR and position 24.7, while Singapore has 5,549 impressions but only 8 clicks at 0.14% CTR and position 47.1. GEO readiness is 89.0 with page-1 CTR hygiene at 0.0, so today's priority is fixing Singapore page-1 zero-CTR pages and virtual event query relevance before the 2027-01-04 hybrid summit guide.",
+  "deepseek_latency": 72.82,
+  "deepseek_summary": "Singapore shows 5,549 impressions and 8 clicks at 0.0014 CTR and position 47.1, while India shows 2,457 impressions and 50 clicks at 0.0204 CTR and position 24.7. GEO readiness is 89.0 with page-1 CTR hygiene at 0.0, so today's priority is converting page-1 zero-CTR Singapore queries and dinner and dance demand into clicks.",
   "leads": {
     "verified_total": 10,
     "spam_blocked_total": 436

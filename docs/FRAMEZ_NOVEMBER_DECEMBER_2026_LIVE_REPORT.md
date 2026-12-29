@@ -18,7 +18,7 @@ During the **14 November to 14 December 2026** service cycle, ADELEV8 focused on
 - **GEO & AEO Readiness Score:** **89.0 / 100**, with **100%** structured data compliance (`102/102` role checks), **0** render-blocking scripts, **0** images missing explicit dimensions, and full 37-page AI search directory alignment.
 - **Google Search Console (`2026-11-27 to 2026-12-24`):** **69 clicks** and **9,403 impressions** across search (Singapore up to **7 clicks / 6,304 impressions**; India at **69 clicks / 2,925 impressions** with average position improved to **26.5**).
 - **Website Traffic & Inquiries (GA4, 28 Days):** **768** active users, **817** sessions, **947** page views, **37** inquiry CTA clicks, and **9** tracked form lead events (plus **3** active users arriving from AI Assistants).
-- **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **0** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
+- **B2B LinkedIn Growth (14 Nov to 14 Dec, 100% Organic):** **4,653** total followers (**+89** new this cycle), **3,907** organic impressions, **204** direct clicks (**5.22%** CTR), and **5.73%** engagement rate.
 - **Lead Pipeline & Security:** **7** verified corporate form inquiries received this cycle (**10** cumulative), with **436** spam bot submissions blocked.
 
 ---
@@ -224,7 +224,7 @@ Overall live website readiness score: **89.0 / 100** across **39** verified cano
 
 Sourced from official LinkedIn Page Analytics for Frame Events & Productions (**2026-11-14 to 2026-12-14**, full 31-day window, 100% organic with zero paid spend).
 
-- **Total Page Followers:** **0** (**+89** new organic followers this cycle)
+- **Total Page Followers:** **4,653** (**+89** new organic followers this cycle)
 
 | LinkedIn Metric | 14 Nov to 14 Dec 2026 | Context |
 | --- | ---: | --- |
@@ -241,7 +241,7 @@ Sourced from official LinkedIn Page Analytics for Frame Events & Productions (**
 ### 7.1 Top LinkedIn Post Published in Cycle
 | Date | Post Summary | Type | Impressions | Clicks | Reactions | Comments | Reposts | Eng. Rate |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 2026-12-11 | We're Hiring! / Senior 2D Designer Location: Bengaluru Experience: 5+ Years Industry: Events... | Organic | 2,495 | 56 | 12 | 1 | 3 | 2.89% |
+| 2026-12-11 | We're Hiring! / Senior 2D Designer Location: Bengaluru Experience: 5+ Years Industry: Events... | Organic | 2,551 | 57 | 12 | 1 | 3 | 2.86% |
 
 ---
 
