@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:33:02.401651+00:00",
+  "generated_at": "2026-12-30T04:19:24.643920+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": null,
     "status": "ok",
     "message": "CTR digest saved for 2026-11-27 to 2026-12-24 (23 page-1 zero-CTR URLs).",
-    "timestamp": "2026-12-29T19:30:01.862071+00:00",
+    "timestamp": "2026-12-30T04:15:01.656622+00:00",
     "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/ctr-digest-2026-12-30.json"
   },
   "audit": {
@@ -49,7 +49,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-29T19:31:32.057588+00:00",
+    "generated_at": "2026-12-30T04:16:31.584305+00:00",
     "total_urls": 39,
     "core_urls": 20,
     "guide_urls": 19,
@@ -73,8 +73,8 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 43.47,
-  "deepseek_summary": "Singapore shows 5549 impressions, 8 clicks, 0.0014 CTR and position 47.1, while India shows 2457 impressions, 50 clicks, 0.0204 CTR and position 24.7. GEO readiness is 89.0 but page1 CTR hygiene is 0.0, so today's priority is fixing page-1 zero-CTR pages and the Singapore virtual event and dinner and dance clusters.",
+  "deepseek_latency": 51.87,
+  "deepseek_summary": "India delivers 50 clicks from 2,457 impressions at position 24.7 while Singapore delivers 8 clicks from 5,549 impressions at position 47.1; GEO readiness is 89.0 with page1 CTR hygiene at 0.0. Top priority is to fix page1 zero CTR pages and the Singapore virtual event query cluster.",
   "leads": {
     "verified_total": 10,
     "spam_blocked_total": 439
