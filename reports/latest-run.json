@@ -1,18 +1,47 @@
 {
-  "generated_at": "2026-12-30T04:19:24.643920+00:00",
+  "generated_at": "2026-12-30T19:33:28.816362+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
-    "date_sgt": "2026-12-30",
-    "action_id": "c5_mid_cycle_velocity_audit",
-    "title": "Cycle 5 Mid-Month GSC Velocity & CTR Digest",
-    "kind": "gsc_audit",
-    "target_file": "reports/latest-gsc.json",
-    "target_url": null,
+    "date_sgt": "2026-12-31",
+    "action_id": "c5_llms_parity_sync_2",
+    "title": "llms.txt & llms-full.txt Year-End Parity Sync",
+    "kind": "geo_sync",
+    "target_file": "llms-full.txt",
+    "target_url": "https://framez.sg/llms-full.txt",
     "status": "ok",
-    "message": "CTR digest saved for 2026-11-27 to 2026-12-24 (23 page-1 zero-CTR URLs).",
-    "timestamp": "2026-12-30T04:15:01.656622+00:00",
-    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/ctr-digest-2026-12-30.json"
+    "message": "Synced llms.txt & llms-full.txt against 39 sitemap URLs and pinged IndexNow.",
+    "timestamp": "2026-12-30T19:30:06.619200+00:00",
+    "target_urls": [
+      "https://framez.sg/llms.txt",
+      "https://framez.sg/llms-full.txt"
+    ],
+    "sha256_receipts": [
+      {
+        "file": "llms.txt",
+        "changed": false,
+        "sha256_before": "6c25fb37a2cc97025fc93349b4def6b2a9b71cc4258270e001d878c27164a67a",
+        "sha256_after": "6c25fb37a2cc97025fc93349b4def6b2a9b71cc4258270e001d878c27164a67a",
+        "sha256_verified": true
+      },
+      {
+        "file": "llms-full.txt",
+        "changed": false,
+        "sha256_before": "bc3de209217876b46557e1fbf5af08d9b0681b63233fb6c1356bfc4974b61a29",
+        "sha256_after": "bc3de209217876b46557e1fbf5af08d9b0681b63233fb6c1356bfc4974b61a29",
+        "sha256_verified": true
+      }
+    ],
+    "indexnow": {
+      "submitted": 2,
+      "status": 200,
+      "ok": true,
+      "urls": [
+        "https://framez.sg/llms-full.txt",
+        "https://framez.sg/llms.txt"
+      ]
+    },
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/llms-parity-2026-12-01.json"
   },
   "audit": {
     "urls": 39,
@@ -49,7 +78,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-30T04:16:31.584305+00:00",
+    "generated_at": "2026-12-30T19:31:35.905135+00:00",
     "total_urls": 39,
     "core_urls": 20,
     "guide_urls": 19,
@@ -67,14 +96,15 @@
     "uploaded": false
   },
   "indexnow": {
-    "submitted": 0,
-    "status": null
+    "submitted": 1,
+    "status": 200,
+    "ok": true
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 51.87,
-  "deepseek_summary": "India delivers 50 clicks from 2,457 impressions at position 24.7 while Singapore delivers 8 clicks from 5,549 impressions at position 47.1; GEO readiness is 89.0 with page1 CTR hygiene at 0.0. Top priority is to fix page1 zero CTR pages and the Singapore virtual event query cluster.",
+  "deepseek_latency": 65.18,
+  "deepseek_summary": "Singapore shows 5,549 impressions and 8 clicks at 0.0014 CTR and position 47.1, while India shows 2,457 impressions and 50 clicks at 0.0204 CTR and position 24.7. GEO readiness is 89.0 with page-1 CTR hygiene at 0.0, so today's priority is fixing Singapore page-1 zero-CTR pages and the virtual event cluster.",
   "leads": {
     "verified_total": 10,
     "spam_blocked_total": 439

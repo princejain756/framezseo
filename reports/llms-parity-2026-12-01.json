@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T04:15:06.119099+00:00",
+  "generated_at": "2026-12-30T19:30:06.618555+00:00",
   "parity": {
     "llms.txt": {
-      "sitemap_urls_checked": 38,
+      "sitemap_urls_checked": 39,
       "missing_before": 0,
       "parity_complete": true
     },
     "llms-full.txt": {
-      "sitemap_urls_checked": 38,
+      "sitemap_urls_checked": 39,
       "missing_before": 0,
       "parity_complete": true
     }
