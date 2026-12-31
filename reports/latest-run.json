@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:33:28.816362+00:00",
+  "generated_at": "2026-12-31T04:18:28.750296+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
@@ -11,7 +11,7 @@
     "target_url": "https://framez.sg/llms-full.txt",
     "status": "ok",
     "message": "Synced llms.txt & llms-full.txt against 39 sitemap URLs and pinged IndexNow.",
-    "timestamp": "2026-12-30T19:30:06.619200+00:00",
+    "timestamp": "2026-12-31T04:15:05.830760+00:00",
     "target_urls": [
       "https://framez.sg/llms.txt",
       "https://framez.sg/llms-full.txt"
@@ -78,7 +78,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-30T19:31:35.905135+00:00",
+    "generated_at": "2026-12-31T04:16:35.095695+00:00",
     "total_urls": 39,
     "core_urls": 20,
     "guide_urls": 19,
@@ -103,10 +103,10 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 65.18,
-  "deepseek_summary": "Singapore shows 5,549 impressions and 8 clicks at 0.0014 CTR and position 47.1, while India shows 2,457 impressions and 50 clicks at 0.0204 CTR and position 24.7. GEO readiness is 89.0 with page-1 CTR hygiene at 0.0, so today's priority is fixing Singapore page-1 zero-CTR pages and the virtual event cluster.",
+  "deepseek_latency": 66.03,
+  "deepseek_summary": "Singapore shows 5,549 impressions but only 8 clicks at 0.0014 CTR and average position 47.1, while India shows 2,457 impressions, 50 clicks, 0.0204 CTR, and position 24.7. GEO readiness is 89.0 with page-1 CTR hygiene at 0.0, so today's priority is fixing zero-CTR page-1 titles and meta plus Singapore virtual event and dinner and dance query pages.",
   "leads": {
     "verified_total": 10,
-    "spam_blocked_total": 439
+    "spam_blocked_total": 440
   }
 }

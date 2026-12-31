@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-30T03:00:48.152918+00:00",
+  "generated_at": "2026-12-31T03:00:46.838272+00:00",
   "company_id": "31036893",
   "company_name": "Frame Events & Productions",
-  "followers_total": 4654,
+  "followers_total": 4657,
   "sources": {
     "content": {
       "type": "xls",
-      "file": "content__frame-events-productions_content_1798599616661.xls",
+      "file": "content__frame-events-productions_content_1798686014292.xls",
       "rows": 90,
       "posts": 8
     },
     "visitors": {
       "type": "xls",
-      "file": "visitors__frame-events-productions_visitors_1798599630485.xls",
+      "file": "visitors__frame-events-productions_visitors_1798686027256.xls",
       "rows": 90
     },
     "followers": {
       "type": "xls",
-      "file": "followers__frame-events-productions_followers_1798599643231.xls",
+      "file": "followers__frame-events-productions_followers_1798686039957.xls",
       "rows": 90
     }
   },
@@ -57,86 +57,86 @@
       "engagement_rate_pct": 5.73,
       "ctr_pct": 5.22,
       "data_range_available": {
-        "content_min": "2026-09-30",
-        "content_max": "2026-12-28"
+        "content_min": "2026-10-01",
+        "content_max": "2026-12-29"
       }
     },
     "last_30d": {
-      "start": "2026-12-01",
-      "end": "2026-12-30",
+      "start": "2026-12-02",
+      "end": "2026-12-31",
       "content": {
         "days_count": 28,
-        "start": "2026-12-01",
-        "end": "2026-12-30",
-        "impressions_organic": 3665,
+        "start": "2026-12-02",
+        "end": "2026-12-31",
+        "impressions_organic": 3770,
         "impressions_sponsored": 0,
-        "impressions_total": 3665,
-        "clicks_organic": 115,
+        "impressions_total": 3770,
+        "clicks_organic": 119,
         "clicks_sponsored": 0,
-        "clicks_total": 115,
+        "clicks_total": 119,
         "reactions_total": 20,
         "comments_total": 1,
         "reposts_total": 0
       },
       "visitors": {
         "days_count": 28,
-        "start": "2026-12-01",
-        "end": "2026-12-30",
-        "page_views_total": 484,
-        "unique_visitors_total": 152
+        "start": "2026-12-02",
+        "end": "2026-12-31",
+        "page_views_total": 530,
+        "unique_visitors_total": 159
       },
       "followers": {
         "days_count": 28,
-        "start": "2026-12-01",
-        "end": "2026-12-30",
+        "start": "2026-12-02",
+        "end": "2026-12-31",
         "followers_organic": 58,
         "followers_sponsored": 0,
         "followers_total_new": 58
       },
       "engagement_rate_pct": 3.71,
-      "ctr_pct": 3.14,
+      "ctr_pct": 3.16,
       "data_range_available": {
-        "content_min": "2026-09-30",
-        "content_max": "2026-12-28"
+        "content_min": "2026-10-01",
+        "content_max": "2026-12-29"
       }
     },
     "active_cycle": {
       "start": "2026-12-15",
       "end": "2027-01-15",
       "content": {
-        "days_count": 14,
+        "days_count": 15,
         "start": "2026-12-15",
         "end": "2027-01-15",
-        "impressions_organic": 966,
+        "impressions_organic": 1097,
         "impressions_sponsored": 0,
-        "impressions_total": 966,
-        "clicks_organic": 29,
+        "impressions_total": 1097,
+        "clicks_organic": 34,
         "clicks_sponsored": 0,
-        "clicks_total": 29,
+        "clicks_total": 34,
         "reactions_total": 9,
         "comments_total": 0,
         "reposts_total": 0
       },
       "visitors": {
-        "days_count": 14,
+        "days_count": 15,
         "start": "2026-12-15",
         "end": "2027-01-15",
-        "page_views_total": 247,
-        "unique_visitors_total": 77
+        "page_views_total": 301,
+        "unique_visitors_total": 88
       },
       "followers": {
-        "days_count": 14,
+        "days_count": 15,
         "start": "2026-12-15",
         "end": "2027-01-15",
-        "followers_organic": 24,
+        "followers_organic": 26,
         "followers_sponsored": 0,
-        "followers_total_new": 24
+        "followers_total_new": 26
       },
-      "engagement_rate_pct": 3.93,
-      "ctr_pct": 3.0,
+      "engagement_rate_pct": 3.92,
+      "ctr_pct": 3.1,
       "data_range_available": {
-        "content_min": "2026-09-30",
-        "content_max": "2026-12-28"
+        "content_min": "2026-10-01",
+        "content_max": "2026-12-29"
       }
     }
   },
@@ -145,13 +145,13 @@
       "created_date": "2026-12-11",
       "title": "𝑾𝒆'𝒓𝒆 𝑯𝒊𝒓𝒊𝒏𝒈! | 𝑺𝒆𝒏𝒊𝒐𝒓 2𝑫 𝑫𝒆𝒔𝒊𝒈𝒏𝒆𝒓 𝑳𝒐𝒄𝒂𝒕𝒊𝒐𝒏: 𝑩𝒆𝒏𝒈𝒂𝒍𝒖𝒓𝒖 𝑬𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒄𝒆: 5+ 𝒀𝒆𝒂𝒓𝒔 𝑰𝒏𝒅𝒖𝒔𝒕𝒓𝒚: 𝑬𝒗𝒆𝒏𝒕𝒔 & 𝑬𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒕𝒊𝒂𝒍 𝑴𝒂𝒓𝒌𝒆𝒕𝒊𝒏𝒈 𝐅𝐫𝐚𝐦𝐞 𝐄𝐯𝐞𝐧𝐭𝐬 & 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧𝐬 is looking for ",
       "post_type": "Organic",
-      "impressions": 2575,
+      "impressions": 2590,
       "clicks": 60,
-      "ctr": 0.0233,
+      "ctr": 0.0232,
       "reactions": 12,
       "comments": 1,
       "reposts": 3,
-      "engagement_rate": 0.0295,
+      "engagement_rate": 0.0293,
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7537114072262127616"
     }
   ],
@@ -186,20 +186,20 @@
       "created_date": "2026-12-11",
       "title": "𝑾𝒆'𝒓𝒆 𝑯𝒊𝒓𝒊𝒏𝒈! | 𝑺𝒆𝒏𝒊𝒐𝒓 2𝑫 𝑫𝒆𝒔𝒊𝒈𝒏𝒆𝒓 𝑳𝒐𝒄𝒂𝒕𝒊𝒐𝒏: 𝑩𝒆𝒏𝒈𝒂𝒍𝒖𝒓𝒖 𝑬𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒄𝒆: 5+ 𝒀𝒆𝒂𝒓𝒔 𝑰𝒏𝒅𝒖𝒔𝒕𝒓𝒚: 𝑬𝒗𝒆𝒏𝒕𝒔 & 𝑬𝒙𝒑𝒆𝒓𝒊𝒆𝒏𝒕𝒊𝒂𝒍 𝑴𝒂𝒓𝒌𝒆𝒕𝒊𝒏𝒈 𝐅𝐫𝐚𝐦𝐞 𝐄𝐯𝐞𝐧𝐭𝐬 & 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧𝐬 is looking for ",
       "post_type": "Organic",
-      "impressions": 2575,
+      "impressions": 2590,
       "clicks": 60,
-      "ctr": 0.0233,
+      "ctr": 0.0232,
       "reactions": 12,
       "comments": 1,
       "reposts": 3,
-      "engagement_rate": 0.0295,
+      "engagement_rate": 0.0293,
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7537114072262127616"
     },
     {
       "created_date": "2026-10-22",
       "title": "As we continue to grow, we're looking for a talented 𝐂𝐥𝐢𝐞𝐧𝐭 𝐒𝐞𝐫𝐯𝐢𝐜𝐢𝐧𝐠 𝐌𝐚𝐧𝐚𝐠𝐞𝐫 to join our team at 𝐅𝐫𝐚𝐦𝐞𝐳 𝐄𝐯𝐞𝐧𝐭𝐬 & 𝐏𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧𝐬. 𝐋𝐨𝐜𝐚𝐭𝐢𝐨𝐧 - 𝐇𝐲𝐝𝐞𝐫𝐚𝐛𝐚𝐝 If you are p",
       "post_type": "Organic",
-      "impressions": 2065,
+      "impressions": 2067,
       "clicks": 44,
       "ctr": 0.0213,
       "reactions": 10,
@@ -225,13 +225,13 @@
       "created_date": "2026-11-07",
       "title": "Lights on, worries off! ✨🪔 A little sparkle, a lot of happiness and countless reasons to celebrate! Let’s make this Diwali brighter, happier and unforgettable. ",
       "post_type": "Organic",
-      "impressions": 397,
+      "impressions": 398,
       "clicks": 10,
-      "ctr": 0.0252,
+      "ctr": 0.0251,
       "reactions": 10,
       "comments": 1,
       "reposts": 0,
-      "engagement_rate": 0.0529,
+      "engagement_rate": 0.0528,
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7524740008457572352"
     },
     {
@@ -251,13 +251,13 @@
       "created_date": "2026-12-25",
       "title": "Season’s greetings from Team Framez! 🎄 Wishing our clients, partners and team a Merry Christmas filled with joy, happiness and new beginnings. Warm wishes from ",
       "post_type": "Organic",
-      "impressions": 113,
+      "impressions": 117,
       "clicks": 4,
-      "ctr": 0.0354,
+      "ctr": 0.0342,
       "reactions": 7,
       "comments": 0,
       "reposts": 0,
-      "engagement_rate": 0.0973,
+      "engagement_rate": 0.094,
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7542103285206384640"
     }
   ]
