@@ -1,47 +1,20 @@
 {
-  "generated_at": "2026-12-31T04:18:28.750296+00:00",
+  "generated_at": "2026-12-31T19:33:28.410748+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
-    "date_sgt": "2026-12-31",
-    "action_id": "c5_llms_parity_sync_2",
-    "title": "llms.txt & llms-full.txt Year-End Parity Sync",
-    "kind": "geo_sync",
-    "target_file": "llms-full.txt",
-    "target_url": "https://framez.sg/llms-full.txt",
+    "date_sgt": "2027-01-01",
+    "action_id": "c5_lead_turnstile_audit",
+    "title": "Lead Defense & Turnstile Security Audit",
+    "kind": "security_audit",
+    "target_file": "reports/lead-integrity-audit.json",
+    "target_url": null,
     "status": "ok",
-    "message": "Synced llms.txt & llms-full.txt against 39 sitemap URLs and pinged IndexNow.",
-    "timestamp": "2026-12-31T04:15:05.830760+00:00",
-    "target_urls": [
-      "https://framez.sg/llms.txt",
-      "https://framez.sg/llms-full.txt"
-    ],
-    "sha256_receipts": [
-      {
-        "file": "llms.txt",
-        "changed": false,
-        "sha256_before": "6c25fb37a2cc97025fc93349b4def6b2a9b71cc4258270e001d878c27164a67a",
-        "sha256_after": "6c25fb37a2cc97025fc93349b4def6b2a9b71cc4258270e001d878c27164a67a",
-        "sha256_verified": true
-      },
-      {
-        "file": "llms-full.txt",
-        "changed": false,
-        "sha256_before": "bc3de209217876b46557e1fbf5af08d9b0681b63233fb6c1356bfc4974b61a29",
-        "sha256_after": "bc3de209217876b46557e1fbf5af08d9b0681b63233fb6c1356bfc4974b61a29",
-        "sha256_verified": true
-      }
-    ],
-    "indexnow": {
-      "submitted": 2,
-      "status": 200,
-      "ok": true,
-      "urls": [
-        "https://framez.sg/llms-full.txt",
-        "https://framez.sg/llms.txt"
-      ]
-    },
-    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/llms-parity-2026-12-01.json"
+    "message": "Lead & Turnstile audit complete (leads=10, spam_blocked=441).",
+    "timestamp": "2026-12-31T19:30:07.208208+00:00",
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/lead-integrity-audit.json",
+    "verified_leads_total": 10,
+    "spam_blocked_total": 441
   },
   "audit": {
     "urls": 39,
@@ -78,7 +51,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2026-12-31T04:16:35.095695+00:00",
+    "generated_at": "2026-12-31T19:31:40.039527+00:00",
     "total_urls": 39,
     "core_urls": 20,
     "guide_urls": 19,
@@ -96,17 +69,16 @@
     "uploaded": false
   },
   "indexnow": {
-    "submitted": 1,
-    "status": 200,
-    "ok": true
+    "submitted": 0,
+    "status": null
   },
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 66.03,
-  "deepseek_summary": "Singapore shows 5,549 impressions but only 8 clicks at 0.0014 CTR and average position 47.1, while India shows 2,457 impressions, 50 clicks, 0.0204 CTR, and position 24.7. GEO readiness is 89.0 with page-1 CTR hygiene at 0.0, so today's priority is fixing zero-CTR page-1 titles and meta plus Singapore virtual event and dinner and dance query pages.",
+  "deepseek_latency": 59.95,
+  "deepseek_summary": "Singapore shows 5,549 impressions, 8 clicks and 0.0014 CTR at average position 47.1, while India shows 2,457 impressions, 50 clicks and 0.0204 CTR at average position 24.7. GEO readiness is 89.0 with page 1 CTR hygiene at 0.0, so today's priority is converting page 1 zero CTR pages and the Singapore virtual event cluster into cited, clickable answers.",
   "leads": {
     "verified_total": 10,
-    "spam_blocked_total": 440
+    "spam_blocked_total": 441
   }
 }
