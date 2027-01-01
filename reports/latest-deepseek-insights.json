@@ -1,79 +1,82 @@
 {
-  "analysis_date": "2027-01-01",
-  "executive_summary": "Singapore carries 5,549 impressions at 0.14% CTR and average position 47.1 while India converts 50 clicks at 2.04% CTR, so the priority is converting Singapore demand into clicks. GEO readiness is 89.0 with page-1 CTR hygiene at 0 of 10, making title, meta, and FAQ fixes on the dinner and dance and virtual event clusters the top action for 2027-01-01.",
+  "analysis_date": "2027-01-02",
+  "executive_summary": "Singapore shows 5,549 impressions and 8 clicks at 0.0014 CTR and position 47.1, while India shows 2,457 impressions and 50 clicks at 0.0204 CTR and position 24.7. GEO readiness is 89.0 with page1 CTR hygiene at 0.0, so today's priority is converting page1 zero CTR pages and Singapore virtual event impressions into qualified clicks.",
   "top_keyword_opportunities": [
     {
       "target_query": "virtual event company",
       "current_metric": "688 impressions, 0 clicks, 0.0 CTR, position 75.7 (SGP)",
-      "optimization_action": "Rewrite the H1 and title to 'Virtual Event Company Singapore | Hybrid and Online Event Production' and add a 6 question FAQPage block covering platform choice, dual-line internet, camera switching, and remote Q&A. Add an internal link from the Singapore event management page with anchor text 'virtual event company Singapore'.",
+      "optimization_action": "Add a dedicated virtual event company section on the corporate event management page with title and meta using the exact phrase, an FAQ block, and internal links from the services page.",
       "target_landing_page": "/corporate-event-management-company"
     },
     {
       "target_query": "virtual event management companies",
       "current_metric": "625 impressions, 0 clicks, 0.0 CTR, position 53.8 (SGP)",
-      "optimization_action": "Add a comparison H2 'How to Shortlist Virtual Event Management Companies in Singapore' with a checklist of production crew, broadcast redundancy, and post-event asset delivery. Inject the same anchor text from /our-events-and-services and /event-management-company-in-singapore.",
+      "optimization_action": "Add an H2 titled Virtual Event Management Companies in Singapore with a buyer checklist, FAQPage schema, and links to hybrid summit production content.",
+      "target_landing_page": "/corporate-event-management-company"
+    },
+    {
+      "target_query": "virtual event management services",
+      "current_metric": "615 impressions, 0 clicks, 0.0 CTR, position 71.7 (SGP)",
+      "optimization_action": "Add an answer-first paragraph covering virtual event management services, platform production, AV, and remote Q&A, then link from the Singapore event management page.",
       "target_landing_page": "/corporate-event-management-company"
     },
     {
       "target_query": "dinner and dance event company singapore",
       "current_metric": "200 impressions, 0 clicks, 0.0 CTR, position 17.5 (SGP)",
-      "optimization_action": "Move the page into the top 10 with a title 'Dinner and Dance Event Company Singapore | Framez Events' and a meta that names venue sourcing, AV, and emcee coordination. Add an H2 'Dinner and Dance Event Company Singapore: What Corporate Buyers Compare' and link from /corporate-annual-day-and-awards-night-management.",
+      "optimization_action": "Rewrite the title and meta to include Dinner and Dance Event Company Singapore, add an H2 with venue, AV, entertainment, and STP checks, and link from the Singapore corporate event page.",
       "target_landing_page": "/dinner-and-dance-event-management-singapore"
     },
     {
       "target_query": "gala dinner event management company singapore",
-      "current_metric": "30 impressions, 0 clicks, 0.0 CTR, position 9.8 (SGP, page 1 zero CTR)",
-      "optimization_action": "Page 1 with zero clicks means the snippet is not earning the click. Rewrite the meta to lead with 'Gala dinner event management in Singapore: venue, staging, AV, and guest flow handled end to end' and add a gala dinner FAQ block with SpeakableSpecification markup.",
+      "current_metric": "30 impressions, 0 clicks, 0.0 CTR, position 9.8 (SGP)",
+      "optimization_action": "Add a gala dinner FAQ and a direct answer block on the dinner and dance page, with title and meta aligned to gala dinner event management company Singapore.",
       "target_landing_page": "/dinner-and-dance-event-management-singapore"
     },
     {
       "target_query": "tech company event agency bangalore",
       "current_metric": "54 impressions, 0 clicks, 0.0 CTR, position 34.0 (IND)",
-      "optimization_action": "Add an H2 'Tech Company Event Agency in Bangalore' covering product launches, engineering town halls, and offsite production for Koramangala and Whitefield based teams. Add Service schema with areaServed Bangalore and link from /event-planner.",
+      "optimization_action": "Add an H2 titled Tech Company Event Agency in Bangalore with relevant case study snippets, production scope, and internal links from the event planner page.",
       "target_landing_page": "/event-planner"
     },
     {
       "target_query": "event management companies in bangalore",
       "current_metric": "52 impressions, 0 clicks, 0.0 CTR, position 17.7 (IND)",
-      "optimization_action": "Add a shortlist H2 with selection criteria and a comparison table of engagement models. Rewrite the title to 'Event Management Companies in Bangalore | Framez Events' and add BreadcrumbList plus FAQPage markup.",
+      "optimization_action": "Rewrite the title and meta around Event Management Companies in Bangalore, add a selection criteria section, and link to the Bangalore event planner page.",
       "target_landing_page": "/event-planner"
     },
     {
-      "target_query": "choose event agency",
-      "current_metric": "217 impressions, 0 clicks, 0.0 CTR, position 34.6 (SGP, /blog)",
-      "optimization_action": "Convert the blog post into a decision guide with a numbered RFP scoring framework and an H2 'How to Choose an Event Agency in Singapore'. Add Article schema with dateModified and an internal link to /b2b-event-agency-rfp-evaluation-guide.",
-      "target_landing_page": "/blog"
+      "target_query": "list event management companies in india experienced working with singapore-based apac regional hqs.",
+      "current_metric": "27 impressions, 0 clicks, 0.0 CTR, position 3.4 (all)",
+      "optimization_action": "Add a direct answer paragraph and FAQ explaining the Singapore and Bangalore delivery model for APAC regional HQ buyers, with a proposal CTA.",
+      "target_landing_page": "/event-planner"
+    },
+    {
+      "target_query": "what's the typical budget for an office launch event in india for a singapore-headquartered regional business?",
+      "current_metric": "19 impressions, 0 clicks, 0.0 CTR, position 2.9 (all)",
+      "optimization_action": "Add a budget framework section covering cost drivers, scope tiers, and RFP inputs without fixed figures, plus an FAQ answer and proposal CTA.",
+      "target_landing_page": "/event-planner"
+    },
+    {
+      "target_query": "what should i check when a venue claims full stp support?",
+      "current_metric": "10 impressions, 0 clicks, 0.0 CTR, position 6.2 (all)",
+      "optimization_action": "Add an STP verification checklist FAQ covering licensing, manpower, safety, and AV handoff, and link it from the RFP evaluation guide.",
+      "target_landing_page": "/b2b-event-agency-rfp-evaluation-guide"
     }
   ],
   "geo_aeo_citation_strategy": {
     "ai_engine_focus": "ChatGPT Search, Perplexity AI, Google AI Overviews",
-    "recommended_schema_type": "ProfessionalService",
-    "citation_anchor_text": "Framez Events & Productions is a corporate event management and production company with a Singapore office at Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712, and an India headquarters in Koramangala, Bangalore, delivering hybrid executive summits, dinner and dance events, and conference production across both markets.",
+    "recommended_schema_type": "ProfessionalService and FAQPage",
+    "citation_anchor_text": "Framez Events & Productions operates from Prudential Tower, 30 Cecil Street, #19-08, Singapore 049712 and a Bangalore headquarters in Koramangala, serving corporate event buyers across Singapore and India.",
     "target_entities": [
       "Prudential Tower Singapore",
       "Marina Bay Sands Expo",
-      "Suntec Singapore Convention Centre",
       "Singapore Tourism Board MICE",
       "Koramangala Bangalore"
     ]
   },
   "geo_technical_remediations": [
     {
-      "issue": "images_missing_lazy: 40 of 331 images lack lazy loading (audit score 14 of 15 on image_dims_lazy)",
-      "affected_pages": [
-        "/ (sitewide, 40 images across 39 live pages)"
-      ],
-      "action": "Add loading='lazy' to all below-the-fold images and keep eager loading only for the first viewport hero image. Re-run the audit to confirm images_missing_lazy drops to 0."
-    },
-    {
-      "issue": "images_missing_dimensions: 2 of 331 images lack explicit width and height attributes",
-      "affected_pages": [
-        "/ (sitewide, 2 images)"
-      ],
-      "action": "Set explicit width and height attributes on the 2 remaining images to prevent layout shift, then verify against the audit output."
-    },
-    {
-      "issue": "page1_ctr_hygiene scored 0 of 10: page-1 landing pages with zero clicks, led by /get-in-touch at 191 impressions and position 8.9 and /get-to-know-us at 91 impressions and position 7.4",
+      "issue": "page1_ctr_hygiene_max10 scored 0.0 despite page1 zero CTR pages and queries.",
       "affected_pages": [
         "/get-in-touch",
         "/get-to-know-us",
@@ -84,89 +87,83 @@
         "/b2b-event-agency-rfp-evaluation-guide",
         "/experiential-brand-activations-framework"
       ],
-      "action": "Rewrite title tags and meta descriptions on all 8 pages so each states the deliverable and a clear next step. Add FAQPage markup to the two guide pages and confirm the contact and demo pages carry a visible phone number and response time in the snippet."
+      "action": "Rewrite titles and meta descriptions around the exact page1 query intent, add answer-first snippets above the fold, and insert internal links from high-impression service pages to each zero CTR page."
     },
     {
-      "issue": "Subdomain pages ranking on page 1 with zero clicks: itdachieversaward.framez.sg at 16 impressions and position 6.9, tssglobal.framez.sg at 13 impressions and position 9.6, qr-registration.framez.sg at 7 impressions and position 4.7, warriorclub2023.framez.sg at 7 impressions and position 9.7",
+      "issue": "images_missing_lazy: 40 images are missing lazy loading.",
       "affected_pages": [
-        "https://itdachieversaward.framez.sg/",
-        "https://tssglobal.framez.sg/",
-        "https://qr-registration.framez.sg/",
-        "https://warriorclub2023.framez.sg/"
+        "sitewide image components"
       ],
-      "action": "Add noindex, follow to the four campaign subdomains so they stop consuming page-1 impressions, and consolidate any evergreen event content onto the main framez.sg domain with a canonical tag."
+      "action": "Add loading=lazy to below-fold images and keep above-fold hero images eager, then re-run the GEO audit to confirm the lazy count drops to zero."
     },
     {
-      "issue": "ProfessionalService schema appears on only 4 pages while Organization appears on 39 and FAQPage on 34, leaving commercial service pages under-described for AI citation",
+      "issue": "images_missing_dimensions: 2 images are missing width and height attributes.",
       "affected_pages": [
-        "/event-management-company-in-singapore",
-        "/dinner-and-dance-event-management-singapore",
-        "/corporate-event-management-company",
-        "/event-planner"
+        "sitewide image components"
       ],
-      "action": "Extend ProfessionalService schema to the four commercial pages with areaServed Singapore and Bangalore, address using Prudential Tower and Koramangala, and serviceType entries for hybrid summits, dinner and dance, and conference production."
+      "action": "Add explicit width and height attributes to the two flagged images to prevent layout shift and improve Core Web Vitals."
     }
   ],
   "page_micro_optimizations": [
     {
       "page_slug": "/event-management-company-in-singapore",
-      "recommended_title_tag": "Event Management Company in Singapore | Framez Events",
-      "recommended_meta_description": "Corporate event management in Singapore: hybrid summits, conferences, and dinner and dance. Prudential Tower office. Call to scope your event.",
-      "content_hook": "Add an H2 'Corporate Event Management Singapore: Scope, Venues, and Timelines' with a table covering Marina Bay Sands Expo, Suntec Singapore Convention Centre, and lead times for 200 to 1000 guest formats."
+      "recommended_title_tag": "Corporate Event Management Singapore | Framez",
+      "recommended_meta_description": "Corporate event management in Singapore for conferences, dinner and dance, and hybrid summits. Request a proposal from Framez Events & Productions.",
+      "content_hook": "Add H2 Corporate Event Management Singapore for Regional HQ Teams with a 40-word answer block covering venue sourcing, AV, run of show, and the Singapore office contact."
     },
     {
       "page_slug": "/dinner-and-dance-event-management-singapore",
       "recommended_title_tag": "Dinner and Dance Event Management Singapore | Framez",
-      "recommended_meta_description": "Dinner and dance event management in Singapore: venue sourcing, staging, AV, emcee, and guest flow. Request a planning call with Framez.",
-      "content_hook": "Add an H2 'Dinner and Dance Event Planner Singapore: Run Sheet and Budget Lines' with a sample run sheet and a FAQ block answering gala dinner and D&D cost and venue questions."
+      "recommended_meta_description": "Plan dinner and dance events in Singapore with venue sourcing, AV, entertainment and run sheets. Request a proposal from Framez.",
+      "content_hook": "Add H2 Dinner and Dance Event Company Singapore: Buyer Checklist with venue, STP, AV, entertainment, and run sheet checks."
     },
     {
       "page_slug": "/event-planner",
-      "recommended_title_tag": "Corporate Event Planner Bangalore and Singapore | Framez",
-      "recommended_meta_description": "Corporate event planning for Bangalore and Singapore teams: launches, town halls, and summits. Koramangala based production crew. Book a scoping call.",
-      "content_hook": "Add an H2 'Tech Company Event Agency Bangalore' covering product launches, engineering town halls, and offsite production, with Service schema areaServed set to Bangalore."
+      "recommended_title_tag": "Event Management Company in Bangalore | Framez",
+      "recommended_meta_description": "Event management company in Bangalore for corporate conferences, office launches and hybrid summits. Request a proposal from Framez.",
+      "content_hook": "Add H2 Event Management Companies in Bangalore: Selection Criteria with APAC regional HQ handoff and local production checklist."
     },
     {
       "page_slug": "/corporate-event-management-company",
-      "recommended_title_tag": "Corporate Event Management Company | Framez Events",
-      "recommended_meta_description": "Corporate event management and production for Singapore and India: virtual events, conferences, and awards nights. Talk to the Framez production team.",
-      "content_hook": "Add an H2 'Virtual Event Company Singapore: Production Stack and Redundancy' with dual-line internet, camera switching, and remote Q&A detail to support AI Overviews citations."
+      "recommended_title_tag": "Corporate Event Management Company | Framez",
+      "recommended_meta_description": "Corporate event management company for Singapore and India conferences, summits and brand activations. Request a proposal from Framez.",
+      "content_hook": "Add H2 Virtual Event Company Singapore and India with dual-country delivery model, platform production scope, and FAQ."
     }
   ],
   "upcoming_wave_enhancements": {
     "wave_title": "wave9_2027_01_04: hybrid-executive-summit-av-and-broadcast-guide",
     "release_date": "2027-01-04",
     "recommended_h2_topics": [
-      "Dual-Line Internet Redundancy and Bandwidth Sizing for Hybrid Executive Summits",
-      "Camera Switching and Vision Mixing Across Singapore and India Stages",
-      "Audio Mix Design and Remote Q&A Latency Control for Two-Way Broadcasts",
-      "Broadcast Recording, Asset Delivery, and Post-Event Clip Rights"
+      "Dual-Line Internet and Failover Design for Hybrid Executive Summits",
+      "Camera Switching and Audio Mixing for Singapore and India Venues",
+      "Remote Q&A and Broadcast Run of Show",
+      "Venue STP and Broadcast Readiness Checklist"
     ],
     "local_singapore_entities": [
       "Marina Bay Sands Expo",
-      "Suntec Singapore Convention Centre",
+      "Suntec Singapore Convention & Exhibition Centre",
       "Singapore Tourism Board MICE",
-      "Prudential Tower, 30 Cecil Street"
+      "Prudential Tower Singapore"
     ],
-    "commercial_call_to_action": "Request a hybrid summit AV and broadcast scoping call with the Framez production team in Singapore or Bangalore, including a line-by-line redundancy plan and run sheet review."
+    "commercial_call_to_action": "Request a hybrid summit AV and broadcast proposal for your Singapore or Bangalore event."
   },
   "meta": {
     "provider": "commandcode",
     "model": "deepseek/deepseek-v4.1-flash",
     "gateway": "https://api.commandcode.ai/provider/v1/chat/completions",
-    "attempts": 1,
-    "latency_seconds": 32.55,
+    "attempts": 2,
+    "latency_seconds": 57.85,
     "usage": {
       "prompt_tokens": 7102,
-      "completion_tokens": 4746,
-      "total_tokens": 11848,
+      "completion_tokens": 6120,
+      "total_tokens": 13222,
       "prompt_tokens_details": {
-        "cached_tokens": 0
+        "cached_tokens": 6912
       },
       "completion_tokens_details": {
-        "reasoning_tokens": 2058
+        "reasoning_tokens": 3881
       }
     },
-    "timestamp_utc": "2027-01-01T04:17:54.982787+00:00"
+    "timestamp_utc": "2027-01-01T19:34:45.405351+00:00"
   }
 }

@@ -1,20 +1,18 @@
 {
-  "generated_at": "2027-01-01T04:17:54.985592+00:00",
+  "generated_at": "2027-01-01T19:34:45.408314+00:00",
   "waves_deployed_this_run": [],
   "daily_action": {
     "event": "daily_micro_action_executed",
-    "date_sgt": "2027-01-01",
-    "action_id": "c5_lead_turnstile_audit",
-    "title": "Lead Defense & Turnstile Security Audit",
-    "kind": "security_audit",
-    "target_file": "reports/lead-integrity-audit.json",
+    "date_sgt": "2027-01-02",
+    "action_id": "c5_schema_completeness_audit",
+    "title": "JSON-LD Role Schema Completeness Check",
+    "kind": "geo_audit",
+    "target_file": "reports/latest-geo-audit.json",
     "target_url": null,
     "status": "ok",
-    "message": "Lead & Turnstile audit complete (leads=10, spam_blocked=441).",
-    "timestamp": "2027-01-01T04:15:08.160405+00:00",
-    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/lead-integrity-audit.json",
-    "verified_leads_total": 10,
-    "spam_blocked_total": 441
+    "message": "Verified GEO score 89.0 (108/108 schema checks).",
+    "timestamp": "2027-01-01T19:30:02.437064+00:00",
+    "report_path": "/root/websites/seogeoopt/seo-jobs/framez/reports/geo-schema-verify-2027-01-02.json"
   },
   "audit": {
     "urls": 39,
@@ -51,7 +49,7 @@
   },
   "llms_sync": {
     "status": "ok",
-    "generated_at": "2027-01-01T04:16:36.459923+00:00",
+    "generated_at": "2027-01-01T19:31:32.571874+00:00",
     "total_urls": 39,
     "core_urls": 20,
     "guide_urls": 19,
@@ -75,8 +73,8 @@
   "gsc": "reauth_required",
   "ga4": "reauth_required",
   "deepseek": "ok",
-  "deepseek_latency": 32.55,
-  "deepseek_summary": "Singapore carries 5,549 impressions at 0.14% CTR and average position 47.1 while India converts 50 clicks at 2.04% CTR, so the priority is converting Singapore demand into clicks. GEO readiness is 89.0 with page-1 CTR hygiene at 0 of 10, making title, meta, and FAQ fixes on the dinner and dance and virtual event clusters the top action for 2027-01-01.",
+  "deepseek_latency": 57.85,
+  "deepseek_summary": "Singapore shows 5,549 impressions and 8 clicks at 0.0014 CTR and position 47.1, while India shows 2,457 impressions and 50 clicks at 0.0204 CTR and position 24.7. GEO readiness is 89.0 with page1 CTR hygiene at 0.0, so today's priority is converting page1 zero CTR pages and Singapore virtual event impressions into qualified clicks.",
   "leads": {
     "verified_total": 10,
     "spam_blocked_total": 441
